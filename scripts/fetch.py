@@ -266,8 +266,12 @@ def run(api=None, now=None):
     old_current = old.get("matches") if same else None
     matches = [dict(m) for m in (old_current or [])]
     state = dict(old.get("fetch") or {}) if same else {}
+    if same and "fetch" not in old:
+        # data ze starší verze skriptu (stahovala vše najednou) – kola, která v nich jsou, bereme jako stažená
+        state["rounds"] = sorted({m["round"] for m in matches if m.get("round")})
+        state["prevRounds"] = sorted({m["round"] for m in (old.get("previous") or []) if m.get("round")})
     state.setdefault("rounds", [])
-    previous = [dict(m) for m in (old.get("previous") or [])] if old.get("previousSeason") == prev else []
+    previous =[dict(m) for m in (old.get("previous") or [])] if old.get("previousSeason") == prev else []
     if old.get("previousSeason") != prev:
         state["prevRounds"] = []
     state.setdefault("prevRounds", [])
