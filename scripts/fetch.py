@@ -10,6 +10,7 @@ import logging
 import os
 import sys
 import time
+import urllib.error
 import urllib.request
 from collections import Counter, defaultdict
 from datetime import timedelta
@@ -21,7 +22,9 @@ log = logging.getLogger("fetch")
 
 KEY = os.environ.get("THESPORTSDB_KEY") or "123"
 BASE = f"https://www.thesportsdb.com/api/v1/json/{KEY}"
-PAUSE = 2.5            # bezplatný limit 30 požadavků/min -> max 24/min
+PAUSE = 4              # bezplatný limit je sdílený – max 15 požadavků/min
+ATTEMPTS = 6
+RATE_LIMIT_WAIT = 65   # při odpovědi 429 počkat přes minutu
 MAX_ROUND = 40
 STOP_AFTER_EMPTY = 3
 NADSTAVBA_ROUNDS = 5   # Rozpis LFA 2026/27, čl. 2.5: skupiny se hrají jednokolově (5 kol)
@@ -31,13 +34,19 @@ NADSTAVBA_ROUNDS = 5   # Rozpis LFA 2026/27, čl. 2.5: skupiny se hrají jednoko
 def get(url_path):
     url = f"{BASE}/{url_path}"
     last_err = None
-    for attempt in range(3):
+    for attempt in range(ATTEMPTS):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "chance-liga-app"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 body = r.read().decode("utf-8")
             time.sleep(PAUSE)
             return json.loads(body) if body.strip() else {}
+        except urllib.error.HTTPError as e:
+            last_err = e
+            # 429 = příliš mnoho požadavků (veřejný klíč sdílí víc lidí) -> počkat minutu
+            wait = RATE_LIMIT_WAIT if e.code == 429 else 10 * (attempt + 1)
+            log.warning("Pokus %d selhal (%s): %s – čekám %d s", attempt + 1, url_path, e, wait)
+            time.sleep(wait)
         except Exception as e:  # noqa: BLE001
             last_err = e
             log.warning("Pokus %d selhal (%s): %s", attempt + 1, url_path, e)
