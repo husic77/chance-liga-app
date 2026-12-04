@@ -1,0 +1,58 @@
+name: Aktualizace dat
+
+on:
+  schedule:
+    # časy v UTC (v zimě +1 h, v létě +2 h)
+    - cron: "0 7 * * *"
+    - cron: "0 13 * * *"
+    - cron: "0 19 * * *"
+    - cron: "30 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Testy (ukázková data)
+        run: python -m unittest discover -s tests -v
+
+      - name: Stáhnout a zkontrolovat data
+        id: fetch
+        continue-on-error: true
+        env:
+          THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY }}
+        run: python scripts/fetch.py
+
+      - name: Tipy aplikace
+        run: python scripts/tips.py
+
+      - name: Uložit změny
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          for f in data.json tips.json status.json; do [ -f "$f" ] && git add "$f"; done
+          if git diff --cached --quiet; then
+            echo "Žádná změna."
+          else
+            git commit -m "Aktualizace dat"
+            git push
+          fi
+
+      - name: Upozornit na chybu stahování
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::Stažení dat selhalo nebo data neprošla kontrolou – zůstala poslední platná data. Detail je v kroku 'Stáhnout a zkontrolovat data' a ve status.json."
+          exit 1
