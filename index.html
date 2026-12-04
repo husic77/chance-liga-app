@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chance Liga</title>
+<meta name="theme-color" content="#0f3d2e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tipovačka">
+<style>
+:root{--bg:#f4f5f2;--card:#fff;--ink:#1b1f1d;--muted:#6b726e;--line:#e3e6e1;--acc:#0f3d2e;--acc2:#1f7a55;--fav:#fff4d6;--win:#1f9d55;--draw:#9aa19c;--loss:#d64545;--warn:#fff1e6}
+@media (prefers-color-scheme:dark){:root{--bg:#111513;--card:#1a201d;--ink:#e8ece9;--muted:#9aa39e;--line:#2a322e;--acc:#7fd3a8;--acc2:#2f8f63;--fav:#3a3420;--warn:#3a2a1e}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+header{background:#0f3d2e;color:#fff;padding:12px 16px 10px;padding-top:calc(12px + env(safe-area-inset-top));position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:18px}
+header .sub{font-size:12px;opacity:.8}
+.demo{background:#d9a21b;color:#000;border-radius:6px;padding:1px 6px;font-size:11px;font-weight:700;margin-left:6px;vertical-align:2px}
+main{padding:12px;max-width:720px;margin:0 auto}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{flex:1;border:0;background:none;color:var(--muted);padding:8px 2px 10px;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button .i{font-size:20px;line-height:1}
+nav button.on{color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px}
+h2{font-size:16px;margin:0 0 8px}
+h3{font-size:14px;margin:12px 0 6px;color:var(--muted);font-weight:600}
+.banner{background:var(--warn);border:1px solid #e9b98f;border-radius:10px;padding:8px 10px;margin-bottom:12px;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:6px 3px;text-align:center;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:12px}
+td.t,th.t{text-align:left}
+tr.fav td{background:var(--fav)}
+tr.click{cursor:pointer}
+.b{font-weight:700}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.form{display:inline-flex;gap:2px}
+.form span{width:18px;height:18px;border-radius:4px;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.fV{background:var(--win)}.fR{background:var(--draw)}.fP{background:var(--loss)}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sp{flex:1}
+.match{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.match:last-child{border-bottom:0}
+.match .h{text-align:right}
+.match .sc{min-width:58px;text-align:center;font-weight:700}
+.match .when{grid-column:1/-1;text-align:center;font-size:11px;color:var(--muted);margin-top:-4px}
+.match.fav{background:var(--fav);border-radius:8px;padding-left:6px;padding-right:6px}
+select,input,button.btn{font:inherit;color:inherit}
+select{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px;max-width:100%}
+button.btn{background:var(--acc2);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-weight:600;margin:2px 0}
+button.btn.ghost{background:none;color:var(--acc);border:1px solid var(--line)}
+button.nav2{background:var(--card);border:1px solid var(--line);border-radius:8px;width:36px;height:34px;font-size:16px;color:var(--ink)}
+.tip{padding:10px 0;border-bottom:1px solid var(--line)}
+.tip:last-child{border-bottom:0}
+.tip .teams{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center}
+.tip input{width:44px;text-align:center;padding:6px 2px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+.tip input:disabled{opacity:.6}
+.tip .app{font-size:12px;color:var(--muted);margin-top:6px}
+.pill{display:inline-block;border-radius:10px;padding:1px 7px;font-size:11px;font-weight:700;color:#fff}
+.p3{background:var(--win)}.p1{background:#d9a21b}.p0{background:var(--draw)}
+.score{display:flex;justify-content:space-around;text-align:center}
+.score .n{font-size:28px;font-weight:800}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stat{background:var(--bg);border-radius:8px;padding:8px;text-align:center}
+.stat .n{font-size:18px;font-weight:700}
+details summary{cursor:pointer;color:var(--acc);font-size:12px;margin-top:4px}
+label.chk{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.empty{text-align:center;color:var(--muted);padding:20px}
+footer{text-align:center;font-size:11px;color:var(--muted);padding:8px 0 16px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header>
+  <h1>⚽ Chance Liga <span id="season" class="small" style="opacity:.8"></span><span id="demo"></span></h1>
+  <div class="sub" id="updated">Načítám…</div>
+</header>
+<main id="app"><div class="empty">Načítám data…</div></main>
+<footer>Data: <a href="https://www.thesportsdb.com" target="_blank" rel="noopener">TheSportsDB</a></footer>
+<nav id="nav">
+  <button data-v="table"><span class="i">📊</span>Tabulka</button>
+  <button data-v="matches"><span class="i">📅</span>Zápasy</button>
+  <button data-v="teams"><span class="i">⭐</span>Moje týmy</button>
+  <button data-v="tips"><span class="i">🎯</span>Tipovačka</button>
+  <button data-v="settings"><span class="i">⚙️</span>Nastavení</button>
+</nav>
+<input type="file" id="importFile" accept=".json,application/json" hidden>
+<script>
+"use strict";
+// ============ Nastavení a pomocné funkce ============
+const DEMO = new URLSearchParams(location.search).has("demo");
+const APP = !!(window.AndroidBridge && window.AndroidBridge.saveFile);   // běží v Android aplikaci
+const SRC = DEMO ? {data:"tests/sample-data.json", tips:"tests/sample-tips.json", status:"tests/sample-status.json"}
+                 : {data:"data.json", tips:"tips.json", status:"status.json"};
+const P = DEMO ? "cl_demo_" : "cl_";           // ukázková data mají vlastní úložiště
+const DEFAULT_FAVS = ["Slavia Prague"];
+const MAX_FAVS = 5;
+const FINISHED = new Set(["FT","AET","PEN","AP","Match Finished","After Extra Time","After Penalties"]);
+const LS = {
+  get(k, d){ try{ const v = localStorage.getItem(P+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(P+k, JSON.stringify(v)); }catch(e){} }
+};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ko = m => Date.parse(m.kickoff) || 0;
+const isPostponed = m => /postpon|cancel|abandon|PST|CANC|ABD/i.test(m.status || "");
+const isFinished = m => m.hs != null && m.as != null && !isPostponed(m) && (FINISHED.has(m.status) || Date.now() > ko(m) + 2.5*3600e3);
+const isLocked = m => Date.now() >= ko(m);
+const fmtDate = ms => new Date(ms).toLocaleString("cs-CZ",{weekday:"short",day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"});
+const fmtTime = ms => new Date(ms).toLocaleTimeString("cs-CZ",{hour:"2-digit",minute:"2-digit"});
+const dec = x => x.toFixed(1).replace(".", ",");
+const keyOf = m => (m.phase || "Z") + m.round;
+const keyLabel = k => k[0] === "N" ? `Nadstavba – ${k.slice(1)}. kolo` : `${k.slice(1)}. kolo`;
+
+let DATA = null, TIPS = {rounds:{}}, STATUS = null, CUR = [], PREV = [], ALL = [], NAMES = {};
+const STATE = {view:"table", round:null, tipRound:null, team:null, h2h:null, banner:""};
+let favs = LS.get("favs", DEFAULT_FAVS);
+let tips = LS.get("tips", {});   // moje tipy: {idZápasu: {h, a, at}}
+
+const cz = t => NAMES[t] || t;
+const teamName = (t, bold) => `<span class="${bold||favs.includes(t)?"b":""}">${esc(cz(t))}</span>`;
+
+// ============ Načtení dat ============
+async function getJson(url){
+  const r = await fetch(url + "?t=" + Date.now(), {cache:"no-store"});
+  if(!r.ok) throw new Error("HTTP " + r.status);
+  return r.json();
+}
+async function load(){
+  const banners = [];
+  try{ DATA = await getJson(SRC.data); LS.set("data", DATA); }
+  catch(e){ DATA = LS.get("data", null); if(DATA) banners.push("Nepodařilo se načíst nová data – zobrazuji poslední uložená v telefonu."); }
+  try{ TIPS = await getJson(SRC.tips); LS.set("apptips", TIPS); }
+  catch(e){ TIPS = LS.get("apptips", {rounds:{}}); }
+  try{ STATUS = await getJson(SRC.status); }catch(e){ STATUS = null; }
+
+  if(!DATA){
+    document.getElementById("app").innerHTML = `<div class="card empty">Data zatím nejsou k dispozici.<br><br>Na GitHubu spusť v záložce <b>Actions</b> úlohu <b>Aktualizace dat</b> a za pár minut stránku obnov.</div>`;
+    document.getElementById("updated").textContent = "Bez dat";
+    return;
+  }
+  NAMES = DATA.names || {};
+  CUR = (DATA.matches || []).filter(m => m.home && m.away);
+  PREV = (DATA.previous || []).filter(m => m.home && m.away).map(m => ({...m, prev:true}));
+  ALL = PREV.concat(CUR);
+  const upd = Date.parse(DATA.updated);
+  document.getElementById("season").textContent = (DATA.season || "").replace("-", "/");
+  document.getElementById("demo").innerHTML = DEMO ? `<span class="demo">UKÁZKOVÁ DATA</span>` : "";
+  document.getElementById("updated").textContent = "Data z " + fmtDate(upd);
+  if(STATUS && STATUS.ok === false)
+    banners.push(`Poslední stažení dat (${fmtDate(Date.parse(STATUS.lastRun))}) se nepovedlo: ${(STATUS.errors||[])[0]||"neznámá chyba"}. Zobrazuji poslední platná data z ${fmtDate(upd)}.`);
+  else if(!DEMO && Date.now() - upd > 36*3600e3)
+    banners.push(`Data jsou z ${fmtDate(upd)} – aktualizace déle než 36 hodin neproběhla.`);
+  STATE.banner = banners.join(" ");
+  render();
+}
+
+// ============ Statistiky ============
+function teamsOf(ms){ const s = new Set(); ms.forEach(m => { s.add(m.home); s.add(m.away); }); return [...s].sort((a,b)=>cz(a).localeCompare(cz(b),"cs")); }
+function stats(teams, ms){
+  const T = {};
+  teams.forEach(t => T[t] = {t, p:0,w:0,d:0,l:0,gf:0,ga:0,pts:0});
+  ms.filter(isFinished).forEach(m => {
+    const h = T[m.home], a = T[m.away];
+    if(h){ h.p++; h.gf += m.hs; h.ga += m.as; if(m.hs>m.as){h.w++;h.pts+=3;} else if(m.hs<m.as) h.l++; else {h.d++;h.pts++;} }
+    if(a){ a.p++; a.gf += m.as; a.ga += m.hs; if(m.as>m.hs){a.w++;a.pts+=3;} else if(m.as<m.hs) a.l++; else {a.d++;a.pts++;} }
+  });
+  return T;
+}
+const cmpArr = (x,y) => { for(let i=0;i<x.length;i++){ if(x[i]!==y[i]) return x[i]-y[i]; } return 0; };
+// Seřadí podle primary (body); shody řeší tieKeys(blok) -> Map tým -> [kritéria sestupně]. Nerozhodnuté shody označí .tie
+function rank(rows, primary, tieKeys){
+  rows = rows.slice().sort((a,b) => primary(b) - primary(a));
+  const out = [];
+  for(let i=0; i<rows.length;){
+    let j = i; while(j < rows.length && primary(rows[j]) === primary(rows[i])) j++;
+    const block = rows.slice(i, j);
+    if(block.length > 1){
+      const K = tieKeys(block);
+      block.sort((a,b) => cmpArr(K.get(b.t), K.get(a.t)) || cz(a.t).localeCompare(cz(b.t),"cs"));
+      for(let x=1; x<block.length; x++) if(cmpArr(K.get(block[x].t), K.get(block[x-1].t)) === 0){ block[x].tie = block[x-1].tie = true; }
+    }
+    out.push(...block); i = j;
+  }
+  return out;
+}
+const mutual = (block, ms) => { const set = new Set(block.map(r=>r.t)); return stats([...set], ms.filter(m => set.has(m.home) && set.has(m.away))); };
+// Průběžné pořadí – Soutěžní řád FAČR § 17 odst. 4: body, brankový rozdíl, vstřelené branky
+const rankProgress = rows => rank(rows, r => r.pts, b => new Map(b.map(r => [r.t, [r.gf-r.ga, r.gf]])));
+// Po základní části – Rozpis LFA 2026/27 čl. 3.1: body, vzájemná utkání (body, rozdíl, branky), rozdíl, branky, fair-play, los
+const rank31 = (rows, zms) => rank(rows, r => r.pts, b => { const M = mutual(b, zms); return new Map(b.map(r => [r.t, [M[r.t].pts, M[r.t].gf-M[r.t].ga, M[r.t].gf, r.gf-r.ga, r.gf]])); });
+// Konečné pořadí ve skupině – čl. 3.2: body ze základní části, vzájemná utkání v základní části, rozdíl a branky z celé soutěže, fair-play, los
+const rank32 = (rows, zStats, zms) => rank(rows, r => r.pts, b => { const M = mutual(b, zms); return new Map(b.map(r => [r.t, [zStats[r.t].pts, M[r.t].pts, M[r.t].gf-M[r.t].ga, M[r.t].gf, r.gf-r.ga, r.gf]])); });
+
+// Celé pořadí ligy: {phase:"Z"|"N", tables:[{title, rows, rule, from}], overall:[t...]}
+function standingsAll(){
+  const Z = CUR.filter(m => (m.phase||"Z") === "Z"), N = CUR.filter(m => m.phase === "N");
+  const teams = teamsOf(Z.length ? Z : CUR), n = teams.length;
+  const zS = stats(teams, Z);
+  const zDone = Z.filter(isFinished).length >= n*(n-1) && n > 0;
+  if(!zDone){
+    const rows = rankProgress(Object.values(zS));
+    return {phase:"Z", tables:[{title:"Základní část", rows, from:1, rule:"Průběžné pořadí: při rovnosti bodů rozhoduje brankový rozdíl a pak počet vstřelených branek (Soutěžní řád FAČR § 17 odst. 4). Po 30. kole se pořadí určí podle vzájemných zápasů (Rozpis LFA 2026/27, čl. 3.1)."}], overall: rows.map(r=>r.t), zRows: rows};
+  }
+  const zRows = rank31(Object.values(zS), Z);
+  const pos = zRows.map(r => r.t);
+  const totals = stats(teams, CUR);
+  // Složení skupin: podle skutečných zápasů nadstavby (kdo s kým hraje), jinak podle pořadí po 30. kole
+  const comp = {}; const find = t => comp[t] === t || comp[t] === undefined ? (comp[t] = t) : (comp[t] = find(comp[t]));
+  N.forEach(m => { comp[find(m.home)] = find(m.away); });
+  const groupsByMatches = {}; Object.keys(comp).forEach(t => (groupsByMatches[find(t)] ||= []).push(t));
+  const big = Object.values(groupsByMatches).filter(g => g.length >= 5);
+  const members = (from, to) => {
+    const byPos = pos.slice(from-1, to);
+    const g = big.find(g => g.includes(byPos[0]) || g.filter(t => byPos.includes(t)).length >= 3);
+    return g ? pos.filter(t => g.includes(t)) : byPos;
+  };
+  const group = (from, to, title) => {
+    const g = members(from, to), gN = N.filter(m => g.includes(m.home) && g.includes(m.away));
+    const done = gN.filter(isFinished).length >= g.length*(g.length-1)/2;
+    const rows = g.map(t => totals[t]);
+    return {title, from, rows: done ? rank32(rows, zS, Z) : rankProgress(rows),
+      rule: done ? "Konečné pořadí: při rovnosti bodů rozhodují body ze základní části, pak vzájemné zápasy v základní části, pak brankový rozdíl a branky z celé soutěže (Rozpis LFA 2026/27, čl. 3.2)."
+                 : "Body ze základní části se přenášejí (čl. 2.5). Průběžně při rovnosti bodů rozhoduje brankový rozdíl a vstřelené branky z celé soutěže."};
+  };
+  const titul = group(1, 6, "Skupina o titul"), zach = group(11, 16, "Skupina o záchranu");
+  const inGroups = new Set([...titul.rows, ...zach.rows].map(r => r.t));
+  zach.from = pos.length - zach.rows.length + 1;
+  const playoff = {title:"Play-off o umístění (7.–10. místo)", from:titul.rows.length+1, rows: pos.filter(t => !inGroups.has(t)).map(t => totals[t]), playoff:true,
+    rule:"Hraje se vyřazovacím způsobem na dva zápasy (čl. 2.5.2). Zdroj dat tyto zápasy neobsahuje, proto je uvedeno pořadí po základní části."};
+  return {phase:"N", tables:[titul, playoff, zach], zRows,
+          overall:[...titul.rows, ...playoff.rows, ...zach.rows].map(r=>r.t)};
+}
+
+function teamMatches(t, ms){ return ms.filter(m => m.home === t || m.away === t); }
+function resultFor(t, m){ const gf = m.home===t?m.hs:m.as, ga = m.home===t?m.as:m.hs; return gf>ga?"V":gf<ga?"P":"R"; }
+function lastN(t, ms, n){ return teamMatches(t, ms).filter(isFinished).sort((a,b)=>ko(b)-ko(a)).slice(0,n); }
+function formStr(t, ms, n=5){ return lastN(t, ms, n).reverse().map(m => resultFor(t, m)); }
+function formHtml(arr){ return arr.length ? `<span class="form">${arr.map(r=>`<span class="f${r}">${r}</span>`).join("")}</span>` : `<span class="muted small">–</span>`; }
+function h2h(a, b){ return ALL.filter(m => isFinished(m) && ((m.home===a&&m.away===b)||(m.home===b&&m.away===a))).sort((x,y)=>ko(y)-ko(x)); }
+function splitStats(t, ms){
+  const s = {home:{w:0,d:0,l:0,gf:0,ga:0}, away:{w:0,d:0,l:0,gf:0,ga:0}};
+  ms.filter(isFinished).forEach(m => {
+    if(m.home !== t && m.away !== t) return;
+    const x = m.home===t ? s.home : s.away, gf = m.home===t?m.hs:m.as, ga = m.home===t?m.as:m.hs;
+    x.gf += gf; x.ga += ga; if(gf>ga) x.w++; else if(gf<ga) x.l++; else x.d++;
+  });
+  return s;
+}
+function roundKeys(){
+  const ks = [...new Set(CUR.filter(m=>m.round!=null).map(keyOf))];
+  return ks.sort((a,b) => (a[0]===b[0] ? +a.slice(1) - +b.slice(1) : a[0]==="Z" ? -1 : 1));
+}
+function currentKey(){
+  const ks = roundKeys();
+  for(const k of ks){ if(CUR.some(m => keyOf(m)===k && !isPostponed(m) && !isFinished(m))) return k; }
+  return ks[ks.length-1];
+}
+
+// ============ Tipovačka ============
+function appTip(m){ const r = (TIPS.rounds||{})[keyOf(m)]; return r && r.tips ? r.tips[m.id] : null; }
+function points(t, m){
+  if(!t || !isFinished(m)) return null;
+  if(t.h===m.hs && t.a===m.as) return 3;
+  return Math.sign(t.h-t.a) === Math.sign(m.hs-m.as) ? 1 : 0;
+}
+
+// ============ Pohledy ============
+function tableHtml(tb, st){
+  const tieNote = tb.rows.some(r => r.tie);
+  return `<div class="card"><h2>${esc(tb.title)}</h2>
+  <table><tr><th>#</th><th class="t">Tým</th><th>Z</th><th>V</th><th>R</th><th>P</th><th>Skóre</th><th>B</th></tr>
+  ${tb.rows.map((r,i)=>`<tr class="click ${favs.includes(r.t)?"fav":""}" data-team="${esc(r.t)}"><td>${tb.from+i}${r.tie?"*":""}</td><td class="t">${teamName(r.t)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}:${r.ga}</td><td class="b">${r.pts}</td></tr>`).join("")}
+  </table>
+  <p class="muted small">${esc(tb.rule)}${tieNote?" * Shodu by dál rozhodla tabulka fair-play nebo los – ty v datech nejsou.":""}</p></div>`;
+}
+function vTable(){
+  const S = standingsAll();
+  if(!S.overall.length) return `<div class="card empty">Zatím žádné zápasy.</div>`;
+  let h = S.tables.map(t => tableHtml(t)).join("");
+  if(S.phase === "N") h += `<div class="card"><details><summary>Základní část – konečné pořadí</summary>${tableHtml({title:"Po 30. kole", rows:S.zRows, from:1, rule:"Rozpis LFA 2026/27, čl. 3.1: body, vzájemné zápasy (body, rozdíl, branky), brankový rozdíl, branky, fair-play, los."})}</details></div>`;
+  h += `<div class="card"><h2>Forma (posledních 5)</h2><table>${S.overall.map(t=>`<tr class="${favs.includes(t)?"fav":""}"><td class="t">${teamName(t)}</td><td style="text-align:right">${formHtml(formStr(t, CUR))}</td></tr>`).join("")}</table></div>`;
+  return h;
+}
+function matchRow(m){
+  const fin = isFinished(m), fav = favs.includes(m.home) || favs.includes(m.away);
+  const sc = isPostponed(m) ? `<span class="muted small">odloženo</span>` : fin ? `${m.hs} : ${m.as}` : `<span class="muted">${fmtTime(ko(m))}</span>`;
+  return `<div class="match ${fav?"fav":""}"><div class="h">${teamName(m.home)}</div><div class="sc">${sc}</div><div>${teamName(m.away)}</div><div class="when">${fmtDate(ko(m))}${m.prev?" · minulá sezóna":""}</div></div>`;
+}
+function roundPicker(cur, stateKey){
+  return `<div class="row" style="margin-bottom:8px"><button class="nav2" data-rstep="-1" data-rkey="${stateKey}">‹</button>
+  <select data-rsel="${stateKey}">${roundKeys().map(k=>`<option value="${k}" ${k===cur?"selected":""}>${keyLabel(k)}</option>`).join("")}</select>
+  <button class="nav2" data-rstep="1" data-rkey="${stateKey}">›</button></div>`;
+}
+function vMatches(){
+  const k = STATE.round ?? currentKey();
+  const ms = CUR.filter(m => keyOf(m)===k).sort((a,b)=>ko(a)-ko(b));
+  return `<div class="card"><h2>Výsledky a termíny</h2>${roundPicker(k,"round")}${ms.map(matchRow).join("") || `<div class="empty">Kolo nemá zápasy.</div>`}</div>`;
+}
+function teamDetail(t){
+  const S = standingsAll(), pos = S.overall.indexOf(t);
+  const r = stats([t], CUR)[t], sp = splitStats(t, CUR), rec = x => `${x.w}-${x.d}-${x.l}`;
+  const next = teamMatches(t, CUR).filter(m => !isFinished(m) && !isPostponed(m) && ko(m) > Date.now() - 3*3600e3).sort((a,b)=>ko(a)-ko(b)).slice(0,3);
+  const opps = teamsOf(CUR).filter(x => x !== t);
+  const opp = STATE.h2h && opps.includes(STATE.h2h) ? STATE.h2h : (next[0] ? (next[0].home===t?next[0].away:next[0].home) : opps[0]);
+  const hh = opp ? h2h(t, opp) : [];
+  const c = {V:0,R:0,P:0}; hh.forEach(m => c[resultFor(t,m)]++);
+  return `<div class="card">
+    <div class="row"><h2 style="margin:0">${teamName(t,true)}</h2><span class="sp"></span>${pos>=0?`<span class="b">${pos+1}. místo · ${r.pts} b.</span>`:""}</div>
+    <h3>Forma</h3>${formHtml(formStr(t, CUR))}
+    <h3>Statistiky sezóny</h3><div class="grid2">
+      <div class="stat"><div class="n">${r.gf}:${r.ga}</div><div class="small muted">skóre (${r.p} zápasů)</div></div>
+      <div class="stat"><div class="n">${r.p?dec(r.gf/r.p):"–"} / ${r.p?dec(r.ga/r.p):"–"}</div><div class="small muted">góly vstřelené / obdržené na zápas</div></div>
+      <div class="stat"><div class="n">${rec(sp.home)}</div><div class="small muted">doma V-R-P · ${sp.home.gf}:${sp.home.ga}</div></div>
+      <div class="stat"><div class="n">${rec(sp.away)}</div><div class="small muted">venku V-R-P · ${sp.away.gf}:${sp.away.ga}</div></div>
+    </div>
+    <h3>Nejbližší zápasy</h3>${next.map(matchRow).join("") || `<div class="muted small">Žádné naplánované.</div>`}
+    <h3>Poslední výsledky</h3>${lastN(t, CUR, 5).map(matchRow).join("") || `<div class="muted small">Zatím nic.</div>`}
+    ${opp?`<h3>Vzájemné zápasy</h3>
+    <select data-h2h="1">${opps.map(o=>`<option value="${esc(o)}" ${o===opp?"selected":""}>${esc(cz(o))}</option>`).join("")}</select>
+    <div class="small" style="margin:6px 0">${hh.length?`Bilance ${esc(cz(t))}: ${c.V} výher, ${c.R} remíz, ${c.P} proher`:"V datech (tato a minulá sezóna) není žádný vzájemný zápas."}</div>
+    ${hh.map(matchRow).join("")}`:""}
+  </div>`;
+}
+function vTeams(){
+  if(STATE.team) return `<button class="btn ghost" data-back="1" style="margin-bottom:10px">‹ Zpět</button>` + teamDetail(STATE.team);
+  const list = favs.filter(t => teamsOf(CUR).includes(t));
+  return list.map(teamDetail).join("") || `<div class="card empty">Nemáš žádný oblíbený tým z Chance Ligy. Vyber ho v Nastavení.</div>`;
+}
+function vTips(){
+  const k = STATE.tipRound ?? currentKey();
+  const ms = CUR.filter(m => keyOf(m)===k && !isPostponed(m)).sort((a,b)=>ko(a)-ko(b));
+  const rnd = (TIPS.rounds||{})[k];
+  const roundStarted = ms.length && Date.now() >= Math.min(...ms.map(ko));
+  let me=0, ap=0;
+  const rows = ms.map(m => {
+    const t = tips[m.id], lock = isLocked(m), fin = isFinished(m), p = appTip(m);
+    const show = lock || t;
+    const pm = p ? points(t, m) : null, pa = t ? points(p, m) : null;
+    if(pm!=null && pa!=null){ me += pm; ap += pa; }
+    let app;
+    if(!show) app = `🤖 Tip aplikace uvidíš po uložení svého tipu.`;
+    else if(p) app = `🤖 Tip aplikace: <b>${p.h}:${p.a}</b> <span class="small">(vygenerován ${fmtDate(Date.parse(p.generatedAt))}${!roundStarted?", do začátku kola se může upřesnit":""})</span>
+        ${pm!=null&&pa!=null?` · ty <span class="pill p${pm}">${pm} b.</span> aplikace <span class="pill p${pa}">${pa} b.</span>`:""}
+        <details><summary>Proč?</summary><div class="small">${esc(p.why)}</div></details>`;
+    else app = roundStarted || lock ? `🤖 Aplikace na tento zápas netipovala (kolo začalo dřív, než se tipy vygenerovaly).` : `🤖 Aplikace natipuje nejpozději v den před kolem.`;
+    return `<div class="tip"><div class="teams">
+      <div style="text-align:right">${teamName(m.home)}</div>
+      <div class="row" style="gap:4px;flex-wrap:nowrap"><input type="number" inputmode="numeric" min="0" max="20" data-tip="${esc(m.id)}" data-side="h" value="${t?t.h:""}" ${lock?"disabled":""}>:<input type="number" inputmode="numeric" min="0" max="20" data-tip="${esc(m.id)}" data-side="a" value="${t?t.a:""}" ${lock?"disabled":""}></div>
+      <div>${teamName(m.away)}</div></div>
+      <div class="app">${fmtDate(ko(m))}${lock?" · 🔒 uzamčeno":""}${fin?` · výsledek <b>${m.hs}:${m.as}</b>`:""}</div>
+      <div class="app">${app}</div></div>`;
+  }).join("");
+  const anyOpen = ms.some(m => !isLocked(m));
+  let tm=0, ta=0; const hist = [];
+  roundKeys().forEach(kk => {
+    let a=0,b=0,n=0;
+    CUR.filter(m => keyOf(m)===kk && tips[m.id] && appTip(m) && isFinished(m)).forEach(m => { n++; a += points(tips[m.id], m); b += points(appTip(m), m); });
+    if(n){ tm+=a; ta+=b; hist.push({k:kk,a,b,n}); }
+  });
+  return `<div class="card"><h2>Celkové skóre</h2>
+    <div class="score"><div><div class="n">${tm}</div><div class="small muted">Já</div></div><div><div class="n">${ta}</div><div class="small muted">Aplikace</div></div></div>
+    <p class="small muted" style="text-align:center;margin:6px 0 0">3 body za přesný výsledek, 1 bod za správně trefeného vítěze nebo remízu. Počítají se zápasy, kde tipoval/a jsi ty i aplikace.</p></div>
+  <div class="card"><h2>Tipy na kolo</h2>${roundPicker(k,"tipRound")}
+    ${rnd&&rnd.generatedAt?`<div class="small muted">Tipy aplikace pro kolo vygenerovány ${fmtDate(Date.parse(rnd.generatedAt))}${rnd.locked?" · uzamčeny":""}.</div>`:""}
+    ${ms.length?`<div class="small">Skóre kola: <b>${me}</b> já : <b>${ap}</b> aplikace</div>${rows}`:`<div class="empty">Kolo nemá zápasy.</div>`}
+    ${anyOpen?`<div style="margin-top:10px"><button class="btn" data-save="1">Uložit tipy</button> <span id="saved" class="small muted"></span></div>`:""}
+  </div>
+  <div class="card"><h2>Historie kol</h2>${hist.length?`<table><tr><th class="t">Kolo</th><th>Zápasů</th><th>Já</th><th>Aplikace</th><th></th></tr>${hist.slice().reverse().map(h=>`<tr><td class="t">${keyLabel(h.k)}</td><td>${h.n}</td><td class="b">${h.a}</td><td class="b">${h.b}</td><td>${h.a>h.b?"🏆 já":h.a<h.b?"🤖":"🤝"}</td></tr>`).join("")}</table>`:`<div class="muted small">Zatím žádné vyhodnocené kolo.</div>`}</div>`;
+}
+function vSettings(){
+  const ts = teamsOf(CUR);
+  const st = STATUS ? `Poslední běh stahování: ${fmtDate(Date.parse(STATUS.lastRun))} – ${STATUS.ok?"v pořádku":"chyba: "+esc((STATUS.errors||[]).join("; "))}.` : "";
+  return `<div class="card"><h2>Oblíbené týmy (max ${MAX_FAVS})</h2>
+    ${ts.map(t=>`<label class="chk"><input type="checkbox" data-fav="${esc(t)}" ${favs.includes(t)?"checked":""}> ${teamName(t)}</label>`).join("")}</div>
+  <div class="card"><h2>Moje tipy</h2><p class="small">Tipy jsou uložené ${APP?"v této aplikaci":"jen v tomto prohlížeči"} (${Object.keys(tips).length} tipů). Zálohu si stáhni jako soubor a můžeš ji nahrát i do jiného telefonu.</p>
+    <button class="btn ghost" data-export="1">⬇️ Stáhnout zálohu (JSON)</button>
+    <button class="btn ghost" data-import="1">⬆️ Nahrát zálohu</button>
+    <p><button class="btn ghost" style="color:var(--loss)" data-reset="1">Smazat všechny moje tipy</button></p></div>
+  <div class="card"><h2>Data</h2><p class="small">Zdroj: <a href="https://www.thesportsdb.com" target="_blank" rel="noopener">TheSportsDB</a> (bezplatná verze). Stahují se automaticky 4× denně. Data z ${fmtDate(Date.parse(DATA.updated))}. ${st}</p>
+    <button class="btn ghost" data-reload="1">Obnovit</button> ${APP?`<button class="btn ghost" data-appurl="1">Adresa webu</button>`:""} ${DEMO?`<a class="btn ghost" href="./" style="text-decoration:none;display:inline-block">Ukončit ukázku</a>`:""}</div>`;
+}
+function render(){
+  if(!DATA) return;
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.v === STATE.view));
+  const v = {table:vTable, matches:vMatches, teams:vTeams, tips:vTips, settings:vSettings}[STATE.view];
+  document.getElementById("app").innerHTML = (STATE.banner?`<div class="banner">⚠️ ${esc(STATE.banner)}</div>`:"") + v();
+}
+
+// ============ Export / import tipů ============
+function exportTips(){
+  const d = new Date().toISOString().slice(0,10);
+  const json = JSON.stringify({app:"chance-liga-app", version:1, exported:new Date().toISOString(), season:DATA.season, tips}, null, 1);
+  if(APP){ window.AndroidBridge.saveFile(`chance-liga-tipy-${d}.json`, json); return; }   // Android aplikace
+  const blob = new Blob([json], {type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = `chance-liga-tipy-${d}.json`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+document.getElementById("importFile").addEventListener("change", async e => {
+  const f = e.target.files[0]; e.target.value = ""; if(!f) return;
+  try{
+    const o = JSON.parse(await f.text());
+    const t = o && o.app === "chance-liga-app" ? o.tips : null;
+    if(!t || typeof t !== "object") throw new Error("neplatný formát");
+    const clean = {};
+    for(const [id, v] of Object.entries(t)){
+      if(v && Number.isInteger(v.h) && Number.isInteger(v.a) && v.h >= 0 && v.a >= 0 && v.h <= 20 && v.a <= 20) clean[id] = {h:v.h, a:v.a, at:v.at || null};
+    }
+    if(!confirm(`Nahradit současné tipy (${Object.keys(tips).length}) tipy ze souboru (${Object.keys(clean).length})?`)) return;
+    tips = clean; LS.set("tips", tips); render(); alert("Tipy jsou obnovené.");
+  }catch(err){ alert("Soubor nejde načíst: " + err.message); }
+});
+
+// ============ Události ============
+document.getElementById("nav").addEventListener("click", e => {
+  const b = e.target.closest("button"); if(!b) return;
+  STATE.view = b.dataset.v; STATE.team = null; render(); scrollTo(0,0);
+});
+document.getElementById("app").addEventListener("click", e => {
+  const el = e.target.closest("[data-team],[data-back],[data-rstep],[data-save],[data-reload],[data-reset],[data-export],[data-import],[data-appurl]");
+  if(!el) return;
+  const d = el.dataset;
+  if(d.appurl){ window.AndroidBridge.changeUrl(); return; }
+  if(d.team){ STATE.view = "teams"; STATE.team = d.team; STATE.h2h = null; render(); scrollTo(0,0); }
+  else if(d.back){ STATE.team = null; render(); }
+  else if(d.rstep){
+    const ks = roundKeys(), cur = STATE[d.rkey] ?? currentKey();
+    STATE[d.rkey] = ks[Math.max(0, Math.min(ks.length-1, ks.indexOf(cur) + Number(d.rstep)))]; render();
+  }
+  else if(d.save){
+    let n = 0, bad = 0; const vals = {};
+    document.querySelectorAll("input[data-tip]").forEach(i => { (vals[i.dataset.tip] ||= {})[i.dataset.side] = i.value.trim(); });
+    for(const [id, v] of Object.entries(vals)){
+      const m = CUR.find(x => x.id === id); if(!m || isLocked(m)) continue;
+      if(v.h === "" && v.a === ""){ delete tips[id]; continue; }
+      const h = Number(v.h), a = Number(v.a);
+      if(Number.isInteger(h) && Number.isInteger(a) && h>=0 && a>=0 && h<=20 && a<=20){ tips[id] = {h, a, at:new Date().toISOString()}; n++; } else bad++;
+    }
+    LS.set("tips", tips); render();
+    const s = document.getElementById("saved"); if(s) s.textContent = `Uloženo ${n} tipů` + (bad?`, ${bad} neúplných přeskočeno`:"") + ".";
+  }
+  else if(d.reload) load();
+  else if(d.reset){ if(confirm("Opravdu smazat všechny moje tipy? Doporučuji nejdřív stáhnout zálohu.")){ tips = {}; LS.set("tips", tips); render(); } }
+  else if(d.export) exportTips();
+  else if(d.import) document.getElementById("importFile").click();
+});
+document.getElementById("app").addEventListener("change", e => {
+  const el = e.target;
+  if(el.dataset.rsel){ STATE[el.dataset.rsel] = el.value; render(); }
+  else if(el.dataset.h2h){ STATE.h2h = el.value; render(); }
+  else if(el.dataset.fav){
+    const t = el.dataset.fav;
+    if(el.checked){ if(favs.length >= MAX_FAVS){ el.checked = false; alert(`Maximálně ${MAX_FAVS} oblíbených týmů.`); return; } favs.push(t); }
+    else favs = favs.filter(x => x !== t);
+    LS.set("favs", favs);
+  }
+});
+
+if("serviceWorker" in navigator && !DEMO) navigator.serviceWorker.register("sw.js").catch(()=>{});
+load();
+setInterval(() => { if(document.visibilityState === "visible" && STATE.view !== "tips" && STATE.view !== "settings") render(); }, 60000);
+</script>
+</body>
+</html>

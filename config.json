@@ -1,0 +1,26 @@
+{
+  "league_name": "Chance Liga",
+  "league_id": 4631,
+  "season": "2026-2027",
+  "previous_season": "2025-2026",
+  "base_rounds": 30,
+  "tip_days_ahead": 8,
+  "team_names": {
+    "Slavia Prague": "Slavia Praha",
+    "Sparta Prague": "Sparta Praha",
+    "Dukla Prague": "Dukla Praha",
+    "Bohemians 1905": "Bohemians Praha 1905",
+    "Viktoria Plzen": "Viktoria Plzeň",
+    "Mlada Boleslav": "Mladá Boleslav",
+    "Banik Ostrava": "Baník Ostrava",
+    "Hradec Kralove": "Hradec Králové",
+    "Slovacko": "Slovácko",
+    "Zlin": "Zlín"
+  },
+  "foreign_teams": [
+    {"name": "Arsenal", "id": "133604", "enabled": false},
+    {"name": "Barcelona", "id": "133739", "enabled": false},
+    {"name": "Tottenham", "id": "133616", "enabled": false},
+    {"name": "West Ham", "id": "133636", "enabled": false}
+  ]
+}
