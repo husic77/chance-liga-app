@@ -151,6 +151,8 @@ async function load(){
   document.getElementById("updated").textContent = "Data z " + fmtDate(upd);
   if(STATUS && STATUS.ok === false)
     banners.push(`Poslední stažení dat (${fmtDate(Date.parse(STATUS.lastRun))}) se nepovedlo: ${(STATUS.errors||[])[0]||"neznámá chyba"}. Zobrazuji poslední platná data z ${fmtDate(upd)}.`);
+  if(DATA.fetch && DATA.fetch.complete === false)
+    banners.push(`Data se ještě doplňují (staženo ${DATA.fetch.rounds.length} z ${DATA.baseRounds||30} kol) – tabulka zatím není úplná. Doplní se samo během několika automatických běhů.`);
   else if(!DEMO && Date.now() - upd > 36*3600e3)
     banners.push(`Data jsou z ${fmtDate(upd)} – aktualizace déle než 36 hodin neproběhla.`);
   STATE.banner = banners.join(" ");

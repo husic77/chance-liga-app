@@ -3,7 +3,7 @@
 Mobilní webová aplikace pro českou Chance Ligu 2026/27: tabulka (včetně nadstavby), výsledky a termíny, oblíbené týmy (výchozí Slavia) a tipovací hra proti aplikaci.
 
 ## Jak to funguje
-- **GitHub Action** (4× denně) stáhne data z TheSportsDB, zkontroluje je a uloží `data.json`. Pak vygeneruje tipy aplikace do `tips.json` a výsledek běhu zapíše do `status.json`.
+- **GitHub Action** (každé 2 hodiny) stáhne data z TheSportsDB, zkontroluje je a uloží `data.json`. Veřejný klíč TheSportsDB po zhruba 10 dotazech odmítá další, proto jeden běh stáhne nejvýš 9 věcí: nejdřív aktuální kola, pak chybějící kola a nakonec minulou sezónu. Napoprvé se celá data doplní zhruba za 8 běhů (asi 16 hodin, ručním spouštěním rychleji – mezi běhy nech aspoň 5 minut). Pak vygeneruje tipy aplikace do `tips.json` a výsledek běhu zapíše do `status.json`.
 - **Stránka** (`index.html`) čte jen tyto tři soubory. Žádný API klíč ve stránce není.
 - **Moje tipy** se ukládají v prohlížeči telefonu. V Nastavení je jde stáhnout jako soubor JSON a zase nahrát.
 
@@ -42,7 +42,7 @@ Mobilní webová aplikace pro českou Chance Ligu 2026/27: tabulka (včetně nad
 ### 4. První stažení dat
 1. Záložka **Actions**. Pokud se objeví tlačítko **I understand my workflows, go ahead and enable them**, klikni na něj.
 2. Vlevo **Aktualizace dat** → vpravo **Run workflow** → zelené **Run workflow**.
-3. Počkej 3–5 minut (napoprvé se stahuje i minulá sezóna), až bude u běhu zelená fajfka ✅.
+3. Počkej asi 1 minutu, až bude u běhu zelená fajfka ✅. První běh stáhne aktuální kola, zbytek se doplní dalšími běhy.
 4. V repozitáři přibudou `data.json`, `status.json` a (pokud je do 8 dní kolo) `tips.json`.
    Když je u běhu červený křížek ❌, klikni na něj → krok **Stáhnout a zkontrolovat data** ukáže důvod. Stará data zůstanou zachovaná.
 
@@ -56,7 +56,7 @@ Mobilní webová aplikace pro českou Chance Ligu 2026/27: tabulka (včetně nad
 - **Android (Chrome):** otevři adresu → menu ⋮ → **Přidat na plochu** / **Nainstalovat aplikaci**.
 - **iPhone (Safari):** tlačítko Sdílet → **Přidat na plochu**.
 
-Hotovo. Data se dál aktualizují sama (zhruba v 8:00, 14:00, 20:00 a 23:30 v zimním čase; GitHub může běh o pár minut posunout). GitHub ti pošle e-mail, když běh selže.
+Hotovo. Data se dál aktualizují sama každé 2 hodiny (GitHub může běh o pár minut posunout). GitHub ti pošle e-mail, když běh selže.
 
 ### Volitelné: vlastní API klíč
 Používá se veřejný bezplatný klíč `123`. Pokud si někdy koupíš vlastní: **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, název `THESPORTSDB_KEY`, hodnota = klíč.

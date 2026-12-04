@@ -146,8 +146,41 @@ class TestTips(unittest.TestCase):
         self.assertEqual(tips["rounds"]["N4"]["tips"], {})
 
 
+class FakeApi:
+    """Napodobí TheSportsDB nad ukázkovými daty; limit = po kolika dotazech přijde 429."""
+
+    def __init__(self, data=None, limit=9, next_r=None, fail_round=None):
+        self.data = data if data is not None else raw_matches()
+        self.limit, self.calls, self.next_r, self.fail_round = limit, 0, next_r, fail_round
+
+    def _tick(self):
+        self.calls += 1
+        if self.calls > self.limit:
+            raise fetch.RateLimited("429")
+
+    def next_round(self, league):
+        self._tick()
+        return self.next_r
+
+    def round(self, league, season, r):
+        self._tick()
+        if r == self.fail_round:
+            raise RuntimeError("API nedostupné")
+        return [dict(m) for m in self.data if m["round"] == r and season == "2025-2026"]
+
+    def foreign(self, teams):
+        return []
+
+
+def raw_matches():
+    ms = matches()
+    for m in ms:
+        m.pop("phase")
+    return ms
+
+
 class TestRun(unittest.TestCase):
-    """Celý běh fetch.py v dočasné složce: chyba nesmí přepsat data.json."""
+    """Celý běh fetch.py v dočasné složce."""
 
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
@@ -162,23 +195,40 @@ class TestRun(unittest.TestCase):
         common.ROOT = self.old_root
         shutil.rmtree(self.tmp)
 
-    def raw(self):
-        ms = matches()
-        for m in ms:
-            m.pop("phase")
-        return ms
+    def fill(self):
+        for _ in range(10):
+            self.assertEqual(fetch.run(api=FakeApi()), 0)
+            if common.load_json("data.json")["fetch"]["complete"]:
+                return
+        self.fail("data se nedoplnila")
 
-    def test_ok_run_writes_data(self):
-        self.assertEqual(fetch.run(fetch=lambda *_: self.raw(), fetch_foreign_fn=lambda _: []), 0)
-        self.assertEqual(len(common.load_json("data.json")["matches"]), len(SAMPLE["matches"]))
+    def test_incremental_fill(self):
+        self.assertEqual(fetch.run(api=FakeApi(next_r=17)), 0)
+        d = common.load_json("data.json")
+        self.assertFalse(d["fetch"]["complete"])
+        self.assertIn(17, d["fetch"]["rounds"])          # aktuální kolo jako první
+        self.assertLessEqual(len(d["fetch"]["rounds"]), 9)
         self.assertTrue(common.load_json("status.json")["ok"])
+        self.fill()
+        d = common.load_json("data.json")
+        self.assertEqual(len(d["matches"]), len(SAMPLE["matches"]))
+        self.assertEqual({m["id"]: m["phase"] for m in d["matches"]}, {m["id"]: m["phase"] for m in SAMPLE["matches"]})
+
+    def test_complete_run_fetches_few_rounds(self):
+        self.fill()
+        api = FakeApi(limit=100, next_r=4)
+        self.assertEqual(fetch.run(api=api), 0)
+        self.assertLessEqual(api.calls, 8)
 
     def test_bad_data_keeps_old_file(self):
-        fetch.run(fetch=lambda *_: self.raw(), fetch_foreign_fn=lambda _: [])
+        self.fill()
         with open(os.path.join(self.tmp, "data.json"), "rb") as f:
             before = f.read()
-        bad = self.raw(); bad[0]["hs"] = 99
-        self.assertEqual(fetch.run(fetch=lambda *_: bad, fetch_foreign_fn=lambda _: []), 1)
+        bad = raw_matches()
+        for m in bad:
+            if m["round"] == 4:
+                m["hs"] = 99
+        self.assertEqual(fetch.run(api=FakeApi(data=bad, limit=100, next_r=4)), 1)
         with open(os.path.join(self.tmp, "data.json"), "rb") as f:
             self.assertEqual(f.read(), before)
         st = common.load_json("status.json")
@@ -186,12 +236,14 @@ class TestRun(unittest.TestCase):
         self.assertTrue(st["errors"])
 
     def test_network_error_keeps_old_file(self):
-        fetch.run(fetch=lambda *_: self.raw(), fetch_foreign_fn=lambda _: [])
-        def boom(*_):
-            raise RuntimeError("API nedostupné")
-        self.assertEqual(fetch.run(fetch=boom), 1)
+        self.fill()
+        self.assertEqual(fetch.run(api=FakeApi(next_r=5, fail_round=5)), 1)
         self.assertEqual(len(common.load_json("data.json")["matches"]), len(SAMPLE["matches"]))
         self.assertIn("API nedostupné", common.load_json("status.json")["errors"][0])
+
+    def test_rate_limit_without_any_data_fails(self):
+        self.assertEqual(fetch.run(api=FakeApi(limit=0)), 1)
+        self.assertFalse(os.path.exists(os.path.join(self.tmp, "data.json")))
 
 
 if __name__ == "__main__":

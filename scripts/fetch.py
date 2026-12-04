@@ -1,5 +1,7 @@
 """Stáhne data Chance Ligy z TheSportsDB, zkontroluje je a uloží do data.json.
 
+- Stahuje postupně: každý běh nejvýš MAX_REQUESTS dotazů (nejdřív aktuální kola,
+  pak chybějící kola, pak minulou sezónu). Celá sezóna se doplní během několika běhů.
 - Při chybě nebo nesmyslných datech NEPŘEPÍŠE data.json, chybu zaloguje
   a zapíše do status.json (stránka ji pak zobrazí).
 - API klíč se čte z proměnné prostředí THESPORTSDB_KEY (výchozí veřejný klíč "123").
@@ -22,36 +24,77 @@ log = logging.getLogger("fetch")
 
 KEY = os.environ.get("THESPORTSDB_KEY") or "123"
 BASE = f"https://www.thesportsdb.com/api/v1/json/{KEY}"
-PAUSE = 4              # bezplatný limit je sdílený – max 15 požadavků/min
-ATTEMPTS = 6
-RATE_LIMIT_WAIT = 65   # při odpovědi 429 počkat přes minutu
+PAUSE = 4              # pauza mezi dotazy (s)
+MAX_REQUESTS = 9       # nejvýš tolik dotazů za jeden běh (veřejný klíč 429 po ~10 dotazech)
+RATE_LIMIT_WAIT = 65   # při odpovědi 429 jednou počkat přes minutu
 MAX_ROUND = 40
-STOP_AFTER_EMPTY = 3
 NADSTAVBA_ROUNDS = 5   # Rozpis LFA 2026/27, čl. 2.5: skupiny se hrají jednokolově (5 kol)
 
 
 # ---------------------------------------------------------------- stahování
-def get(url_path):
-    url = f"{BASE}/{url_path}"
-    last_err = None
-    for attempt in range(ATTEMPTS):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "chance-liga-app"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                body = r.read().decode("utf-8")
-            time.sleep(PAUSE)
-            return json.loads(body) if body.strip() else {}
-        except urllib.error.HTTPError as e:
-            last_err = e
-            # 429 = příliš mnoho požadavků (veřejný klíč sdílí víc lidí) -> počkat minutu
-            wait = RATE_LIMIT_WAIT if e.code == 429 else 10 * (attempt + 1)
-            log.warning("Pokus %d selhal (%s): %s – čekám %d s", attempt + 1, url_path, e, wait)
-            time.sleep(wait)
-        except Exception as e:  # noqa: BLE001
-            last_err = e
-            log.warning("Pokus %d selhal (%s): %s", attempt + 1, url_path, e)
-            time.sleep(10 * (attempt + 1))
-    raise RuntimeError(f"Stahování selhalo: {url_path}: {last_err}")
+class RateLimited(Exception):
+    """TheSportsDB odmítá další dotazy (429) nebo došel rozpočet dotazů pro tento běh."""
+
+
+class Api:
+    """Volání TheSportsDB s rozpočtem dotazů na jeden běh.
+
+    Veřejný klíč 123 sdílí víc lidí a TheSportsDB po zhruba 10 dotazech odpovídá 429.
+    Proto jeden běh udělá nejvýš MAX_REQUESTS dotazů a zbytek dostahuje příští běh.
+    """
+
+    def __init__(self, budget=None):
+        self.left = MAX_REQUESTS if budget is None else budget
+
+    def get(self, url_path):
+        url = f"{BASE}/{url_path}"
+        last_err = None
+        for attempt in range(3):
+            if self.left <= 0:
+                raise RateLimited("vyčerpán rozpočet dotazů pro tento běh")
+            self.left -= 1
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "chance-liga-app"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    body = r.read().decode("utf-8")
+                time.sleep(PAUSE)
+                return json.loads(body) if body.strip() else {}
+            except urllib.error.HTTPError as e:
+                last_err = e
+                if e.code == 429:
+                    if attempt >= 1:
+                        raise RateLimited(f"TheSportsDB odmítá dotazy (429) u {url_path}") from e
+                    log.warning("429 u %s – čekám %d s", url_path, RATE_LIMIT_WAIT)
+                    time.sleep(RATE_LIMIT_WAIT)
+                else:
+                    log.warning("Pokus %d selhal (%s): %s", attempt + 1, url_path, e)
+                    time.sleep(10 * (attempt + 1))
+            except Exception as e:  # noqa: BLE001
+                last_err = e
+                log.warning("Pokus %d selhal (%s): %s", attempt + 1, url_path, e)
+                time.sleep(10 * (attempt + 1))
+        raise RuntimeError(f"Stahování selhalo: {url_path}: {last_err}")
+
+    def round(self, league_id, season, r):
+        events = (self.get(f"eventsround.php?id={league_id}&r={r}&s={season}") or {}).get("events") or []
+        return [match_from_event(e) for e in events]
+
+    def next_round(self, league_id):
+        events = (self.get(f"eventsnextleague.php?id={league_id}") or {}).get("events") or []
+        rounds = [to_int(e.get("intRound")) for e in events if to_int(e.get("intRound"))]
+        return min(rounds) if rounds else None
+
+    def foreign(self, teams):
+        out = []
+        for t in teams:
+            if not t.get("enabled"):
+                continue
+            last = (self.get(f"eventslast.php?id={t['id']}") or {}).get("results") or []
+            nxt = (self.get(f"eventsnext.php?id={t['id']}") or {}).get("events") or []
+            out.append({"id": t["id"], "name": t["name"],
+                        "last": [match_from_event(e) | {"league": e.get("strLeague")} for e in last],
+                        "next": [match_from_event(e) | {"league": e.get("strLeague")} for e in nxt]})
+        return out
 
 
 def to_int(v):
@@ -80,32 +123,39 @@ def match_from_event(e):
     }
 
 
-def fetch_season(league_id, season):
-    matches, empty = [], 0
-    for r in range(1, MAX_ROUND + 1):
-        events = (get(f"eventsround.php?id={league_id}&r={r}&s={season}") or {}).get("events") or []
-        if not events:
-            empty += 1
-            if (matches and empty >= STOP_AFTER_EMPTY) or (not matches and r >= 5):
-                break
+def plan_rounds(state, matches, next_r, base_rounds, now=None):
+    """Pořadí kol ke stažení: nejdřív "horká" kola (aktuální ± 1, zápasy kolem dneška
+    a odehrané bez výsledku), pak dosud nestažená kola a nakonec 2 kola na obnovu
+    (dokola, aby se zachytily přeložené zápasy)."""
+    now = now or now_utc()
+    allr = list(range(1, base_rounds + 1))
+    fetched = set(state.get("rounds", []))
+    hot = []
+    if next_r:
+        hot += [r for r in (next_r, next_r - 1, next_r + 1) if 1 <= r <= base_rounds]
+    for m in sorted(matches, key=lambda x: x.get("kickoff") or ""):
+        ko = parse_ts(m.get("kickoff"))
+        r = m.get("round")
+        if not ko or r is None or not 1 <= r <= base_rounds:
             continue
-        empty = 0
-        matches.extend(match_from_event(e) for e in events)
-        log.info("  %s kolo %d: %d zápasů", season, r, len(events))
-    return matches
+        pending = ko < now and m.get("hs") is None and not is_postponed(m)
+        if pending or now - timedelta(days=3) <= ko <= now + timedelta(days=9):
+            hot.append(r)
+    missing = [r for r in allr if r not in fetched]
+    cursor = state.get("cursor", 0)
+    rot = [allr[(cursor + i) % len(allr)] for i in range(len(allr))]
+    order = []
+    for r in hot + missing + rot[:2]:
+        if r not in order:
+            order.append(r)
+    return order
 
 
-def fetch_foreign(teams):
-    out = []
-    for t in teams:
-        if not t.get("enabled"):
-            continue
-        last = (get(f"eventslast.php?id={t['id']}") or {}).get("results") or []
-        nxt = (get(f"eventsnext.php?id={t['id']}") or {}).get("events") or []
-        out.append({"id": t["id"], "name": t["name"],
-                    "last": [match_from_event(e) | {"league": e.get("strLeague")} for e in last],
-                    "next": [match_from_event(e) | {"league": e.get("strLeague")} for e in nxt]})
-    return out
+def merge_round(matches, r, new):
+    """Nahradí zápasy kola r (obou fází – nadstavba má stejná čísla kol) novými."""
+    if not new:
+        return matches
+    return [m for m in matches if m.get("round") != r] + new
 
 
 # ---------------------------------------------------------------- nadstavba
@@ -205,38 +255,81 @@ def write_status(ok, errors=(), warnings=(), data_updated=None):
                               "warnings": list(warnings), "dataUpdated": data_updated})
 
 
-def run(fetch=fetch_season, fetch_foreign_fn=fetch_foreign):
+def run(api=None, now=None):
+    api = api or Api()
+    now = now or now_utc()
     cfg = load_json("config.json")
     old = load_json("data.json", {}) or {}
-    season, prev = cfg["season"], cfg.get("previous_season")
+    league, season, prev = cfg["league_id"], cfg["season"], cfg.get("previous_season")
     base_rounds = cfg.get("base_rounds", 30)
-    old_current = old.get("matches") if old.get("season") == season else None
+    same = old.get("season") == season
+    old_current = old.get("matches") if same else None
+    matches = [dict(m) for m in (old_current or [])]
+    state = dict(old.get("fetch") or {}) if same else {}
+    state.setdefault("rounds", [])
+    previous = [dict(m) for m in (old.get("previous") or [])] if old.get("previousSeason") == prev else []
+    if old.get("previousSeason") != prev:
+        state["prevRounds"] = []
+    state.setdefault("prevRounds", [])
 
+    warnings, fetched_now, limited = [], [], None
     try:
-        log.info("Stahuji sezónu %s …", season)
-        current = assign_phases(fetch(cfg["league_id"], season), base_rounds)
+        try:
+            next_r = api.next_round(league)
+        except RateLimited:
+            raise
+        except Exception as e:  # noqa: BLE001
+            warnings.append(f"Nepodařilo se zjistit aktuální kolo: {e}")
+            next_r = None
+        order = plan_rounds(state, matches, next_r, base_rounds, now)
+        log.info("Aktuální kolo podle API: %s, plán kol: %s", next_r, order)
+        for r in order:
+            new = api.round(league, season, r)
+            matches = merge_round(matches, r, new)
+            if r not in state["rounds"]:
+                state["rounds"].append(r)
+            fetched_now.append(r)
+            log.info("  %s kolo %d: %d zápasů", season, r, len(new))
+        # minulá sezóna: až po dokončení té aktuální, se zbývajícím rozpočtem
+        if prev and all(x in state["rounds"] for x in range(1, base_rounds + 1)):
+            for r in range(1, base_rounds + 1):
+                if r in state["prevRounds"]:
+                    continue
+                new = api.round(league, prev, r)
+                previous = merge_round(previous, r, [dict(m) for m in new])
+                state["prevRounds"].append(r)
+                log.info("  %s kolo %d: %d zápasů", prev, r, len(new))
+    except RateLimited as e:
+        limited = str(e)
+        log.warning("%s – zbytek se stáhne při dalším běhu.", e)
     except Exception as e:  # noqa: BLE001
         log.error("%s", e)
-        write_status(False, [str(e)], data_updated=old.get("updated"))
+        if not fetched_now:
+            write_status(False, [str(e)], warnings, old.get("updated"))
+            return 1
+        warnings.append(str(e))
+
+    if not fetched_now and not matches:
+        msg = limited or "Nepodařilo se stáhnout žádná data."
+        write_status(False, [msg], warnings, old.get("updated"))
         return 1
 
-    errors, warnings = validate(current, season, old_current, base_rounds)
+    state["rounds"] = sorted(set(state["rounds"]))
+    state["prevRounds"] = sorted(set(state["prevRounds"]))
+    state["complete"] = all(r in state["rounds"] for r in range(1, base_rounds + 1))
+    state["prevComplete"] = not prev or all(r in state["prevRounds"] for r in range(1, base_rounds + 1))
+    # posunout ukazatel obnovy o 2 kola
+    state["cursor"] = (state.get("cursor", 0) + 2) % base_rounds
 
-    previous = old.get("previous") or []
-    if prev and not errors and (not previous or old.get("previousSeason") != prev):
-        try:
-            log.info("Stahuji minulou sezónu %s …", prev)
-            p = assign_phases(fetch(cfg["league_id"], prev), base_rounds)
-            perr, _ = validate(p, prev, None, base_rounds)
-            if perr:
-                warnings.append("Minulá sezóna nevypadá v pořádku, nepoužívám ji: " + perr[0])
-            else:
-                previous = p
-        except Exception as e:  # noqa: BLE001
-            warnings.append(f"Minulou sezónu se nepodařilo stáhnout: {e}")
-
-    for w in warnings:
-        log.warning("%s", w)
+    matches = assign_phases(matches, base_rounds)
+    previous = assign_phases(previous, base_rounds) if previous else []
+    errors, w2 = validate(matches, season, old_current, base_rounds)
+    warnings += w2
+    if previous:
+        perr, _ = validate(previous, prev, None, base_rounds)
+        if perr:
+            warnings.append("Minulá sezóna nevypadá v pořádku, nepoužívám ji: " + perr[0])
+            previous, state["prevRounds"], state["prevComplete"] = [], [], False
     if errors:
         for e in errors:
             log.error("%s", e)
@@ -244,12 +337,17 @@ def run(fetch=fetch_season, fetch_foreign_fn=fetch_foreign):
         write_status(False, errors, warnings, old.get("updated"))
         return 1
 
-    try:
-        foreign = fetch_foreign_fn(cfg.get("foreign_teams", []))
-    except Exception as e:  # noqa: BLE001
-        warnings.append(f"Zahraniční týmy: {e}")
-        foreign = old.get("foreign", [])
+    foreign = old.get("foreign", [])
+    if state["complete"] and not limited:
+        try:
+            foreign = api.foreign(cfg.get("foreign_teams", []))
+        except Exception as e:  # noqa: BLE001
+            warnings.append(f"Zahraniční týmy: {e}")
 
+    if limited:
+        warnings.append(f"Limit TheSportsDB: {limited}. Staženo {len(fetched_now)} kol, zbytek příště.")
+    for w in warnings:
+        log.warning("%s", w)
     updated = iso(now_utc())
     save_json("data.json", {
         "updated": updated,
@@ -258,12 +356,14 @@ def run(fetch=fetch_season, fetch_foreign_fn=fetch_foreign):
         "previousSeason": prev,
         "baseRounds": base_rounds,
         "names": cfg.get("team_names", {}),
-        "matches": current,
+        "fetch": state,
+        "matches": matches,
         "previous": previous,
         "foreign": foreign,
     })
     write_status(True, [], warnings, updated)
-    log.info("Hotovo: %d zápasů, minulá sezóna %d.", len(current), len(previous))
+    log.info("Hotovo: %d zápasů (%d/%d kol), minulá sezóna %d zápasů.",
+             len(matches), len(state["rounds"]), base_rounds, len(previous))
     return 0
 
 
