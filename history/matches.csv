@@ -1,4 +1,964 @@
 match_id,season,competition,stage,round,date,time,home_id,away_id,home_name,away_name,ft_home,ft_away,ht_home,ht_away,odds_home,odds_draw,odds_away,source
+2014-07-25-bohemians-1905-sparta-praha,2014-2015,CZE1,Z,1,2014-07-25,18:00,bohemians-1905,sparta-praha,Bohemians Praha 1905,Sparta Praha,1,2,,,,,,fbref
+2014-07-25-dukla-praha-banik-ostrava,2014-2015,CZE1,Z,1,2014-07-25,20:15,dukla-praha,banik-ostrava,Dukla Praha,Baník Ostrava,0,0,0,0,,,,fbref
+2014-07-26-hradec-kralove-teplice,2014-2015,CZE1,Z,1,2014-07-26,17:00,hradec-kralove,teplice,Hradec Králové,Teplice,0,0,0,0,,,,fbref
+2014-07-26-jablonec-zbrojovka-brno,2014-2015,CZE1,Z,1,2014-07-26,17:00,jablonec,zbrojovka-brno,Jablonec,Zbrojovka Brno,2,0,,,,,,fbref
+2014-07-26-pribram-viktoria-plzen,2014-2015,CZE1,Z,1,2014-07-26,17:00,pribram,viktoria-plzen,Příbram,Viktoria Plzeň,2,2,,,,,,fbref
+2014-07-26-slovacko-slavia-praha,2014-2015,CZE1,Z,1,2014-07-26,20:15,slovacko,slavia-praha,Slovácko,Slavia Praha,1,2,,,,,,fbref
+2014-07-27-jihlava-mlada-boleslav,2014-2015,CZE1,Z,1,2014-07-27,17:00,jihlava,mlada-boleslav,Jihlava,Mladá Boleslav,0,1,,,,,,fbref
+2014-07-27-ceske-budejovice-slovan-liberec,2014-2015,CZE1,Z,1,2014-07-27,20:15,ceske-budejovice,slovan-liberec,České Budějovice,Slovan Liberec,1,1,,,,,,fbref
+2014-08-01-slavia-praha-banik-ostrava,2014-2015,CZE1,Z,2,2014-08-01,20:15,slavia-praha,banik-ostrava,Slavia Praha,Baník Ostrava,3,1,,,,,,fbref
+2014-08-02-slovacko-bohemians-1905,2014-2015,CZE1,Z,2,2014-08-02,17:00,slovacko,bohemians-1905,Slovácko,Bohemians Praha 1905,4,1,,,,,,fbref
+2014-08-02-zbrojovka-brno-hradec-kralove,2014-2015,CZE1,Z,2,2014-08-02,17:00,zbrojovka-brno,hradec-kralove,Zbrojovka Brno,Hradec Králové,3,0,,,,,,fbref
+2014-08-02-sparta-praha-jihlava,2014-2015,CZE1,Z,2,2014-08-02,20:15,sparta-praha,jihlava,Sparta Praha,Jihlava,3,0,,,,,,fbref
+2014-08-03-mlada-boleslav-dukla-praha,2014-2015,CZE1,Z,2,2014-08-03,17:00,mlada-boleslav,dukla-praha,Mladá Boleslav,Dukla Praha,0,1,,,,,,fbref
+2014-08-03-slovan-liberec-pribram,2014-2015,CZE1,Z,2,2014-08-03,17:00,slovan-liberec,pribram,Slovan Liberec,Příbram,0,0,0,0,,,,fbref
+2014-08-03-viktoria-plzen-jablonec,2014-2015,CZE1,Z,2,2014-08-03,20:15,viktoria-plzen,jablonec,Viktoria Plzeň,Jablonec,3,1,,,,,,fbref
+2014-08-08-jihlava-bohemians-1905,2014-2015,CZE1,Z,3,2014-08-08,18:00,jihlava,bohemians-1905,Jihlava,Bohemians Praha 1905,1,2,,,,,,fbref
+2014-08-08-banik-ostrava-teplice,2014-2015,CZE1,Z,3,2014-08-08,20:15,banik-ostrava,teplice,Baník Ostrava,Teplice,1,1,,,,,,fbref
+2014-08-09-dukla-praha-zbrojovka-brno,2014-2015,CZE1,Z,3,2014-08-09,17:00,dukla-praha,zbrojovka-brno,Dukla Praha,Zbrojovka Brno,1,1,,,,,,fbref
+2014-08-09-jablonec-slovacko,2014-2015,CZE1,Z,3,2014-08-09,17:00,jablonec,slovacko,Jablonec,Slovácko,1,1,,,,,,fbref
+2014-08-09-pribram-sparta-praha,2014-2015,CZE1,Z,3,2014-08-09,20:15,pribram,sparta-praha,Příbram,Sparta Praha,0,1,,,,,,fbref
+2014-08-10-ceske-budejovice-viktoria-plzen,2014-2015,CZE1,Z,3,2014-08-10,17:00,ceske-budejovice,viktoria-plzen,České Budějovice,Viktoria Plzeň,0,4,,,,,,fbref
+2014-08-10-hradec-kralove-mlada-boleslav,2014-2015,CZE1,Z,3,2014-08-10,17:00,hradec-kralove,mlada-boleslav,Hradec Králové,Mladá Boleslav,0,0,0,0,,,,fbref
+2014-08-10-slavia-praha-slovan-liberec,2014-2015,CZE1,Z,3,2014-08-10,20:15,slavia-praha,slovan-liberec,Slavia Praha,Slovan Liberec,4,1,,,,,,fbref
+2014-08-15-slovan-liberec-dukla-praha,2014-2015,CZE1,Z,4,2014-08-15,18:00,slovan-liberec,dukla-praha,Slovan Liberec,Dukla Praha,0,0,0,0,,,,fbref
+2014-08-15-sparta-praha-banik-ostrava,2014-2015,CZE1,Z,4,2014-08-15,20:20,sparta-praha,banik-ostrava,Sparta Praha,Baník Ostrava,0,1,,,,,,fbref
+2014-08-16-bohemians-1905-jablonec,2014-2015,CZE1,Z,4,2014-08-16,17:00,bohemians-1905,jablonec,Bohemians Praha 1905,Jablonec,1,2,,,,,,fbref
+2014-08-16-mlada-boleslav-pribram,2014-2015,CZE1,Z,4,2014-08-16,17:00,mlada-boleslav,pribram,Mladá Boleslav,Příbram,4,1,,,,,,fbref
+2014-08-16-slovacko-jihlava,2014-2015,CZE1,Z,4,2014-08-16,17:00,slovacko,jihlava,Slovácko,Jihlava,2,0,,,,,,fbref
+2014-08-16-zbrojovka-brno-ceske-budejovice,2014-2015,CZE1,Z,4,2014-08-16,17:00,zbrojovka-brno,ceske-budejovice,Zbrojovka Brno,České Budějovice,2,2,,,,,,fbref
+2014-08-16-teplice-slavia-praha,2014-2015,CZE1,Z,4,2014-08-16,20:45,teplice,slavia-praha,Teplice,Slavia Praha,2,1,,,,,,fbref
+2014-08-17-viktoria-plzen-hradec-kralove,2014-2015,CZE1,Z,4,2014-08-17,20:15,viktoria-plzen,hradec-kralove,Viktoria Plzeň,Hradec Králové,4,0,,,,,,fbref
+2014-08-22-banik-ostrava-zbrojovka-brno,2014-2015,CZE1,Z,5,2014-08-22,18:00,banik-ostrava,zbrojovka-brno,Baník Ostrava,Zbrojovka Brno,1,0,,,,,,fbref
+2014-08-22-teplice-slovan-liberec,2014-2015,CZE1,Z,5,2014-08-22,20:15,teplice,slovan-liberec,Teplice,Slovan Liberec,2,2,,,,,,fbref
+2014-08-23-ceske-budejovice-mlada-boleslav,2014-2015,CZE1,Z,5,2014-08-23,17:00,ceske-budejovice,mlada-boleslav,České Budějovice,Mladá Boleslav,2,1,,,,,,fbref
+2014-08-23-hradec-kralove-slovacko,2014-2015,CZE1,Z,5,2014-08-23,17:00,hradec-kralove,slovacko,Hradec Králové,Slovácko,2,0,,,,,,fbref
+2014-08-23-jablonec-jihlava,2014-2015,CZE1,Z,5,2014-08-23,17:00,jablonec,jihlava,Jablonec,Jihlava,2,0,,,,,,fbref
+2014-08-23-pribram-bohemians-1905,2014-2015,CZE1,Z,5,2014-08-23,17:00,pribram,bohemians-1905,Příbram,Bohemians Praha 1905,2,3,,,,,,fbref
+2014-08-23-slavia-praha-viktoria-plzen,2014-2015,CZE1,Z,5,2014-08-23,20:15,slavia-praha,viktoria-plzen,Slavia Praha,Viktoria Plzeň,1,0,,,,,,fbref
+2014-08-24-dukla-praha-sparta-praha,2014-2015,CZE1,Z,5,2014-08-24,20:15,dukla-praha,sparta-praha,Dukla Praha,Sparta Praha,1,0,,,,,,fbref
+2014-08-29-zbrojovka-brno-teplice,2014-2015,CZE1,Z,6,2014-08-29,18:00,zbrojovka-brno,teplice,Zbrojovka Brno,Teplice,1,1,,,,,,fbref
+2014-08-29-jihlava-ceske-budejovice,2014-2015,CZE1,Z,6,2014-08-29,20:15,jihlava,ceske-budejovice,Jihlava,České Budějovice,0,0,0,0,,,,fbref
+2014-08-30-bohemians-1905-hradec-kralove,2014-2015,CZE1,Z,6,2014-08-30,17:00,bohemians-1905,hradec-kralove,Bohemians Praha 1905,Hradec Králové,1,1,,,,,,fbref
+2014-08-30-slovacko-pribram,2014-2015,CZE1,Z,6,2014-08-30,17:00,slovacko,pribram,Slovácko,Příbram,4,1,,,,,,fbref
+2014-08-30-slovan-liberec-banik-ostrava,2014-2015,CZE1,Z,6,2014-08-30,17:00,slovan-liberec,banik-ostrava,Slovan Liberec,Baník Ostrava,6,0,,,,,,fbref
+2014-08-30-mlada-boleslav-slavia-praha,2014-2015,CZE1,Z,6,2014-08-30,20:15,mlada-boleslav,slavia-praha,Mladá Boleslav,Slavia Praha,2,1,,,,,,fbref
+2014-08-31-sparta-praha-jablonec,2014-2015,CZE1,Z,6,2014-08-31,15:45,sparta-praha,jablonec,Sparta Praha,Jablonec,2,0,,,,,,fbref
+2014-08-31-viktoria-plzen-dukla-praha,2014-2015,CZE1,Z,6,2014-08-31,17:00,viktoria-plzen,dukla-praha,Viktoria Plzeň,Dukla Praha,2,1,,,,,,fbref
+2014-09-02-teplice-ceske-budejovice,2014-2015,CZE1,Z,2,2014-09-02,18:00,teplice,ceske-budejovice,Teplice,České Budějovice,4,0,,,,,,fbref
+2014-09-12-slavia-praha-zbrojovka-brno,2014-2015,CZE1,Z,7,2014-09-12,20:15,slavia-praha,zbrojovka-brno,Slavia Praha,Zbrojovka Brno,1,3,,,,,,fbref
+2014-09-13-banik-ostrava-mlada-boleslav,2014-2015,CZE1,Z,7,2014-09-13,17:00,banik-ostrava,mlada-boleslav,Baník Ostrava,Mladá Boleslav,1,0,,,,,,fbref
+2014-09-13-ceske-budejovice-slovacko,2014-2015,CZE1,Z,7,2014-09-13,17:00,ceske-budejovice,slovacko,České Budějovice,Slovácko,2,2,,,,,,fbref
+2014-09-13-dukla-praha-bohemians-1905,2014-2015,CZE1,Z,7,2014-09-13,17:00,dukla-praha,bohemians-1905,Dukla Praha,Bohemians Praha 1905,0,1,,,,,,fbref
+2014-09-13-hradec-kralove-jihlava,2014-2015,CZE1,Z,7,2014-09-13,17:00,hradec-kralove,jihlava,Hradec Králové,Jihlava,0,3,,,,,,fbref
+2014-09-13-pribram-jablonec,2014-2015,CZE1,Z,7,2014-09-13,17:00,pribram,jablonec,Příbram,Jablonec,1,4,,,,,,fbref
+2014-09-13-teplice-sparta-praha,2014-2015,CZE1,Z,7,2014-09-13,20:15,teplice,sparta-praha,Teplice,Sparta Praha,0,0,0,0,,,,fbref
+2014-09-15-slovan-liberec-viktoria-plzen,2014-2015,CZE1,Z,7,2014-09-15,19:00,slovan-liberec,viktoria-plzen,Slovan Liberec,Viktoria Plzeň,1,1,,,,,,fbref
+2014-09-19-mlada-boleslav-teplice,2014-2015,CZE1,Z,8,2014-09-19,20:15,mlada-boleslav,teplice,Mladá Boleslav,Teplice,3,0,,,,,,fbref
+2014-09-20-jablonec-ceske-budejovice,2014-2015,CZE1,Z,8,2014-09-20,17:00,jablonec,ceske-budejovice,Jablonec,České Budějovice,0,0,0,0,,,,fbref
+2014-09-20-jihlava-pribram,2014-2015,CZE1,Z,8,2014-09-20,17:00,jihlava,pribram,Jihlava,Příbram,0,1,,,,,,fbref
+2014-09-20-slovacko-dukla-praha,2014-2015,CZE1,Z,8,2014-09-20,17:00,slovacko,dukla-praha,Slovácko,Dukla Praha,5,1,,,,,,fbref
+2014-09-20-zbrojovka-brno-slovan-liberec,2014-2015,CZE1,Z,8,2014-09-20,17:00,zbrojovka-brno,slovan-liberec,Zbrojovka Brno,Slovan Liberec,1,0,,,,,,fbref
+2014-09-20-bohemians-1905-slavia-praha,2014-2015,CZE1,Z,8,2014-09-20,20:15,bohemians-1905,slavia-praha,Bohemians Praha 1905,Slavia Praha,2,0,,,,,,fbref
+2014-09-21-viktoria-plzen-banik-ostrava,2014-2015,CZE1,Z,8,2014-09-21,15:45,viktoria-plzen,banik-ostrava,Viktoria Plzeň,Baník Ostrava,2,0,,,,,,fbref
+2014-09-21-sparta-praha-hradec-kralove,2014-2015,CZE1,Z,8,2014-09-21,17:00,sparta-praha,hradec-kralove,Sparta Praha,Hradec Králové,3,1,,,,,,fbref
+2014-09-26-teplice-slovacko,2014-2015,CZE1,Z,9,2014-09-26,20:15,teplice,slovacko,Teplice,Slovácko,4,0,,,,,,fbref
+2014-09-27-ceske-budejovice-pribram,2014-2015,CZE1,Z,9,2014-09-27,14:00,ceske-budejovice,pribram,České Budějovice,Příbram,0,3,,,,,,fbref
+2014-09-27-banik-ostrava-bohemians-1905,2014-2015,CZE1,Z,9,2014-09-27,15:00,banik-ostrava,bohemians-1905,Baník Ostrava,Bohemians Praha 1905,1,0,,,,,,fbref
+2014-09-27-dukla-praha-jihlava,2014-2015,CZE1,Z,9,2014-09-27,15:00,dukla-praha,jihlava,Dukla Praha,Jihlava,4,1,,,,,,fbref
+2014-09-27-hradec-kralove-jablonec,2014-2015,CZE1,Z,9,2014-09-27,15:00,hradec-kralove,jablonec,Hradec Králové,Jablonec,0,2,,,,,,fbref
+2014-09-27-zbrojovka-brno-viktoria-plzen,2014-2015,CZE1,Z,9,2014-09-27,15:00,zbrojovka-brno,viktoria-plzen,Zbrojovka Brno,Viktoria Plzeň,2,3,,,,,,fbref
+2014-09-27-slavia-praha-sparta-praha,2014-2015,CZE1,Z,9,2014-09-27,18:00,slavia-praha,sparta-praha,Slavia Praha,Sparta Praha,0,2,,,,,,fbref
+2014-09-28-slovan-liberec-mlada-boleslav,2014-2015,CZE1,Z,9,2014-09-28,17:30,slovan-liberec,mlada-boleslav,Slovan Liberec,Mladá Boleslav,0,0,0,0,,,,fbref
+2014-10-03-jablonec-dukla-praha,2014-2015,CZE1,Z,10,2014-10-03,20:15,jablonec,dukla-praha,Jablonec,Dukla Praha,6,0,,,,,,fbref
+2014-10-04-bohemians-1905-ceske-budejovice,2014-2015,CZE1,Z,10,2014-10-04,17:00,bohemians-1905,ceske-budejovice,Bohemians Praha 1905,České Budějovice,3,0,,,,,,fbref
+2014-10-04-jihlava-slavia-praha,2014-2015,CZE1,Z,10,2014-10-04,17:00,jihlava,slavia-praha,Jihlava,Slavia Praha,1,0,,,,,,fbref
+2014-10-04-mlada-boleslav-zbrojovka-brno,2014-2015,CZE1,Z,10,2014-10-04,17:00,mlada-boleslav,zbrojovka-brno,Mladá Boleslav,Zbrojovka Brno,5,1,,,,,,fbref
+2014-10-04-pribram-hradec-kralove,2014-2015,CZE1,Z,10,2014-10-04,17:00,pribram,hradec-kralove,Příbram,Hradec Králové,1,0,,,,,,fbref
+2014-10-04-slovacko-banik-ostrava,2014-2015,CZE1,Z,10,2014-10-04,20:15,slovacko,banik-ostrava,Slovácko,Baník Ostrava,1,2,,,,,,fbref
+2014-10-05-sparta-praha-slovan-liberec,2014-2015,CZE1,Z,10,2014-10-05,15:30,sparta-praha,slovan-liberec,Sparta Praha,Slovan Liberec,1,0,,,,,,fbref
+2014-10-05-viktoria-plzen-teplice,2014-2015,CZE1,Z,10,2014-10-05,20:20,viktoria-plzen,teplice,Viktoria Plzeň,Teplice,1,0,,,,,,fbref
+2014-10-17-banik-ostrava-jihlava,2014-2015,CZE1,Z,11,2014-10-17,20:15,banik-ostrava,jihlava,Baník Ostrava,Jihlava,0,0,0,0,,,,fbref
+2014-10-18-hradec-kralove-ceske-budejovice,2014-2015,CZE1,Z,11,2014-10-18,17:00,hradec-kralove,ceske-budejovice,Hradec Králové,České Budějovice,2,3,,,,,,fbref
+2014-10-18-slavia-praha-jablonec,2014-2015,CZE1,Z,11,2014-10-18,17:00,slavia-praha,jablonec,Slavia Praha,Jablonec,1,1,,,,,,fbref
+2014-10-18-slovan-liberec-slovacko,2014-2015,CZE1,Z,11,2014-10-18,17:00,slovan-liberec,slovacko,Slovan Liberec,Slovácko,2,2,,,,,,fbref
+2014-10-18-teplice-bohemians-1905,2014-2015,CZE1,Z,11,2014-10-18,17:00,teplice,bohemians-1905,Teplice,Bohemians Praha 1905,4,1,,,,,,fbref
+2014-10-18-zbrojovka-brno-sparta-praha,2014-2015,CZE1,Z,11,2014-10-18,20:15,zbrojovka-brno,sparta-praha,Zbrojovka Brno,Sparta Praha,1,3,,,,,,fbref
+2014-10-19-mlada-boleslav-viktoria-plzen,2014-2015,CZE1,Z,11,2014-10-19,15:45,mlada-boleslav,viktoria-plzen,Mladá Boleslav,Viktoria Plzeň,0,3,,,,,,fbref
+2014-10-24-ceske-budejovice-slavia-praha,2014-2015,CZE1,Z,12,2014-10-24,18:00,ceske-budejovice,slavia-praha,České Budějovice,Slavia Praha,1,1,,,,,,fbref
+2014-10-24-jihlava-zbrojovka-brno,2014-2015,CZE1,Z,12,2014-10-24,18:00,jihlava,zbrojovka-brno,Jihlava,Zbrojovka Brno,2,0,,,,,,fbref
+2014-10-24-bohemians-1905-slovan-liberec,2014-2015,CZE1,Z,12,2014-10-24,20:15,bohemians-1905,slovan-liberec,Bohemians Praha 1905,Slovan Liberec,2,4,,,,,,fbref
+2014-10-25-hradec-kralove-dukla-praha,2014-2015,CZE1,Z,12,2014-10-25,17:00,hradec-kralove,dukla-praha,Hradec Králové,Dukla Praha,2,4,,,,,,fbref
+2014-10-25-jablonec-teplice,2014-2015,CZE1,Z,12,2014-10-25,17:00,jablonec,teplice,Jablonec,Teplice,4,2,,,,,,fbref
+2014-10-25-pribram-banik-ostrava,2014-2015,CZE1,Z,12,2014-10-25,17:00,pribram,banik-ostrava,Příbram,Baník Ostrava,3,1,,,,,,fbref
+2014-10-25-slovacko-viktoria-plzen,2014-2015,CZE1,Z,12,2014-10-25,20:15,slovacko,viktoria-plzen,Slovácko,Viktoria Plzeň,0,1,,,,,,fbref
+2014-10-26-sparta-praha-mlada-boleslav,2014-2015,CZE1,Z,12,2014-10-26,15:45,sparta-praha,mlada-boleslav,Sparta Praha,Mladá Boleslav,1,0,,,,,,fbref
+2014-10-28-dukla-praha-pribram,2014-2015,CZE1,Z,11,2014-10-28,20:15,dukla-praha,pribram,Dukla Praha,Příbram,0,0,0,0,,,,fbref
+2014-10-31-mlada-boleslav-bohemians-1905,2014-2015,CZE1,Z,13,2014-10-31,20:15,mlada-boleslav,bohemians-1905,Mladá Boleslav,Bohemians Praha 1905,1,0,,,,,,fbref
+2014-11-01-dukla-praha-ceske-budejovice,2014-2015,CZE1,Z,13,2014-11-01,15:00,dukla-praha,ceske-budejovice,Dukla Praha,České Budějovice,3,1,,,,,,fbref
+2014-11-01-banik-ostrava-hradec-kralove,2014-2015,CZE1,Z,13,2014-11-01,17:00,banik-ostrava,hradec-kralove,Baník Ostrava,Hradec Králové,2,1,,,,,,fbref
+2014-11-01-slavia-praha-pribram,2014-2015,CZE1,Z,13,2014-11-01,17:00,slavia-praha,pribram,Slavia Praha,Příbram,3,2,,,,,,fbref
+2014-11-01-teplice-jihlava,2014-2015,CZE1,Z,13,2014-11-01,17:00,teplice,jihlava,Teplice,Jihlava,2,3,,,,,,fbref
+2014-11-01-zbrojovka-brno-slovacko,2014-2015,CZE1,Z,13,2014-11-01,17:00,zbrojovka-brno,slovacko,Zbrojovka Brno,Slovácko,0,1,,,,,,fbref
+2014-11-01-viktoria-plzen-sparta-praha,2014-2015,CZE1,Z,13,2014-11-01,20:15,viktoria-plzen,sparta-praha,Viktoria Plzeň,Sparta Praha,2,0,,,,,,fbref
+2014-11-02-slovan-liberec-jablonec,2014-2015,CZE1,Z,13,2014-11-02,15:45,slovan-liberec,jablonec,Slovan Liberec,Jablonec,0,1,,,,,,fbref
+2014-11-07-pribram-teplice,2014-2015,CZE1,Z,14,2014-11-07,18:00,pribram,teplice,Příbram,Teplice,1,1,,,,,,fbref
+2014-11-07-dukla-praha-slavia-praha,2014-2015,CZE1,Z,14,2014-11-07,20:15,dukla-praha,slavia-praha,Dukla Praha,Slavia Praha,2,2,,,,,,fbref
+2014-11-08-ceske-budejovice-banik-ostrava,2014-2015,CZE1,Z,14,2014-11-08,17:00,ceske-budejovice,banik-ostrava,České Budějovice,Baník Ostrava,1,0,,,,,,fbref
+2014-11-08-jablonec-mlada-boleslav,2014-2015,CZE1,Z,14,2014-11-08,20:15,jablonec,mlada-boleslav,Jablonec,Mladá Boleslav,1,0,,,,,,fbref
+2014-11-09-hradec-kralove-slovan-liberec,2014-2015,CZE1,Z,14,2014-11-09,15:00,hradec-kralove,slovan-liberec,Hradec Králové,Slovan Liberec,0,0,0,0,,,,fbref
+2014-11-09-jihlava-viktoria-plzen,2014-2015,CZE1,Z,14,2014-11-09,17:00,jihlava,viktoria-plzen,Jihlava,Viktoria Plzeň,2,1,,,,,,fbref
+2014-11-09-slovacko-sparta-praha,2014-2015,CZE1,Z,14,2014-11-09,17:00,slovacko,sparta-praha,Slovácko,Sparta Praha,0,2,,,,,,fbref
+2014-11-10-bohemians-1905-zbrojovka-brno,2014-2015,CZE1,Z,14,2014-11-10,19:00,bohemians-1905,zbrojovka-brno,Bohemians Praha 1905,Zbrojovka Brno,0,0,0,0,,,,fbref
+2014-11-21-mlada-boleslav-slovacko,2014-2015,CZE1,Z,15,2014-11-21,20:15,mlada-boleslav,slovacko,Mladá Boleslav,Slovácko,2,0,,,,,,fbref
+2014-11-22-slovan-liberec-jihlava,2014-2015,CZE1,Z,15,2014-11-22,17:00,slovan-liberec,jihlava,Slovan Liberec,Jihlava,2,2,,,,,,fbref
+2014-11-22-sparta-praha-ceske-budejovice,2014-2015,CZE1,Z,15,2014-11-22,17:00,sparta-praha,ceske-budejovice,Sparta Praha,České Budějovice,4,0,,,,,,fbref
+2014-11-22-teplice-dukla-praha,2014-2015,CZE1,Z,15,2014-11-22,17:00,teplice,dukla-praha,Teplice,Dukla Praha,1,0,,,,,,fbref
+2014-11-22-zbrojovka-brno-pribram,2014-2015,CZE1,Z,15,2014-11-22,17:00,zbrojovka-brno,pribram,Zbrojovka Brno,Příbram,1,0,,,,,,fbref
+2014-11-22-banik-ostrava-jablonec,2014-2015,CZE1,Z,15,2014-11-22,20:15,banik-ostrava,jablonec,Baník Ostrava,Jablonec,1,2,,,,,,fbref
+2014-11-23-viktoria-plzen-bohemians-1905,2014-2015,CZE1,Z,15,2014-11-23,15:45,viktoria-plzen,bohemians-1905,Viktoria Plzeň,Bohemians Praha 1905,2,1,,,,,,fbref
+2014-11-23-slavia-praha-hradec-kralove,2014-2015,CZE1,Z,15,2014-11-23,18:00,slavia-praha,hradec-kralove,Slavia Praha,Hradec Králové,1,1,,,,,,fbref
+2014-11-28-ceske-budejovice-teplice,2014-2015,CZE1,Z,16,2014-11-28,18:00,ceske-budejovice,teplice,České Budějovice,Teplice,2,0,,,,,,fbref
+2014-11-28-banik-ostrava-slavia-praha,2014-2015,CZE1,Z,16,2014-11-28,20:15,banik-ostrava,slavia-praha,Baník Ostrava,Slavia Praha,0,0,0,0,,,,fbref
+2014-11-29-dukla-praha-mlada-boleslav,2014-2015,CZE1,Z,16,2014-11-29,17:00,dukla-praha,mlada-boleslav,Dukla Praha,Mladá Boleslav,0,2,,,,,,fbref
+2014-11-29-hradec-kralove-zbrojovka-brno,2014-2015,CZE1,Z,16,2014-11-29,17:00,hradec-kralove,zbrojovka-brno,Hradec Králové,Zbrojovka Brno,2,1,,,,,,fbref
+2014-11-29-pribram-slovan-liberec,2014-2015,CZE1,Z,16,2014-11-29,17:00,pribram,slovan-liberec,Příbram,Slovan Liberec,1,0,,,,,,fbref
+2014-11-29-bohemians-1905-slovacko,2014-2015,CZE1,Z,16,2014-11-29,20:15,bohemians-1905,slovacko,Bohemians Praha 1905,Slovácko,1,2,,,,,,fbref
+2014-11-30-jihlava-sparta-praha,2014-2015,CZE1,Z,16,2014-11-30,14:30,jihlava,sparta-praha,Jihlava,Sparta Praha,0,2,,,,,,fbref
+2014-11-30-jablonec-viktoria-plzen,2014-2015,CZE1,Z,16,2014-11-30,17:15,jablonec,viktoria-plzen,Jablonec,Viktoria Plzeň,1,2,,,,,,fbref
+2015-02-20-slovacko-jablonec,2014-2015,CZE1,Z,17,2015-02-20,20:15,slovacko,jablonec,Slovácko,Jablonec,1,2,,,,,,fbref
+2015-02-21-bohemians-1905-jihlava,2014-2015,CZE1,Z,17,2015-02-21,17:00,bohemians-1905,jihlava,Bohemians Praha 1905,Jihlava,0,0,0,0,,,,fbref
+2015-02-21-mlada-boleslav-hradec-kralove,2014-2015,CZE1,Z,17,2015-02-21,17:00,mlada-boleslav,hradec-kralove,Mladá Boleslav,Hradec Králové,2,2,,,,,,fbref
+2015-02-21-slovan-liberec-slavia-praha,2014-2015,CZE1,Z,17,2015-02-21,17:00,slovan-liberec,slavia-praha,Slovan Liberec,Slavia Praha,1,3,,,,,,fbref
+2015-02-21-teplice-banik-ostrava,2014-2015,CZE1,Z,17,2015-02-21,17:00,teplice,banik-ostrava,Teplice,Baník Ostrava,1,0,,,,,,fbref
+2015-02-21-zbrojovka-brno-dukla-praha,2014-2015,CZE1,Z,17,2015-02-21,17:00,zbrojovka-brno,dukla-praha,Zbrojovka Brno,Dukla Praha,0,1,,,,,,fbref
+2015-02-21-viktoria-plzen-ceske-budejovice,2014-2015,CZE1,Z,17,2015-02-21,20:15,viktoria-plzen,ceske-budejovice,Viktoria Plzeň,České Budějovice,6,0,,,,,,fbref
+2015-02-23-sparta-praha-pribram,2014-2015,CZE1,Z,17,2015-02-23,18:00,sparta-praha,pribram,Sparta Praha,Příbram,4,1,,,,,,fbref
+2015-02-27-dukla-praha-slovan-liberec,2014-2015,CZE1,Z,18,2015-02-27,18:00,dukla-praha,slovan-liberec,Dukla Praha,Slovan Liberec,3,1,,,,,,fbref
+2015-02-27-jihlava-slovacko,2014-2015,CZE1,Z,18,2015-02-27,20:15,jihlava,slovacko,Jihlava,Slovácko,0,1,,,,,,fbref
+2015-02-28-jablonec-bohemians-1905,2014-2015,CZE1,Z,18,2015-02-28,14:00,jablonec,bohemians-1905,Jablonec,Bohemians Praha 1905,3,0,,,,,,fbref
+2015-02-28-banik-ostrava-sparta-praha,2014-2015,CZE1,Z,18,2015-02-28,15:00,banik-ostrava,sparta-praha,Baník Ostrava,Sparta Praha,1,1,,,,,,fbref
+2015-02-28-ceske-budejovice-zbrojovka-brno,2014-2015,CZE1,Z,18,2015-02-28,17:00,ceske-budejovice,zbrojovka-brno,České Budějovice,Zbrojovka Brno,1,3,,,,,,fbref
+2015-02-28-pribram-mlada-boleslav,2014-2015,CZE1,Z,18,2015-02-28,17:00,pribram,mlada-boleslav,Příbram,Mladá Boleslav,2,0,,,,,,fbref
+2015-02-28-slavia-praha-teplice,2014-2015,CZE1,Z,18,2015-02-28,20:15,slavia-praha,teplice,Slavia Praha,Teplice,2,2,,,,,,fbref
+2015-03-01-hradec-kralove-viktoria-plzen,2014-2015,CZE1,Z,18,2015-03-01,16:00,hradec-kralove,viktoria-plzen,Hradec Králové,Viktoria Plzeň,2,3,,,,,,fbref
+2015-03-06-zbrojovka-brno-banik-ostrava,2014-2015,CZE1,Z,19,2015-03-06,18:00,zbrojovka-brno,banik-ostrava,Zbrojovka Brno,Baník Ostrava,0,0,0,0,,,,fbref
+2015-03-07-mlada-boleslav-ceske-budejovice,2014-2015,CZE1,Z,19,2015-03-07,14:00,mlada-boleslav,ceske-budejovice,Mladá Boleslav,České Budějovice,4,1,,,,,,fbref
+2015-03-07-bohemians-1905-pribram,2014-2015,CZE1,Z,19,2015-03-07,17:00,bohemians-1905,pribram,Bohemians Praha 1905,Příbram,3,1,,,,,,fbref
+2015-03-07-jihlava-jablonec,2014-2015,CZE1,Z,19,2015-03-07,17:00,jihlava,jablonec,Jihlava,Jablonec,1,1,,,,,,fbref
+2015-03-07-slovacko-hradec-kralove,2014-2015,CZE1,Z,19,2015-03-07,17:00,slovacko,hradec-kralove,Slovácko,Hradec Králové,0,1,,,,,,fbref
+2015-03-07-slovan-liberec-teplice,2014-2015,CZE1,Z,19,2015-03-07,20:15,slovan-liberec,teplice,Slovan Liberec,Teplice,0,2,,,,,,fbref
+2015-03-08-sparta-praha-dukla-praha,2014-2015,CZE1,Z,19,2015-03-08,18:45,sparta-praha,dukla-praha,Sparta Praha,Dukla Praha,3,0,,,,,,fbref
+2015-03-13-slavia-praha-mlada-boleslav,2014-2015,CZE1,Z,20,2015-03-13,20:15,slavia-praha,mlada-boleslav,Slavia Praha,Mladá Boleslav,3,4,,,,,,fbref
+2015-03-14-teplice-zbrojovka-brno,2014-2015,CZE1,Z,20,2015-03-14,14:00,teplice,zbrojovka-brno,Teplice,Zbrojovka Brno,0,1,,,,,,fbref
+2015-03-14-banik-ostrava-slovan-liberec,2014-2015,CZE1,Z,20,2015-03-14,17:00,banik-ostrava,slovan-liberec,Baník Ostrava,Slovan Liberec,3,3,,,,,,fbref
+2015-03-14-ceske-budejovice-jihlava,2014-2015,CZE1,Z,20,2015-03-14,17:00,ceske-budejovice,jihlava,České Budějovice,Jihlava,1,3,,,,,,fbref
+2015-03-14-pribram-slovacko,2014-2015,CZE1,Z,20,2015-03-14,17:00,pribram,slovacko,Příbram,Slovácko,1,0,,,,,,fbref
+2015-03-14-jablonec-sparta-praha,2014-2015,CZE1,Z,20,2015-03-14,20:15,jablonec,sparta-praha,Jablonec,Sparta Praha,0,0,0,0,,,,fbref
+2015-03-15-dukla-praha-viktoria-plzen,2014-2015,CZE1,Z,20,2015-03-15,14:15,dukla-praha,viktoria-plzen,Dukla Praha,Viktoria Plzeň,2,3,,,,,,fbref
+2015-03-15-hradec-kralove-bohemians-1905,2014-2015,CZE1,Z,20,2015-03-15,16:00,hradec-kralove,bohemians-1905,Hradec Králové,Bohemians Praha 1905,1,0,,,,,,fbref
+2015-03-17-slovacko-teplice,2014-2015,CZE1,Z,23,2015-03-17,18:00,slovacko,teplice,Slovácko,Teplice,2,2,,,,,,fbref
+2015-03-18-viktoria-plzen-slavia-praha,2014-2015,CZE1,Z,19,2015-03-18,18:00,viktoria-plzen,slavia-praha,Viktoria Plzeň,Slavia Praha,1,0,,,,,,fbref
+2015-03-20-mlada-boleslav-banik-ostrava,2014-2015,CZE1,Z,21,2015-03-20,20:15,mlada-boleslav,banik-ostrava,Mladá Boleslav,Baník Ostrava,1,0,,,,,,fbref
+2015-03-21-jablonec-pribram,2014-2015,CZE1,Z,21,2015-03-21,17:00,jablonec,pribram,Jablonec,Příbram,2,0,,,,,,fbref
+2015-03-21-jihlava-hradec-kralove,2014-2015,CZE1,Z,21,2015-03-21,17:00,jihlava,hradec-kralove,Jihlava,Hradec Králové,2,0,,,,,,fbref
+2015-03-21-slovacko-ceske-budejovice,2014-2015,CZE1,Z,21,2015-03-21,17:00,slovacko,ceske-budejovice,Slovácko,České Budějovice,3,1,,,,,,fbref
+2015-03-21-sparta-praha-teplice,2014-2015,CZE1,Z,21,2015-03-21,20:15,sparta-praha,teplice,Sparta Praha,Teplice,1,0,,,,,,fbref
+2015-03-22-viktoria-plzen-slovan-liberec,2014-2015,CZE1,Z,21,2015-03-22,15:45,viktoria-plzen,slovan-liberec,Viktoria Plzeň,Slovan Liberec,2,0,,,,,,fbref
+2015-03-22-bohemians-1905-dukla-praha,2014-2015,CZE1,Z,21,2015-03-22,18:00,bohemians-1905,dukla-praha,Bohemians Praha 1905,Dukla Praha,0,0,0,0,,,,fbref
+2015-03-22-zbrojovka-brno-slavia-praha,2014-2015,CZE1,Z,21,2015-03-22,18:00,zbrojovka-brno,slavia-praha,Zbrojovka Brno,Slavia Praha,3,0,,,,,,fbref
+2015-04-04-hradec-kralove-sparta-praha,2014-2015,CZE1,Z,22,2015-04-04,14:30,hradec-kralove,sparta-praha,Hradec Králové,Sparta Praha,0,3,,,,,,fbref
+2015-04-04-ceske-budejovice-jablonec,2014-2015,CZE1,Z,22,2015-04-04,17:00,ceske-budejovice,jablonec,České Budějovice,Jablonec,0,3,,,,,,fbref
+2015-04-04-dukla-praha-slovacko,2014-2015,CZE1,Z,22,2015-04-04,17:00,dukla-praha,slovacko,Dukla Praha,Slovácko,0,0,0,0,,,,fbref
+2015-04-04-pribram-jihlava,2014-2015,CZE1,Z,22,2015-04-04,17:00,pribram,jihlava,Příbram,Jihlava,1,1,,,,,,fbref
+2015-04-04-teplice-mlada-boleslav,2014-2015,CZE1,Z,22,2015-04-04,17:00,teplice,mlada-boleslav,Teplice,Mladá Boleslav,5,0,,,,,,fbref
+2015-04-04-slavia-praha-bohemians-1905,2014-2015,CZE1,Z,22,2015-04-04,20:15,slavia-praha,bohemians-1905,Slavia Praha,Bohemians Praha 1905,1,1,,,,,,fbref
+2015-04-05-banik-ostrava-viktoria-plzen,2014-2015,CZE1,Z,22,2015-04-05,14:45,banik-ostrava,viktoria-plzen,Baník Ostrava,Viktoria Plzeň,0,2,,,,,,fbref
+2015-04-05-slovan-liberec-zbrojovka-brno,2014-2015,CZE1,Z,22,2015-04-05,17:00,slovan-liberec,zbrojovka-brno,Slovan Liberec,Zbrojovka Brno,1,0,,,,,,fbref
+2015-04-10-jablonec-hradec-kralove,2014-2015,CZE1,Z,23,2015-04-10,18:00,jablonec,hradec-kralove,Jablonec,Hradec Králové,4,0,,,,,,fbref
+2015-04-10-bohemians-1905-banik-ostrava,2014-2015,CZE1,Z,23,2015-04-10,20:15,bohemians-1905,banik-ostrava,Bohemians Praha 1905,Baník Ostrava,0,2,,,,,,fbref
+2015-04-11-jihlava-dukla-praha,2014-2015,CZE1,Z,23,2015-04-11,16:00,jihlava,dukla-praha,Jihlava,Dukla Praha,1,2,,,,,,fbref
+2015-04-11-mlada-boleslav-slovan-liberec,2014-2015,CZE1,Z,23,2015-04-11,16:00,mlada-boleslav,slovan-liberec,Mladá Boleslav,Slovan Liberec,1,1,,,,,,fbref
+2015-04-11-pribram-ceske-budejovice,2014-2015,CZE1,Z,23,2015-04-11,16:00,pribram,ceske-budejovice,Příbram,České Budějovice,1,0,,,,,,fbref
+2015-04-11-sparta-praha-slavia-praha,2014-2015,CZE1,Z,23,2015-04-11,19:15,sparta-praha,slavia-praha,Sparta Praha,Slavia Praha,2,1,,,,,,fbref
+2015-04-12-viktoria-plzen-zbrojovka-brno,2014-2015,CZE1,Z,23,2015-04-12,14:45,viktoria-plzen,zbrojovka-brno,Viktoria Plzeň,Zbrojovka Brno,4,1,,,,,,fbref
+2015-04-18-banik-ostrava-slovacko,2014-2015,CZE1,Z,24,2015-04-18,17:00,banik-ostrava,slovacko,Baník Ostrava,Slovácko,0,2,,,,,,fbref
+2015-04-18-ceske-budejovice-bohemians-1905,2014-2015,CZE1,Z,24,2015-04-18,17:00,ceske-budejovice,bohemians-1905,České Budějovice,Bohemians Praha 1905,2,3,,,,,,fbref
+2015-04-18-dukla-praha-jablonec,2014-2015,CZE1,Z,24,2015-04-18,17:00,dukla-praha,jablonec,Dukla Praha,Jablonec,1,0,,,,,,fbref
+2015-04-18-slavia-praha-jihlava,2014-2015,CZE1,Z,24,2015-04-18,17:00,slavia-praha,jihlava,Slavia Praha,Jihlava,1,2,,,,,,fbref
+2015-04-18-slovan-liberec-sparta-praha,2014-2015,CZE1,Z,24,2015-04-18,20:15,slovan-liberec,sparta-praha,Slovan Liberec,Sparta Praha,2,1,,,,,,fbref
+2015-04-19-zbrojovka-brno-mlada-boleslav,2014-2015,CZE1,Z,24,2015-04-19,16:00,zbrojovka-brno,mlada-boleslav,Zbrojovka Brno,Mladá Boleslav,1,0,,,,,,fbref
+2015-04-19-hradec-kralove-pribram,2014-2015,CZE1,Z,24,2015-04-19,17:00,hradec-kralove,pribram,Hradec Králové,Příbram,2,3,,,,,,fbref
+2015-04-20-teplice-viktoria-plzen,2014-2015,CZE1,Z,24,2015-04-20,18:00,teplice,viktoria-plzen,Teplice,Viktoria Plzeň,0,0,0,0,,,,fbref
+2015-04-24-jihlava-banik-ostrava,2014-2015,CZE1,Z,25,2015-04-24,17:00,jihlava,banik-ostrava,Jihlava,Baník Ostrava,2,0,,,,,,fbref
+2015-04-25-bohemians-1905-teplice,2014-2015,CZE1,Z,25,2015-04-25,17:00,bohemians-1905,teplice,Bohemians Praha 1905,Teplice,1,0,,,,,,fbref
+2015-04-25-ceske-budejovice-hradec-kralove,2014-2015,CZE1,Z,25,2015-04-25,17:00,ceske-budejovice,hradec-kralove,České Budějovice,Hradec Králové,2,2,,,,,,fbref
+2015-04-25-jablonec-slavia-praha,2014-2015,CZE1,Z,25,2015-04-25,17:00,jablonec,slavia-praha,Jablonec,Slavia Praha,2,1,,,,,,fbref
+2015-04-25-pribram-dukla-praha,2014-2015,CZE1,Z,25,2015-04-25,17:00,pribram,dukla-praha,Příbram,Dukla Praha,3,0,,,,,,fbref
+2015-04-25-slovacko-slovan-liberec,2014-2015,CZE1,Z,25,2015-04-25,17:00,slovacko,slovan-liberec,Slovácko,Slovan Liberec,2,3,,,,,,fbref
+2015-04-25-viktoria-plzen-mlada-boleslav,2014-2015,CZE1,Z,25,2015-04-25,20:15,viktoria-plzen,mlada-boleslav,Viktoria Plzeň,Mladá Boleslav,1,2,,,,,,fbref
+2015-04-26-sparta-praha-zbrojovka-brno,2014-2015,CZE1,Z,25,2015-04-26,17:45,sparta-praha,zbrojovka-brno,Sparta Praha,Zbrojovka Brno,4,0,,,,,,fbref
+2015-05-01-zbrojovka-brno-jihlava,2014-2015,CZE1,Z,26,2015-05-01,18:00,zbrojovka-brno,jihlava,Zbrojovka Brno,Jihlava,3,2,,,,,,fbref
+2015-05-02-banik-ostrava-pribram,2014-2015,CZE1,Z,26,2015-05-02,15:00,banik-ostrava,pribram,Baník Ostrava,Příbram,0,0,0,0,,,,fbref
+2015-05-02-dukla-praha-hradec-kralove,2014-2015,CZE1,Z,26,2015-05-02,15:00,dukla-praha,hradec-kralove,Dukla Praha,Hradec Králové,1,0,,,,,,fbref
+2015-05-02-slovan-liberec-bohemians-1905,2014-2015,CZE1,Z,26,2015-05-02,15:00,slovan-liberec,bohemians-1905,Slovan Liberec,Bohemians Praha 1905,1,1,,,,,,fbref
+2015-05-02-viktoria-plzen-slovacko,2014-2015,CZE1,Z,26,2015-05-02,17:30,viktoria-plzen,slovacko,Viktoria Plzeň,Slovácko,4,0,,,,,,fbref
+2015-05-03-slavia-praha-ceske-budejovice,2014-2015,CZE1,Z,26,2015-05-03,17:00,slavia-praha,ceske-budejovice,Slavia Praha,České Budějovice,2,0,,,,,,fbref
+2015-05-03-teplice-jablonec,2014-2015,CZE1,Z,26,2015-05-03,17:00,teplice,jablonec,Teplice,Jablonec,1,1,,,,,,fbref
+2015-05-03-mlada-boleslav-sparta-praha,2014-2015,CZE1,Z,26,2015-05-03,19:30,mlada-boleslav,sparta-praha,Mladá Boleslav,Sparta Praha,2,3,,,,,,fbref
+2015-05-08-slovacko-zbrojovka-brno,2014-2015,CZE1,Z,27,2015-05-08,20:15,slovacko,zbrojovka-brno,Slovácko,Zbrojovka Brno,1,1,,,,,,fbref
+2015-05-09-hradec-kralove-banik-ostrava,2014-2015,CZE1,Z,27,2015-05-09,15:00,hradec-kralove,banik-ostrava,Hradec Králové,Baník Ostrava,1,0,,,,,,fbref
+2015-05-09-ceske-budejovice-dukla-praha,2014-2015,CZE1,Z,27,2015-05-09,16:00,ceske-budejovice,dukla-praha,České Budějovice,Dukla Praha,1,0,,,,,,fbref
+2015-05-09-jihlava-teplice,2014-2015,CZE1,Z,27,2015-05-09,16:00,jihlava,teplice,Jihlava,Teplice,0,1,,,,,,fbref
+2015-05-09-pribram-slavia-praha,2014-2015,CZE1,Z,27,2015-05-09,16:00,pribram,slavia-praha,Příbram,Slavia Praha,2,1,,,,,,fbref
+2015-05-09-sparta-praha-viktoria-plzen,2014-2015,CZE1,Z,27,2015-05-09,19:15,sparta-praha,viktoria-plzen,Sparta Praha,Viktoria Plzeň,0,2,,,,,,fbref
+2015-05-10-jablonec-slovan-liberec,2014-2015,CZE1,Z,27,2015-05-10,13:15,jablonec,slovan-liberec,Jablonec,Slovan Liberec,2,0,,,,,,fbref
+2015-05-10-bohemians-1905-mlada-boleslav,2014-2015,CZE1,Z,27,2015-05-10,19:00,bohemians-1905,mlada-boleslav,Bohemians Praha 1905,Mladá Boleslav,1,1,,,,,,fbref
+2015-05-15-zbrojovka-brno-bohemians-1905,2014-2015,CZE1,Z,28,2015-05-15,18:00,zbrojovka-brno,bohemians-1905,Zbrojovka Brno,Bohemians Praha 1905,0,1,,,,,,fbref
+2015-05-15-sparta-praha-slovacko,2014-2015,CZE1,Z,28,2015-05-15,20:30,sparta-praha,slovacko,Sparta Praha,Slovácko,5,2,,,,,,fbref
+2015-05-17-teplice-pribram,2014-2015,CZE1,Z,28,2015-05-17,15:00,teplice,pribram,Teplice,Příbram,1,1,,,,,,fbref
+2015-05-17-banik-ostrava-ceske-budejovice,2014-2015,CZE1,Z,28,2015-05-17,17:00,banik-ostrava,ceske-budejovice,Baník Ostrava,České Budějovice,4,3,,,,,,fbref
+2015-05-17-slovan-liberec-hradec-kralove,2014-2015,CZE1,Z,28,2015-05-17,17:00,slovan-liberec,hradec-kralove,Slovan Liberec,Hradec Králové,2,0,,,,,,fbref
+2015-05-17-mlada-boleslav-jablonec,2014-2015,CZE1,Z,28,2015-05-17,18:00,mlada-boleslav,jablonec,Mladá Boleslav,Jablonec,1,1,,,,,,fbref
+2015-05-17-slavia-praha-dukla-praha,2014-2015,CZE1,Z,28,2015-05-17,18:00,slavia-praha,dukla-praha,Slavia Praha,Dukla Praha,2,0,,,,,,fbref
+2015-05-18-viktoria-plzen-jihlava,2014-2015,CZE1,Z,28,2015-05-18,18:00,viktoria-plzen,jihlava,Viktoria Plzeň,Jihlava,2,0,,,,,,fbref
+2015-05-23-bohemians-1905-viktoria-plzen,2014-2015,CZE1,Z,29,2015-05-23,17:15,bohemians-1905,viktoria-plzen,Bohemians Praha 1905,Viktoria Plzeň,3,2,,,,,,fbref
+2015-05-23-ceske-budejovice-sparta-praha,2014-2015,CZE1,Z,29,2015-05-23,17:15,ceske-budejovice,sparta-praha,České Budějovice,Sparta Praha,1,3,,,,,,fbref
+2015-05-23-dukla-praha-teplice,2014-2015,CZE1,Z,29,2015-05-23,17:15,dukla-praha,teplice,Dukla Praha,Teplice,5,1,,,,,,fbref
+2015-05-23-hradec-kralove-slavia-praha,2014-2015,CZE1,Z,29,2015-05-23,17:15,hradec-kralove,slavia-praha,Hradec Králové,Slavia Praha,0,1,,,,,,fbref
+2015-05-23-jablonec-banik-ostrava,2014-2015,CZE1,Z,29,2015-05-23,17:15,jablonec,banik-ostrava,Jablonec,Baník Ostrava,4,0,,,,,,fbref
+2015-05-23-jihlava-slovan-liberec,2014-2015,CZE1,Z,29,2015-05-23,17:15,jihlava,slovan-liberec,Jihlava,Slovan Liberec,4,0,,,,,,fbref
+2015-05-23-pribram-zbrojovka-brno,2014-2015,CZE1,Z,29,2015-05-23,17:15,pribram,zbrojovka-brno,Příbram,Zbrojovka Brno,3,2,,,,,,fbref
+2015-05-23-slovacko-mlada-boleslav,2014-2015,CZE1,Z,29,2015-05-23,17:15,slovacko,mlada-boleslav,Slovácko,Mladá Boleslav,1,1,,,,,,fbref
+2015-05-30-banik-ostrava-dukla-praha,2014-2015,CZE1,Z,30,2015-05-30,17:15,banik-ostrava,dukla-praha,Baník Ostrava,Dukla Praha,1,1,,,,,,fbref
+2015-05-30-mlada-boleslav-jihlava,2014-2015,CZE1,Z,30,2015-05-30,17:15,mlada-boleslav,jihlava,Mladá Boleslav,Jihlava,3,0,,,,,,fbref
+2015-05-30-slavia-praha-slovacko,2014-2015,CZE1,Z,30,2015-05-30,17:15,slavia-praha,slovacko,Slavia Praha,Slovácko,1,3,,,,,,fbref
+2015-05-30-slovan-liberec-ceske-budejovice,2014-2015,CZE1,Z,30,2015-05-30,17:15,slovan-liberec,ceske-budejovice,Slovan Liberec,České Budějovice,5,1,,,,,,fbref
+2015-05-30-sparta-praha-bohemians-1905,2014-2015,CZE1,Z,30,2015-05-30,17:15,sparta-praha,bohemians-1905,Sparta Praha,Bohemians Praha 1905,1,1,,,,,,fbref
+2015-05-30-teplice-hradec-kralove,2014-2015,CZE1,Z,30,2015-05-30,17:15,teplice,hradec-kralove,Teplice,Hradec Králové,1,3,,,,,,fbref
+2015-05-30-viktoria-plzen-pribram,2014-2015,CZE1,Z,30,2015-05-30,17:15,viktoria-plzen,pribram,Viktoria Plzeň,Příbram,5,2,,,,,,fbref
+2015-05-30-zbrojovka-brno-jablonec,2014-2015,CZE1,Z,30,2015-05-30,17:15,zbrojovka-brno,jablonec,Zbrojovka Brno,Jablonec,2,3,,,,,,fbref
+2015-07-24-viktoria-plzen-slavia-praha,2015-2016,CZE1,Z,1,2015-07-24,17:30,viktoria-plzen,slavia-praha,Viktoria Plzeň,Slavia Praha,2,1,,,,,,fbref
+2015-07-24-jihlava-sparta-praha,2015-2016,CZE1,Z,1,2015-07-24,19:00,jihlava,sparta-praha,Jihlava,Sparta Praha,0,0,0,0,,,,fbref
+2015-07-25-pribram-jablonec,2015-2016,CZE1,Z,1,2015-07-25,17:00,pribram,jablonec,Příbram,Jablonec,2,3,,,,,,fbref
+2015-07-25-slovacko-dukla-praha,2015-2016,CZE1,Z,1,2015-07-25,17:00,slovacko,dukla-praha,Slovácko,Dukla Praha,4,3,,,,,,fbref
+2015-07-25-zbrojovka-brno-banik-ostrava,2015-2016,CZE1,Z,1,2015-07-25,17:00,zbrojovka-brno,banik-ostrava,Zbrojovka Brno,Baník Ostrava,2,1,,,,,,fbref
+2015-07-25-teplice-sigma-olomouc,2015-2016,CZE1,Z,1,2015-07-25,20:15,teplice,sigma-olomouc,Teplice,Sigma Olomouc,2,2,,,,,,fbref
+2015-07-26-bohemians-1905-zlin,2015-2016,CZE1,Z,1,2015-07-26,17:00,bohemians-1905,zlin,Bohemians Praha 1905,Zlín,0,1,,,,,,fbref
+2015-07-26-slovan-liberec-mlada-boleslav,2015-2016,CZE1,Z,1,2015-07-26,20:15,slovan-liberec,mlada-boleslav,Slovan Liberec,Mladá Boleslav,4,2,,,,,,fbref
+2015-08-01-sparta-praha-banik-ostrava,2015-2016,CZE1,Z,2,2015-08-01,15:00,sparta-praha,banik-ostrava,Sparta Praha,Baník Ostrava,3,1,,,,,,fbref
+2015-08-01-sigma-olomouc-pribram,2015-2016,CZE1,Z,2,2015-08-01,17:00,sigma-olomouc,pribram,Sigma Olomouc,Příbram,1,3,,,,,,fbref
+2015-08-01-teplice-slovacko,2015-2016,CZE1,Z,2,2015-08-01,17:00,teplice,slovacko,Teplice,Slovácko,2,0,,,,,,fbref
+2015-08-01-zlin-jihlava,2015-2016,CZE1,Z,2,2015-08-01,17:00,zlin,jihlava,Zlín,Jihlava,1,0,,,,,,fbref
+2015-08-01-dukla-praha-viktoria-plzen,2015-2016,CZE1,Z,2,2015-08-01,20:15,dukla-praha,viktoria-plzen,Dukla Praha,Viktoria Plzeň,1,0,,,,,,fbref
+2015-08-02-mlada-boleslav-zbrojovka-brno,2015-2016,CZE1,Z,2,2015-08-02,17:00,mlada-boleslav,zbrojovka-brno,Mladá Boleslav,Zbrojovka Brno,2,0,,,,,,fbref
+2015-08-02-slavia-praha-slovan-liberec,2015-2016,CZE1,Z,2,2015-08-02,17:00,slavia-praha,slovan-liberec,Slavia Praha,Slovan Liberec,2,2,,,,,,fbref
+2015-08-02-jablonec-bohemians-1905,2015-2016,CZE1,Z,2,2015-08-02,18:00,jablonec,bohemians-1905,Jablonec,Bohemians Praha 1905,2,2,,,,,,fbref
+2015-08-07-zbrojovka-brno-slavia-praha,2015-2016,CZE1,Z,3,2015-08-07,20:15,zbrojovka-brno,slavia-praha,Zbrojovka Brno,Slavia Praha,1,0,,,,,,fbref
+2015-08-08-bohemians-1905-sigma-olomouc,2015-2016,CZE1,Z,3,2015-08-08,17:00,bohemians-1905,sigma-olomouc,Bohemians Praha 1905,Sigma Olomouc,1,1,,,,,,fbref
+2015-08-08-pribram-teplice,2015-2016,CZE1,Z,3,2015-08-08,17:00,pribram,teplice,Příbram,Teplice,3,2,,,,,,fbref
+2015-08-08-banik-ostrava-mlada-boleslav,2015-2016,CZE1,Z,3,2015-08-08,20:15,banik-ostrava,mlada-boleslav,Baník Ostrava,Mladá Boleslav,2,2,,,,,,fbref
+2015-08-09-viktoria-plzen-slovacko,2015-2016,CZE1,Z,3,2015-08-09,18:00,viktoria-plzen,slovacko,Viktoria Plzeň,Slovácko,2,2,,,,,,fbref
+2015-08-09-sparta-praha-zlin,2015-2016,CZE1,Z,3,2015-08-09,19:15,sparta-praha,zlin,Sparta Praha,Zlín,3,0,,,,,,fbref
+2015-08-10-jihlava-jablonec,2015-2016,CZE1,Z,3,2015-08-10,19:00,jihlava,jablonec,Jihlava,Jablonec,1,0,,,,,,fbref
+2015-08-10-slovan-liberec-dukla-praha,2015-2016,CZE1,Z,3,2015-08-10,19:00,slovan-liberec,dukla-praha,Slovan Liberec,Dukla Praha,1,1,,,,,,fbref
+2015-08-14-teplice-viktoria-plzen,2015-2016,CZE1,Z,4,2015-08-14,18:30,teplice,viktoria-plzen,Teplice,Viktoria Plzeň,2,2,,,,,,fbref
+2015-08-14-mlada-boleslav-sparta-praha,2015-2016,CZE1,Z,4,2015-08-14,20:30,mlada-boleslav,sparta-praha,Mladá Boleslav,Sparta Praha,2,4,,,,,,fbref
+2015-08-15-sigma-olomouc-zbrojovka-brno,2015-2016,CZE1,Z,4,2015-08-15,17:00,sigma-olomouc,zbrojovka-brno,Sigma Olomouc,Zbrojovka Brno,1,1,,,,,,fbref
+2015-08-15-zlin-banik-ostrava,2015-2016,CZE1,Z,4,2015-08-15,17:00,zlin,banik-ostrava,Zlín,Baník Ostrava,2,0,,,,,,fbref
+2015-08-15-dukla-praha-bohemians-1905,2015-2016,CZE1,Z,4,2015-08-15,20:15,dukla-praha,bohemians-1905,Dukla Praha,Bohemians Praha 1905,2,2,,,,,,fbref
+2015-08-16-slavia-praha-jihlava,2015-2016,CZE1,Z,4,2015-08-16,17:00,slavia-praha,jihlava,Slavia Praha,Jihlava,4,0,,,,,,fbref
+2015-08-16-slovacko-pribram,2015-2016,CZE1,Z,4,2015-08-16,18:00,slovacko,pribram,Slovácko,Příbram,2,1,,,,,,fbref
+2015-08-16-jablonec-slovan-liberec,2015-2016,CZE1,Z,4,2015-08-16,19:15,jablonec,slovan-liberec,Jablonec,Slovan Liberec,1,1,,,,,,fbref
+2015-08-21-mlada-boleslav-zlin,2015-2016,CZE1,Z,5,2015-08-21,20:15,mlada-boleslav,zlin,Mladá Boleslav,Zlín,5,2,,,,,,fbref
+2015-08-22-bohemians-1905-pribram,2015-2016,CZE1,Z,5,2015-08-22,17:00,bohemians-1905,pribram,Bohemians Praha 1905,Příbram,1,1,,,,,,fbref
+2015-08-22-jihlava-slovacko,2015-2016,CZE1,Z,5,2015-08-22,17:00,jihlava,slovacko,Jihlava,Slovácko,1,2,,,,,,fbref
+2015-08-22-banik-ostrava-slavia-praha,2015-2016,CZE1,Z,5,2015-08-22,20:15,banik-ostrava,slavia-praha,Baník Ostrava,Slavia Praha,1,3,,,,,,fbref
+2015-08-23-slovan-liberec-teplice,2015-2016,CZE1,Z,5,2015-08-23,17:00,slovan-liberec,teplice,Slovan Liberec,Teplice,2,0,,,,,,fbref
+2015-08-23-zbrojovka-brno-jablonec,2015-2016,CZE1,Z,5,2015-08-23,17:00,zbrojovka-brno,jablonec,Zbrojovka Brno,Jablonec,0,3,,,,,,fbref
+2015-08-23-viktoria-plzen-sigma-olomouc,2015-2016,CZE1,Z,5,2015-08-23,18:30,viktoria-plzen,sigma-olomouc,Viktoria Plzeň,Sigma Olomouc,2,0,,,,,,fbref
+2015-08-23-sparta-praha-dukla-praha,2015-2016,CZE1,Z,5,2015-08-23,19:15,sparta-praha,dukla-praha,Sparta Praha,Dukla Praha,2,0,,,,,,fbref
+2015-09-12-sigma-olomouc-jihlava,2015-2016,CZE1,Z,6,2015-09-12,17:00,sigma-olomouc,jihlava,Sigma Olomouc,Jihlava,2,1,,,,,,fbref
+2015-09-12-slovacko-slovan-liberec,2015-2016,CZE1,Z,6,2015-09-12,17:00,slovacko,slovan-liberec,Slovácko,Slovan Liberec,1,2,,,,,,fbref
+2015-09-12-teplice-bohemians-1905,2015-2016,CZE1,Z,6,2015-09-12,17:00,teplice,bohemians-1905,Teplice,Bohemians Praha 1905,2,1,,,,,,fbref
+2015-09-12-zlin-zbrojovka-brno,2015-2016,CZE1,Z,6,2015-09-12,17:00,zlin,zbrojovka-brno,Zlín,Zbrojovka Brno,2,1,,,,,,fbref
+2015-09-12-slavia-praha-mlada-boleslav,2015-2016,CZE1,Z,6,2015-09-12,20:15,slavia-praha,mlada-boleslav,Slavia Praha,Mladá Boleslav,1,1,,,,,,fbref
+2015-09-13-jablonec-sparta-praha,2015-2016,CZE1,Z,6,2015-09-13,15:00,jablonec,sparta-praha,Jablonec,Sparta Praha,1,1,,,,,,fbref
+2015-09-13-pribram-viktoria-plzen,2015-2016,CZE1,Z,6,2015-09-13,18:30,pribram,viktoria-plzen,Příbram,Viktoria Plzeň,0,4,,,,,,fbref
+2015-09-14-dukla-praha-banik-ostrava,2015-2016,CZE1,Z,6,2015-09-14,18:00,dukla-praha,banik-ostrava,Dukla Praha,Baník Ostrava,4,1,,,,,,fbref
+2015-09-18-jihlava-dukla-praha,2015-2016,CZE1,Z,7,2015-09-18,18:00,jihlava,dukla-praha,Jihlava,Dukla Praha,2,2,,,,,,fbref
+2015-09-19-banik-ostrava-jablonec,2015-2016,CZE1,Z,7,2015-09-19,17:00,banik-ostrava,jablonec,Baník Ostrava,Jablonec,1,2,,,,,,fbref
+2015-09-19-zbrojovka-brno-slovacko,2015-2016,CZE1,Z,7,2015-09-19,17:00,zbrojovka-brno,slovacko,Zbrojovka Brno,Slovácko,2,0,,,,,,fbref
+2015-09-19-zlin-slavia-praha,2015-2016,CZE1,Z,7,2015-09-19,17:00,zlin,slavia-praha,Zlín,Slavia Praha,0,2,,,,,,fbref
+2015-09-19-mlada-boleslav-teplice,2015-2016,CZE1,Z,7,2015-09-19,20:15,mlada-boleslav,teplice,Mladá Boleslav,Teplice,4,3,,,,,,fbref
+2015-09-20-bohemians-1905-viktoria-plzen,2015-2016,CZE1,Z,7,2015-09-20,15:00,bohemians-1905,viktoria-plzen,Bohemians Praha 1905,Viktoria Plzeň,0,1,,,,,,fbref
+2015-09-20-sparta-praha-sigma-olomouc,2015-2016,CZE1,Z,7,2015-09-20,17:00,sparta-praha,sigma-olomouc,Sparta Praha,Sigma Olomouc,4,0,,,,,,fbref
+2015-09-20-slovan-liberec-pribram,2015-2016,CZE1,Z,7,2015-09-20,18:00,slovan-liberec,pribram,Slovan Liberec,Příbram,3,0,,,,,,fbref
+2015-09-25-jablonec-mlada-boleslav,2015-2016,CZE1,Z,8,2015-09-25,20:15,jablonec,mlada-boleslav,Jablonec,Mladá Boleslav,1,2,,,,,,fbref
+2015-09-26-dukla-praha-zbrojovka-brno,2015-2016,CZE1,Z,8,2015-09-26,15:30,dukla-praha,zbrojovka-brno,Dukla Praha,Zbrojovka Brno,1,2,,,,,,fbref
+2015-09-26-pribram-jihlava,2015-2016,CZE1,Z,8,2015-09-26,15:30,pribram,jihlava,Příbram,Jihlava,4,1,,,,,,fbref
+2015-09-26-sigma-olomouc-zlin,2015-2016,CZE1,Z,8,2015-09-26,15:30,sigma-olomouc,zlin,Sigma Olomouc,Zlín,1,1,,,,,,fbref
+2015-09-26-slovacko-bohemians-1905,2015-2016,CZE1,Z,8,2015-09-26,15:30,slovacko,bohemians-1905,Slovácko,Bohemians Praha 1905,1,0,,,,,,fbref
+2015-09-26-teplice-banik-ostrava,2015-2016,CZE1,Z,8,2015-09-26,15:30,teplice,banik-ostrava,Teplice,Baník Ostrava,1,0,,,,,,fbref
+2015-09-26-viktoria-plzen-slovan-liberec,2015-2016,CZE1,Z,8,2015-09-26,18:15,viktoria-plzen,slovan-liberec,Viktoria Plzeň,Slovan Liberec,2,1,,,,,,fbref
+2015-09-27-slavia-praha-sparta-praha,2015-2016,CZE1,Z,8,2015-09-27,15:00,slavia-praha,sparta-praha,Slavia Praha,Sparta Praha,1,0,,,,,,fbref
+2015-10-02-banik-ostrava-sigma-olomouc,2015-2016,CZE1,Z,9,2015-10-02,20:15,banik-ostrava,sigma-olomouc,Baník Ostrava,Sigma Olomouc,1,0,,,,,,fbref
+2015-10-03-mlada-boleslav-pribram,2015-2016,CZE1,Z,9,2015-10-03,15:00,mlada-boleslav,pribram,Mladá Boleslav,Příbram,4,0,,,,,,fbref
+2015-10-03-zbrojovka-brno-teplice,2015-2016,CZE1,Z,9,2015-10-03,15:00,zbrojovka-brno,teplice,Zbrojovka Brno,Teplice,0,4,,,,,,fbref
+2015-10-03-zlin-jablonec,2015-2016,CZE1,Z,9,2015-10-03,18:15,zlin,jablonec,Zlín,Jablonec,2,2,,,,,,fbref
+2015-10-04-slavia-praha-dukla-praha,2015-2016,CZE1,Z,9,2015-10-04,14:30,slavia-praha,dukla-praha,Slavia Praha,Dukla Praha,1,1,,,,,,fbref
+2015-10-04-jihlava-viktoria-plzen,2015-2016,CZE1,Z,9,2015-10-04,18:00,jihlava,viktoria-plzen,Jihlava,Viktoria Plzeň,2,4,,,,,,fbref
+2015-10-04-slovan-liberec-bohemians-1905,2015-2016,CZE1,Z,9,2015-10-04,18:00,slovan-liberec,bohemians-1905,Slovan Liberec,Bohemians Praha 1905,3,1,,,,,,fbref
+2015-10-04-sparta-praha-slovacko,2015-2016,CZE1,Z,9,2015-10-04,18:00,sparta-praha,slovacko,Sparta Praha,Slovácko,4,0,,,,,,fbref
+2015-10-16-dukla-praha-mlada-boleslav,2015-2016,CZE1,Z,10,2015-10-16,20:15,dukla-praha,mlada-boleslav,Dukla Praha,Mladá Boleslav,1,1,,,,,,fbref
+2015-10-17-jablonec-slavia-praha,2015-2016,CZE1,Z,10,2015-10-17,14:30,jablonec,slavia-praha,Jablonec,Slavia Praha,0,0,0,0,,,,fbref
+2015-10-17-bohemians-1905-zbrojovka-brno,2015-2016,CZE1,Z,10,2015-10-17,17:00,bohemians-1905,zbrojovka-brno,Bohemians Praha 1905,Zbrojovka Brno,1,1,,,,,,fbref
+2015-10-17-sigma-olomouc-slovan-liberec,2015-2016,CZE1,Z,10,2015-10-17,17:00,sigma-olomouc,slovan-liberec,Sigma Olomouc,Slovan Liberec,1,1,,,,,,fbref
+2015-10-17-slovacko-banik-ostrava,2015-2016,CZE1,Z,10,2015-10-17,17:00,slovacko,banik-ostrava,Slovácko,Baník Ostrava,2,1,,,,,,fbref
+2015-10-17-teplice-jihlava,2015-2016,CZE1,Z,10,2015-10-17,17:00,teplice,jihlava,Teplice,Jihlava,0,1,,,,,,fbref
+2015-10-17-viktoria-plzen-zlin,2015-2016,CZE1,Z,10,2015-10-17,20:15,viktoria-plzen,zlin,Viktoria Plzeň,Zlín,4,2,,,,,,fbref
+2015-10-18-pribram-sparta-praha,2015-2016,CZE1,Z,10,2015-10-18,15:00,pribram,sparta-praha,Příbram,Sparta Praha,0,4,,,,,,fbref
+2015-10-23-slavia-praha-sigma-olomouc,2015-2016,CZE1,Z,11,2015-10-23,20:15,slavia-praha,sigma-olomouc,Slavia Praha,Sigma Olomouc,0,2,,,,,,fbref
+2015-10-24-banik-ostrava-pribram,2015-2016,CZE1,Z,11,2015-10-24,17:00,banik-ostrava,pribram,Baník Ostrava,Příbram,0,2,,,,,,fbref
+2015-10-24-mlada-boleslav-slovacko,2015-2016,CZE1,Z,11,2015-10-24,17:00,mlada-boleslav,slovacko,Mladá Boleslav,Slovácko,4,1,,,,,,fbref
+2015-10-24-zlin-teplice,2015-2016,CZE1,Z,11,2015-10-24,17:00,zlin,teplice,Zlín,Teplice,1,2,,,,,,fbref
+2015-10-24-jablonec-dukla-praha,2015-2016,CZE1,Z,11,2015-10-24,20:15,jablonec,dukla-praha,Jablonec,Dukla Praha,3,3,,,,,,fbref
+2015-10-25-zbrojovka-brno-viktoria-plzen,2015-2016,CZE1,Z,11,2015-10-25,16:00,zbrojovka-brno,viktoria-plzen,Zbrojovka Brno,Viktoria Plzeň,1,0,,,,,,fbref
+2015-10-25-jihlava-slovan-liberec,2015-2016,CZE1,Z,11,2015-10-25,17:00,jihlava,slovan-liberec,Jihlava,Slovan Liberec,1,1,,,,,,fbref
+2015-10-25-sparta-praha-bohemians-1905,2015-2016,CZE1,Z,11,2015-10-25,18:00,sparta-praha,bohemians-1905,Sparta Praha,Bohemians Praha 1905,3,0,,,,,,fbref
+2015-10-30-dukla-praha-zlin,2015-2016,CZE1,Z,12,2015-10-30,18:00,dukla-praha,zlin,Dukla Praha,Zlín,1,0,,,,,,fbref
+2015-10-31-bohemians-1905-jihlava,2015-2016,CZE1,Z,12,2015-10-31,17:00,bohemians-1905,jihlava,Bohemians Praha 1905,Jihlava,2,1,,,,,,fbref
+2015-10-31-pribram-zbrojovka-brno,2015-2016,CZE1,Z,12,2015-10-31,17:00,pribram,zbrojovka-brno,Příbram,Zbrojovka Brno,1,1,,,,,,fbref
+2015-10-31-sigma-olomouc-mlada-boleslav,2015-2016,CZE1,Z,12,2015-10-31,17:00,sigma-olomouc,mlada-boleslav,Sigma Olomouc,Mladá Boleslav,1,2,,,,,,fbref
+2015-10-31-slovacko-jablonec,2015-2016,CZE1,Z,12,2015-10-31,17:00,slovacko,jablonec,Slovácko,Jablonec,1,1,,,,,,fbref
+2015-10-31-slovan-liberec-banik-ostrava,2015-2016,CZE1,Z,12,2015-10-31,20:15,slovan-liberec,banik-ostrava,Slovan Liberec,Baník Ostrava,2,1,,,,,,fbref
+2015-11-01-viktoria-plzen-sparta-praha,2015-2016,CZE1,Z,12,2015-11-01,15:00,viktoria-plzen,sparta-praha,Viktoria Plzeň,Sparta Praha,2,1,,,,,,fbref
+2015-11-01-teplice-slavia-praha,2015-2016,CZE1,Z,12,2015-11-01,18:30,teplice,slavia-praha,Teplice,Slavia Praha,0,1,,,,,,fbref
+2015-11-06-jablonec-sigma-olomouc,2015-2016,CZE1,Z,13,2015-11-06,20:15,jablonec,sigma-olomouc,Jablonec,Sigma Olomouc,4,0,,,,,,fbref
+2015-11-07-dukla-praha-pribram,2015-2016,CZE1,Z,13,2015-11-07,17:00,dukla-praha,pribram,Dukla Praha,Příbram,0,1,,,,,,fbref
+2015-11-07-zlin-slovacko,2015-2016,CZE1,Z,13,2015-11-07,17:00,zlin,slovacko,Zlín,Slovácko,2,1,,,,,,fbref
+2015-11-07-mlada-boleslav-jihlava,2015-2016,CZE1,Z,13,2015-11-07,20:15,mlada-boleslav,jihlava,Mladá Boleslav,Jihlava,6,1,,,,,,fbref
+2015-11-08-slavia-praha-bohemians-1905,2015-2016,CZE1,Z,13,2015-11-08,15:00,slavia-praha,bohemians-1905,Slavia Praha,Bohemians Praha 1905,2,2,,,,,,fbref
+2015-11-08-banik-ostrava-viktoria-plzen,2015-2016,CZE1,Z,13,2015-11-08,17:00,banik-ostrava,viktoria-plzen,Baník Ostrava,Viktoria Plzeň,0,4,,,,,,fbref
+2015-11-08-zbrojovka-brno-slovan-liberec,2015-2016,CZE1,Z,13,2015-11-08,18:00,zbrojovka-brno,slovan-liberec,Zbrojovka Brno,Slovan Liberec,3,1,,,,,,fbref
+2015-11-08-sparta-praha-teplice,2015-2016,CZE1,Z,13,2015-11-08,19:00,sparta-praha,teplice,Sparta Praha,Teplice,3,1,,,,,,fbref
+2015-11-20-jihlava-zbrojovka-brno,2015-2016,CZE1,Z,14,2015-11-20,18:00,jihlava,zbrojovka-brno,Jihlava,Zbrojovka Brno,2,0,,,,,,fbref
+2015-11-21-bohemians-1905-banik-ostrava,2015-2016,CZE1,Z,14,2015-11-21,17:00,bohemians-1905,banik-ostrava,Bohemians Praha 1905,Baník Ostrava,3,1,,,,,,fbref
+2015-11-21-pribram-zlin,2015-2016,CZE1,Z,14,2015-11-21,17:00,pribram,zlin,Příbram,Zlín,1,2,,,,,,fbref
+2015-11-21-sigma-olomouc-dukla-praha,2015-2016,CZE1,Z,14,2015-11-21,17:00,sigma-olomouc,dukla-praha,Sigma Olomouc,Dukla Praha,0,0,0,0,,,,fbref
+2015-11-21-slovacko-slavia-praha,2015-2016,CZE1,Z,14,2015-11-21,17:00,slovacko,slavia-praha,Slovácko,Slavia Praha,0,2,,,,,,fbref
+2015-11-21-viktoria-plzen-mlada-boleslav,2015-2016,CZE1,Z,14,2015-11-21,20:15,viktoria-plzen,mlada-boleslav,Viktoria Plzeň,Mladá Boleslav,1,0,,,,,,fbref
+2015-11-22-slovan-liberec-sparta-praha,2015-2016,CZE1,Z,14,2015-11-22,15:00,slovan-liberec,sparta-praha,Slovan Liberec,Sparta Praha,1,0,,,,,,fbref
+2015-11-22-teplice-jablonec,2015-2016,CZE1,Z,14,2015-11-22,18:30,teplice,jablonec,Teplice,Jablonec,2,2,,,,,,fbref
+2015-11-27-dukla-praha-teplice,2015-2016,CZE1,Z,15,2015-11-27,18:00,dukla-praha,teplice,Dukla Praha,Teplice,4,0,,,,,,fbref
+2015-11-28-banik-ostrava-jihlava,2015-2016,CZE1,Z,15,2015-11-28,17:00,banik-ostrava,jihlava,Baník Ostrava,Jihlava,1,2,,,,,,fbref
+2015-11-28-sigma-olomouc-slovacko,2015-2016,CZE1,Z,15,2015-11-28,17:00,sigma-olomouc,slovacko,Sigma Olomouc,Slovácko,2,0,,,,,,fbref
+2015-11-28-slavia-praha-pribram,2015-2016,CZE1,Z,15,2015-11-28,17:00,slavia-praha,pribram,Slavia Praha,Příbram,2,1,,,,,,fbref
+2015-11-28-mlada-boleslav-bohemians-1905,2015-2016,CZE1,Z,15,2015-11-28,20:15,mlada-boleslav,bohemians-1905,Mladá Boleslav,Bohemians Praha 1905,1,1,,,,,,fbref
+2015-11-30-jablonec-viktoria-plzen,2015-2016,CZE1,Z,15,2015-11-30,17:15,jablonec,viktoria-plzen,Jablonec,Viktoria Plzeň,0,1,,,,,,fbref
+2015-11-30-zlin-slovan-liberec,2015-2016,CZE1,Z,15,2015-11-30,18:00,zlin,slovan-liberec,Zlín,Slovan Liberec,2,0,,,,,,fbref
+2015-11-30-sparta-praha-zbrojovka-brno,2015-2016,CZE1,Z,15,2015-11-30,19:15,sparta-praha,zbrojovka-brno,Sparta Praha,Zbrojovka Brno,2,1,,,,,,fbref
+2015-12-04-slovacko-teplice,2015-2016,CZE1,Z,16,2015-12-04,20:15,slovacko,teplice,Slovácko,Teplice,4,2,,,,,,fbref
+2015-12-05-pribram-sigma-olomouc,2015-2016,CZE1,Z,16,2015-12-05,15:00,pribram,sigma-olomouc,Příbram,Sigma Olomouc,3,0,,,,,,fbref
+2015-12-05-bohemians-1905-jablonec,2015-2016,CZE1,Z,16,2015-12-05,17:30,bohemians-1905,jablonec,Bohemians Praha 1905,Jablonec,2,1,,,,,,fbref
+2015-12-06-zbrojovka-brno-mlada-boleslav,2015-2016,CZE1,Z,16,2015-12-06,13:00,zbrojovka-brno,mlada-boleslav,Zbrojovka Brno,Mladá Boleslav,1,1,,,,,,fbref
+2015-12-06-slovan-liberec-slavia-praha,2015-2016,CZE1,Z,16,2015-12-06,14:00,slovan-liberec,slavia-praha,Slovan Liberec,Slavia Praha,2,1,,,,,,fbref
+2015-12-06-banik-ostrava-sparta-praha,2015-2016,CZE1,Z,16,2015-12-06,15:00,banik-ostrava,sparta-praha,Baník Ostrava,Sparta Praha,0,1,,,,,,fbref
+2015-12-06-jihlava-zlin,2015-2016,CZE1,Z,16,2015-12-06,15:00,jihlava,zlin,Jihlava,Zlín,2,2,,,,,,fbref
+2015-12-06-viktoria-plzen-dukla-praha,2015-2016,CZE1,Z,16,2015-12-06,18:30,viktoria-plzen,dukla-praha,Viktoria Plzeň,Dukla Praha,3,0,,,,,,fbref
+2016-02-12-dukla-praha-slovan-liberec,2015-2016,CZE1,Z,17,2016-02-12,18:00,dukla-praha,slovan-liberec,Dukla Praha,Slovan Liberec,2,0,,,,,,fbref
+2016-02-13-zlin-sparta-praha,2015-2016,CZE1,Z,17,2016-02-13,14:00,zlin,sparta-praha,Zlín,Sparta Praha,1,2,,,,,,fbref
+2016-02-13-jablonec-jihlava,2015-2016,CZE1,Z,17,2016-02-13,16:00,jablonec,jihlava,Jablonec,Jihlava,2,0,,,,,,fbref
+2016-02-13-sigma-olomouc-bohemians-1905,2015-2016,CZE1,Z,17,2016-02-13,16:00,sigma-olomouc,bohemians-1905,Sigma Olomouc,Bohemians Praha 1905,2,2,,,,,,fbref
+2016-02-13-teplice-pribram,2015-2016,CZE1,Z,17,2016-02-13,16:00,teplice,pribram,Teplice,Příbram,2,0,,,,,,fbref
+2016-02-13-slavia-praha-zbrojovka-brno,2015-2016,CZE1,Z,17,2016-02-13,18:20,slavia-praha,zbrojovka-brno,Slavia Praha,Zbrojovka Brno,2,0,,,,,,fbref
+2016-02-14-mlada-boleslav-banik-ostrava,2015-2016,CZE1,Z,17,2016-02-14,14:00,mlada-boleslav,banik-ostrava,Mladá Boleslav,Baník Ostrava,3,0,,,,,,fbref
+2016-02-14-slovacko-viktoria-plzen,2015-2016,CZE1,Z,17,2016-02-14,16:00,slovacko,viktoria-plzen,Slovácko,Viktoria Plzeň,1,2,,,,,,fbref
+2016-02-19-jihlava-slavia-praha,2015-2016,CZE1,Z,18,2016-02-19,18:00,jihlava,slavia-praha,Jihlava,Slavia Praha,0,0,0,0,,,,fbref
+2016-02-19-viktoria-plzen-teplice,2015-2016,CZE1,Z,18,2016-02-19,20:15,viktoria-plzen,teplice,Viktoria Plzeň,Teplice,1,0,,,,,,fbref
+2016-02-20-banik-ostrava-zlin,2015-2016,CZE1,Z,18,2016-02-20,14:00,banik-ostrava,zlin,Baník Ostrava,Zlín,3,0,,,,,,fbref
+2016-02-20-bohemians-1905-dukla-praha,2015-2016,CZE1,Z,18,2016-02-20,14:00,bohemians-1905,dukla-praha,Bohemians Praha 1905,Dukla Praha,1,0,,,,,,fbref
+2016-02-20-pribram-slovacko,2015-2016,CZE1,Z,18,2016-02-20,14:00,pribram,slovacko,Příbram,Slovácko,0,1,,,,,,fbref
+2016-02-20-zbrojovka-brno-sigma-olomouc,2015-2016,CZE1,Z,18,2016-02-20,14:00,zbrojovka-brno,sigma-olomouc,Zbrojovka Brno,Sigma Olomouc,2,0,,,,,,fbref
+2016-02-20-slovan-liberec-jablonec,2015-2016,CZE1,Z,18,2016-02-20,17:30,slovan-liberec,jablonec,Slovan Liberec,Jablonec,3,2,,,,,,fbref
+2016-02-21-sparta-praha-mlada-boleslav,2015-2016,CZE1,Z,18,2016-02-21,15:00,sparta-praha,mlada-boleslav,Sparta Praha,Mladá Boleslav,2,0,,,,,,fbref
+2016-02-27-jablonec-zbrojovka-brno,2015-2016,CZE1,Z,19,2016-02-27,15:00,jablonec,zbrojovka-brno,Jablonec,Zbrojovka Brno,3,0,,,,,,fbref
+2016-02-27-pribram-bohemians-1905,2015-2016,CZE1,Z,19,2016-02-27,15:00,pribram,bohemians-1905,Příbram,Bohemians Praha 1905,0,0,0,0,,,,fbref
+2016-02-27-slovacko-jihlava,2015-2016,CZE1,Z,19,2016-02-27,15:00,slovacko,jihlava,Slovácko,Jihlava,3,1,,,,,,fbref
+2016-02-27-teplice-slovan-liberec,2015-2016,CZE1,Z,19,2016-02-27,15:00,teplice,slovan-liberec,Teplice,Slovan Liberec,0,3,,,,,,fbref
+2016-02-27-zlin-mlada-boleslav,2015-2016,CZE1,Z,19,2016-02-27,15:00,zlin,mlada-boleslav,Zlín,Mladá Boleslav,0,2,,,,,,fbref
+2016-02-27-sigma-olomouc-viktoria-plzen,2015-2016,CZE1,Z,19,2016-02-27,18:00,sigma-olomouc,viktoria-plzen,Sigma Olomouc,Viktoria Plzeň,0,1,,,,,,fbref
+2016-02-28-slavia-praha-banik-ostrava,2015-2016,CZE1,Z,19,2016-02-28,17:30,slavia-praha,banik-ostrava,Slavia Praha,Baník Ostrava,3,1,,,,,,fbref
+2016-03-05-bohemians-1905-teplice,2015-2016,CZE1,Z,20,2016-03-05,15:00,bohemians-1905,teplice,Bohemians Praha 1905,Teplice,1,1,,,,,,fbref
+2016-03-05-jihlava-sigma-olomouc,2015-2016,CZE1,Z,20,2016-03-05,15:00,jihlava,sigma-olomouc,Jihlava,Sigma Olomouc,2,1,,,,,,fbref
+2016-03-05-zbrojovka-brno-zlin,2015-2016,CZE1,Z,20,2016-03-05,15:00,zbrojovka-brno,zlin,Zbrojovka Brno,Zlín,2,0,,,,,,fbref
+2016-03-05-mlada-boleslav-slavia-praha,2015-2016,CZE1,Z,20,2016-03-05,18:00,mlada-boleslav,slavia-praha,Mladá Boleslav,Slavia Praha,2,1,,,,,,fbref
+2016-03-06-banik-ostrava-dukla-praha,2015-2016,CZE1,Z,20,2016-03-06,15:00,banik-ostrava,dukla-praha,Baník Ostrava,Dukla Praha,1,2,,,,,,fbref
+2016-03-06-slovan-liberec-slovacko,2015-2016,CZE1,Z,20,2016-03-06,15:00,slovan-liberec,slovacko,Slovan Liberec,Slovácko,0,0,0,0,,,,fbref
+2016-03-06-sparta-praha-jablonec,2015-2016,CZE1,Z,20,2016-03-06,15:00,sparta-praha,jablonec,Sparta Praha,Jablonec,2,1,,,,,,fbref
+2016-03-06-viktoria-plzen-pribram,2015-2016,CZE1,Z,20,2016-03-06,18:15,viktoria-plzen,pribram,Viktoria Plzeň,Příbram,4,0,,,,,,fbref
+2016-03-11-jablonec-banik-ostrava,2015-2016,CZE1,Z,21,2016-03-11,17:30,jablonec,banik-ostrava,Jablonec,Baník Ostrava,1,1,,,,,,fbref
+2016-03-11-slavia-praha-zlin,2015-2016,CZE1,Z,21,2016-03-11,20:15,slavia-praha,zlin,Slavia Praha,Zlín,1,0,,,,,,fbref
+2016-03-12-dukla-praha-jihlava,2015-2016,CZE1,Z,21,2016-03-12,17:00,dukla-praha,jihlava,Dukla Praha,Jihlava,0,1,,,,,,fbref
+2016-03-12-pribram-slovan-liberec,2015-2016,CZE1,Z,21,2016-03-12,17:00,pribram,slovan-liberec,Příbram,Slovan Liberec,0,1,,,,,,fbref
+2016-03-12-slovacko-zbrojovka-brno,2015-2016,CZE1,Z,21,2016-03-12,17:00,slovacko,zbrojovka-brno,Slovácko,Zbrojovka Brno,2,1,,,,,,fbref
+2016-03-12-teplice-mlada-boleslav,2015-2016,CZE1,Z,21,2016-03-12,17:00,teplice,mlada-boleslav,Teplice,Mladá Boleslav,0,0,0,0,,,,fbref
+2016-03-12-viktoria-plzen-bohemians-1905,2015-2016,CZE1,Z,21,2016-03-12,20:15,viktoria-plzen,bohemians-1905,Viktoria Plzeň,Bohemians Praha 1905,2,0,,,,,,fbref
+2016-03-13-sigma-olomouc-sparta-praha,2015-2016,CZE1,Z,21,2016-03-13,15:00,sigma-olomouc,sparta-praha,Sigma Olomouc,Sparta Praha,0,2,,,,,,fbref
+2016-03-18-jihlava-pribram,2015-2016,CZE1,Z,22,2016-03-18,18:00,jihlava,pribram,Jihlava,Příbram,1,3,,,,,,fbref
+2016-03-19-banik-ostrava-teplice,2015-2016,CZE1,Z,22,2016-03-19,15:00,banik-ostrava,teplice,Baník Ostrava,Teplice,1,2,,,,,,fbref
+2016-03-19-bohemians-1905-slovacko,2015-2016,CZE1,Z,22,2016-03-19,15:00,bohemians-1905,slovacko,Bohemians Praha 1905,Slovácko,2,0,,,,,,fbref
+2016-03-19-zbrojovka-brno-dukla-praha,2015-2016,CZE1,Z,22,2016-03-19,15:00,zbrojovka-brno,dukla-praha,Zbrojovka Brno,Dukla Praha,3,0,,,,,,fbref
+2016-03-19-zlin-sigma-olomouc,2015-2016,CZE1,Z,22,2016-03-19,15:00,zlin,sigma-olomouc,Zlín,Sigma Olomouc,0,0,0,0,,,,fbref
+2016-03-19-mlada-boleslav-jablonec,2015-2016,CZE1,Z,22,2016-03-19,18:00,mlada-boleslav,jablonec,Mladá Boleslav,Jablonec,1,0,,,,,,fbref
+2016-03-20-slovan-liberec-viktoria-plzen,2015-2016,CZE1,Z,22,2016-03-20,15:45,slovan-liberec,viktoria-plzen,Slovan Liberec,Viktoria Plzeň,0,1,,,,,,fbref
+2016-03-20-sparta-praha-slavia-praha,2015-2016,CZE1,Z,22,2016-03-20,19:30,sparta-praha,slavia-praha,Sparta Praha,Slavia Praha,3,1,,,,,,fbref
+2016-04-01-sigma-olomouc-banik-ostrava,2015-2016,CZE1,Z,23,2016-04-01,20:15,sigma-olomouc,banik-ostrava,Sigma Olomouc,Baník Ostrava,6,2,,,,,,fbref
+2016-04-02-bohemians-1905-slovan-liberec,2015-2016,CZE1,Z,23,2016-04-02,17:00,bohemians-1905,slovan-liberec,Bohemians Praha 1905,Slovan Liberec,0,1,,,,,,fbref
+2016-04-02-jablonec-zlin,2015-2016,CZE1,Z,23,2016-04-02,17:00,jablonec,zlin,Jablonec,Zlín,3,1,,,,,,fbref
+2016-04-02-pribram-mlada-boleslav,2015-2016,CZE1,Z,23,2016-04-02,17:00,pribram,mlada-boleslav,Příbram,Mladá Boleslav,2,3,,,,,,fbref
+2016-04-02-slovacko-sparta-praha,2015-2016,CZE1,Z,23,2016-04-02,17:00,slovacko,sparta-praha,Slovácko,Sparta Praha,2,0,,,,,,fbref
+2016-04-02-teplice-zbrojovka-brno,2015-2016,CZE1,Z,23,2016-04-02,17:00,teplice,zbrojovka-brno,Teplice,Zbrojovka Brno,0,1,,,,,,fbref
+2016-04-02-viktoria-plzen-jihlava,2015-2016,CZE1,Z,23,2016-04-02,20:15,viktoria-plzen,jihlava,Viktoria Plzeň,Jihlava,2,0,,,,,,fbref
+2016-04-03-dukla-praha-slavia-praha,2015-2016,CZE1,Z,23,2016-04-03,15:00,dukla-praha,slavia-praha,Dukla Praha,Slavia Praha,0,1,,,,,,fbref
+2016-04-08-zbrojovka-brno-bohemians-1905,2015-2016,CZE1,Z,24,2016-04-08,20:15,zbrojovka-brno,bohemians-1905,Zbrojovka Brno,Bohemians Praha 1905,2,1,,,,,,fbref
+2016-04-09-banik-ostrava-slovacko,2015-2016,CZE1,Z,24,2016-04-09,17:00,banik-ostrava,slovacko,Baník Ostrava,Slovácko,2,1,,,,,,fbref
+2016-04-09-jihlava-teplice,2015-2016,CZE1,Z,24,2016-04-09,17:00,jihlava,teplice,Jihlava,Teplice,2,1,,,,,,fbref
+2016-04-09-slavia-praha-jablonec,2015-2016,CZE1,Z,24,2016-04-09,17:00,slavia-praha,jablonec,Slavia Praha,Jablonec,0,0,0,0,,,,fbref
+2016-04-09-slovan-liberec-sigma-olomouc,2015-2016,CZE1,Z,24,2016-04-09,17:00,slovan-liberec,sigma-olomouc,Slovan Liberec,Sigma Olomouc,2,1,,,,,,fbref
+2016-04-09-mlada-boleslav-dukla-praha,2015-2016,CZE1,Z,24,2016-04-09,18:00,mlada-boleslav,dukla-praha,Mladá Boleslav,Dukla Praha,2,2,,,,,,fbref
+2016-04-09-zlin-viktoria-plzen,2015-2016,CZE1,Z,24,2016-04-09,20:15,zlin,viktoria-plzen,Zlín,Viktoria Plzeň,1,2,,,,,,fbref
+2016-04-10-sparta-praha-pribram,2015-2016,CZE1,Z,24,2016-04-10,19:30,sparta-praha,pribram,Sparta Praha,Příbram,2,1,,,,,,fbref
+2016-04-15-dukla-praha-jablonec,2015-2016,CZE1,Z,25,2016-04-15,18:00,dukla-praha,jablonec,Dukla Praha,Jablonec,6,1,,,,,,fbref
+2016-04-16-pribram-banik-ostrava,2015-2016,CZE1,Z,25,2016-04-16,17:00,pribram,banik-ostrava,Příbram,Baník Ostrava,1,2,,,,,,fbref
+2016-04-16-sigma-olomouc-slavia-praha,2015-2016,CZE1,Z,25,2016-04-16,17:00,sigma-olomouc,slavia-praha,Sigma Olomouc,Slavia Praha,1,1,,,,,,fbref
+2016-04-16-slovacko-mlada-boleslav,2015-2016,CZE1,Z,25,2016-04-16,17:00,slovacko,mlada-boleslav,Slovácko,Mladá Boleslav,0,2,,,,,,fbref
+2016-04-16-teplice-zlin,2015-2016,CZE1,Z,25,2016-04-16,17:00,teplice,zlin,Teplice,Zlín,2,2,,,,,,fbref
+2016-04-16-slovan-liberec-jihlava,2015-2016,CZE1,Z,25,2016-04-16,20:15,slovan-liberec,jihlava,Slovan Liberec,Jihlava,2,0,,,,,,fbref
+2016-04-17-viktoria-plzen-zbrojovka-brno,2015-2016,CZE1,Z,25,2016-04-17,16:45,viktoria-plzen,zbrojovka-brno,Viktoria Plzeň,Zbrojovka Brno,2,1,,,,,,fbref
+2016-04-17-bohemians-1905-sparta-praha,2015-2016,CZE1,Z,25,2016-04-17,18:45,bohemians-1905,sparta-praha,Bohemians Praha 1905,Sparta Praha,2,2,,,,,,fbref
+2016-04-20-dukla-praha-sparta-praha,2015-2016,CZE1,Z,19,2016-04-20,19:30,dukla-praha,sparta-praha,Dukla Praha,Sparta Praha,1,2,,,,,,fbref
+2016-04-22-mlada-boleslav-sigma-olomouc,2015-2016,CZE1,Z,26,2016-04-22,20:15,mlada-boleslav,sigma-olomouc,Mladá Boleslav,Sigma Olomouc,4,1,,,,,,fbref
+2016-04-23-banik-ostrava-slovan-liberec,2015-2016,CZE1,Z,26,2016-04-23,17:00,banik-ostrava,slovan-liberec,Baník Ostrava,Slovan Liberec,0,2,,,,,,fbref
+2016-04-23-jablonec-slovacko,2015-2016,CZE1,Z,26,2016-04-23,17:00,jablonec,slovacko,Jablonec,Slovácko,3,1,,,,,,fbref
+2016-04-23-jihlava-bohemians-1905,2015-2016,CZE1,Z,26,2016-04-23,17:00,jihlava,bohemians-1905,Jihlava,Bohemians Praha 1905,1,2,,,,,,fbref
+2016-04-23-slavia-praha-teplice,2015-2016,CZE1,Z,26,2016-04-23,20:15,slavia-praha,teplice,Slavia Praha,Teplice,2,2,,,,,,fbref
+2016-04-24-zbrojovka-brno-pribram,2015-2016,CZE1,Z,26,2016-04-24,17:00,zbrojovka-brno,pribram,Zbrojovka Brno,Příbram,2,0,,,,,,fbref
+2016-04-24-zlin-dukla-praha,2015-2016,CZE1,Z,26,2016-04-24,17:00,zlin,dukla-praha,Zlín,Dukla Praha,2,2,,,,,,fbref
+2016-04-24-sparta-praha-viktoria-plzen,2015-2016,CZE1,Z,26,2016-04-24,20:00,sparta-praha,viktoria-plzen,Sparta Praha,Viktoria Plzeň,0,3,,,,,,fbref
+2016-04-29-jihlava-mlada-boleslav,2015-2016,CZE1,Z,27,2016-04-29,18:00,jihlava,mlada-boleslav,Jihlava,Mladá Boleslav,1,1,,,,,,fbref
+2016-04-30-pribram-dukla-praha,2015-2016,CZE1,Z,27,2016-04-30,15:00,pribram,dukla-praha,Příbram,Dukla Praha,2,2,,,,,,fbref
+2016-04-30-sigma-olomouc-jablonec,2015-2016,CZE1,Z,27,2016-04-30,15:00,sigma-olomouc,jablonec,Sigma Olomouc,Jablonec,2,1,,,,,,fbref
+2016-04-30-slovacko-zlin,2015-2016,CZE1,Z,27,2016-04-30,15:00,slovacko,zlin,Slovácko,Zlín,1,1,,,,,,fbref
+2016-04-30-slovan-liberec-zbrojovka-brno,2015-2016,CZE1,Z,27,2016-04-30,15:00,slovan-liberec,zbrojovka-brno,Slovan Liberec,Zbrojovka Brno,4,2,,,,,,fbref
+2016-04-30-viktoria-plzen-banik-ostrava,2015-2016,CZE1,Z,27,2016-04-30,18:15,viktoria-plzen,banik-ostrava,Viktoria Plzeň,Baník Ostrava,2,0,,,,,,fbref
+2016-05-01-teplice-sparta-praha,2015-2016,CZE1,Z,27,2016-05-01,17:00,teplice,sparta-praha,Teplice,Sparta Praha,1,1,,,,,,fbref
+2016-05-01-bohemians-1905-slavia-praha,2015-2016,CZE1,Z,27,2016-05-01,19:00,bohemians-1905,slavia-praha,Bohemians Praha 1905,Slavia Praha,0,0,0,0,,,,fbref
+2016-05-06-dukla-praha-sigma-olomouc,2015-2016,CZE1,Z,28,2016-05-06,17:30,dukla-praha,sigma-olomouc,Dukla Praha,Sigma Olomouc,2,0,,,,,,fbref
+2016-05-06-zbrojovka-brno-jihlava,2015-2016,CZE1,Z,28,2016-05-06,18:00,zbrojovka-brno,jihlava,Zbrojovka Brno,Jihlava,1,1,,,,,,fbref
+2016-05-07-mlada-boleslav-viktoria-plzen,2015-2016,CZE1,Z,28,2016-05-07,13:30,mlada-boleslav,viktoria-plzen,Mladá Boleslav,Viktoria Plzeň,2,0,,,,,,fbref
+2016-05-07-banik-ostrava-bohemians-1905,2015-2016,CZE1,Z,28,2016-05-07,15:30,banik-ostrava,bohemians-1905,Baník Ostrava,Bohemians Praha 1905,1,2,,,,,,fbref
+2016-05-07-sparta-praha-slovan-liberec,2015-2016,CZE1,Z,28,2016-05-07,15:45,sparta-praha,slovan-liberec,Sparta Praha,Slovan Liberec,3,0,,,,,,fbref
+2016-05-07-zlin-pribram,2015-2016,CZE1,Z,28,2016-05-07,16:00,zlin,pribram,Zlín,Příbram,0,0,0,0,,,,fbref
+2016-05-08-slavia-praha-slovacko,2015-2016,CZE1,Z,28,2016-05-08,15:30,slavia-praha,slovacko,Slavia Praha,Slovácko,5,1,,,,,,fbref
+2016-05-08-jablonec-teplice,2015-2016,CZE1,Z,28,2016-05-08,16:00,jablonec,teplice,Jablonec,Teplice,1,0,,,,,,fbref
+2016-05-11-bohemians-1905-mlada-boleslav,2015-2016,CZE1,Z,29,2016-05-11,18:15,bohemians-1905,mlada-boleslav,Bohemians Praha 1905,Mladá Boleslav,2,0,,,,,,fbref
+2016-05-11-jihlava-banik-ostrava,2015-2016,CZE1,Z,29,2016-05-11,18:15,jihlava,banik-ostrava,Jihlava,Baník Ostrava,3,0,,,,,,fbref
+2016-05-11-pribram-slavia-praha,2015-2016,CZE1,Z,29,2016-05-11,18:15,pribram,slavia-praha,Příbram,Slavia Praha,1,3,,,,,,fbref
+2016-05-11-slovacko-sigma-olomouc,2015-2016,CZE1,Z,29,2016-05-11,18:15,slovacko,sigma-olomouc,Slovácko,Sigma Olomouc,2,1,,,,,,fbref
+2016-05-11-slovan-liberec-zlin,2015-2016,CZE1,Z,29,2016-05-11,18:15,slovan-liberec,zlin,Slovan Liberec,Zlín,4,3,,,,,,fbref
+2016-05-11-teplice-dukla-praha,2015-2016,CZE1,Z,29,2016-05-11,18:15,teplice,dukla-praha,Teplice,Dukla Praha,1,1,,,,,,fbref
+2016-05-11-viktoria-plzen-jablonec,2015-2016,CZE1,Z,29,2016-05-11,18:15,viktoria-plzen,jablonec,Viktoria Plzeň,Jablonec,1,2,,,,,,fbref
+2016-05-11-zbrojovka-brno-sparta-praha,2015-2016,CZE1,Z,29,2016-05-11,18:15,zbrojovka-brno,sparta-praha,Zbrojovka Brno,Sparta Praha,1,0,,,,,,fbref
+2016-05-14-banik-ostrava-zbrojovka-brno,2015-2016,CZE1,Z,30,2016-05-14,15:30,banik-ostrava,zbrojovka-brno,Baník Ostrava,Zbrojovka Brno,1,2,,,,,,fbref
+2016-05-14-dukla-praha-slovacko,2015-2016,CZE1,Z,30,2016-05-14,15:30,dukla-praha,slovacko,Dukla Praha,Slovácko,0,1,,,,,,fbref
+2016-05-14-jablonec-pribram,2015-2016,CZE1,Z,30,2016-05-14,15:30,jablonec,pribram,Jablonec,Příbram,0,0,0,0,,,,fbref
+2016-05-14-mlada-boleslav-slovan-liberec,2015-2016,CZE1,Z,30,2016-05-14,15:30,mlada-boleslav,slovan-liberec,Mladá Boleslav,Slovan Liberec,2,2,,,,,,fbref
+2016-05-14-sigma-olomouc-teplice,2015-2016,CZE1,Z,30,2016-05-14,15:30,sigma-olomouc,teplice,Sigma Olomouc,Teplice,6,0,,,,,,fbref
+2016-05-14-slavia-praha-viktoria-plzen,2015-2016,CZE1,Z,30,2016-05-14,15:30,slavia-praha,viktoria-plzen,Slavia Praha,Viktoria Plzeň,5,0,,,,,,fbref
+2016-05-14-sparta-praha-jihlava,2015-2016,CZE1,Z,30,2016-05-14,15:30,sparta-praha,jihlava,Sparta Praha,Jihlava,5,0,,,,,,fbref
+2016-05-14-zlin-bohemians-1905,2015-2016,CZE1,Z,30,2016-05-14,15:30,zlin,bohemians-1905,Zlín,Bohemians Praha 1905,1,1,,,,,,fbref
+2016-07-29-dukla-praha-teplice,2016-2017,CZE1,Z,1,2016-07-29,18:00,dukla-praha,teplice,Dukla Praha,Teplice,0,1,,,,,,fbref
+2016-07-30-jihlava-viktoria-plzen,2016-2017,CZE1,Z,1,2016-07-30,15:00,jihlava,viktoria-plzen,Jihlava,Viktoria Plzeň,1,2,,,,,,fbref
+2016-07-30-jablonec-karvina,2016-2017,CZE1,Z,1,2016-07-30,17:00,jablonec,karvina,Jablonec,Karviná,5,3,,,,,,fbref
+2016-07-30-zlin-pribram,2016-2017,CZE1,Z,1,2016-07-30,17:00,zlin,pribram,Zlín,Příbram,2,0,,,,,,fbref
+2016-07-30-sparta-praha-slovacko,2016-2017,CZE1,Z,1,2016-07-30,20:15,sparta-praha,slovacko,Sparta Praha,Slovácko,3,2,,,,,,fbref
+2016-07-31-mlada-boleslav-slovan-liberec,2016-2017,CZE1,Z,1,2016-07-31,16:30,mlada-boleslav,slovan-liberec,Mladá Boleslav,Slovan Liberec,3,0,,,,,,fbref
+2016-07-31-bohemians-1905-hradec-kralove,2016-2017,CZE1,Z,1,2016-07-31,17:00,bohemians-1905,hradec-kralove,Bohemians Praha 1905,Hradec Králové,0,3,,,,,,fbref
+2016-08-06-hradec-kralove-jablonec,2016-2017,CZE1,Z,2,2016-08-06,17:00,hradec-kralove,jablonec,Hradec Králové,Jablonec,1,2,,,,,,fbref
+2016-08-06-karvina-zbrojovka-brno,2016-2017,CZE1,Z,2,2016-08-06,17:00,karvina,zbrojovka-brno,Karviná,Zbrojovka Brno,1,1,,,,,,fbref
+2016-08-06-slovacko-dukla-praha,2016-2017,CZE1,Z,2,2016-08-06,17:00,slovacko,dukla-praha,Slovácko,Dukla Praha,2,2,,,,,,fbref
+2016-08-07-viktoria-plzen-bohemians-1905,2016-2017,CZE1,Z,2,2016-08-07,14:30,viktoria-plzen,bohemians-1905,Viktoria Plzeň,Bohemians Praha 1905,1,1,,,,,,fbref
+2016-08-07-pribram-mlada-boleslav,2016-2017,CZE1,Z,2,2016-08-07,17:00,pribram,mlada-boleslav,Příbram,Mladá Boleslav,0,1,,,,,,fbref
+2016-08-07-slovan-liberec-jihlava,2016-2017,CZE1,Z,2,2016-08-07,17:00,slovan-liberec,jihlava,Slovan Liberec,Jihlava,1,1,,,,,,fbref
+2016-08-07-teplice-sparta-praha,2016-2017,CZE1,Z,2,2016-08-07,19:00,teplice,sparta-praha,Teplice,Sparta Praha,0,0,0,0,,,,fbref
+2016-08-08-slavia-praha-zlin,2016-2017,CZE1,Z,2,2016-08-08,18:00,slavia-praha,zlin,Slavia Praha,Zlín,2,2,,,,,,fbref
+2016-08-12-pribram-viktoria-plzen,2016-2017,CZE1,Z,3,2016-08-12,18:00,pribram,viktoria-plzen,Příbram,Viktoria Plzeň,0,3,,,,,,fbref
+2016-08-13-jablonec-slovacko,2016-2017,CZE1,Z,3,2016-08-13,17:00,jablonec,slovacko,Jablonec,Slovácko,2,2,,,,,,fbref
+2016-08-13-mlada-boleslav-karvina,2016-2017,CZE1,Z,3,2016-08-13,17:00,mlada-boleslav,karvina,Mladá Boleslav,Karviná,1,2,,,,,,fbref
+2016-08-13-zlin-slovan-liberec,2016-2017,CZE1,Z,3,2016-08-13,17:00,zlin,slovan-liberec,Zlín,Slovan Liberec,2,1,,,,,,fbref
+2016-08-13-zbrojovka-brno-teplice,2016-2017,CZE1,Z,3,2016-08-13,17:15,zbrojovka-brno,teplice,Zbrojovka Brno,Teplice,0,0,0,0,,,,fbref
+2016-08-13-bohemians-1905-sparta-praha,2016-2017,CZE1,Z,3,2016-08-13,20:00,bohemians-1905,sparta-praha,Bohemians Praha 1905,Sparta Praha,0,2,,,,,,fbref
+2016-08-14-dukla-praha-hradec-kralove,2016-2017,CZE1,Z,3,2016-08-14,17:00,dukla-praha,hradec-kralove,Dukla Praha,Hradec Králové,3,0,,,,,,fbref
+2016-08-14-jihlava-slavia-praha,2016-2017,CZE1,Z,3,2016-08-14,19:30,jihlava,slavia-praha,Jihlava,Slavia Praha,1,1,,,,,,fbref
+2016-08-19-teplice-mlada-boleslav,2016-2017,CZE1,Z,4,2016-08-19,18:35,teplice,mlada-boleslav,Teplice,Mladá Boleslav,1,2,,,,,,fbref
+2016-08-20-hradec-kralove-jihlava,2016-2017,CZE1,Z,4,2016-08-20,16:00,hradec-kralove,jihlava,Hradec Králové,Jihlava,1,0,,,,,,fbref
+2016-08-20-karvina-dukla-praha,2016-2017,CZE1,Z,4,2016-08-20,16:00,karvina,dukla-praha,Karviná,Dukla Praha,2,1,,,,,,fbref
+2016-08-20-slovacko-bohemians-1905,2016-2017,CZE1,Z,4,2016-08-20,16:00,slovacko,bohemians-1905,Slovácko,Bohemians Praha 1905,2,0,,,,,,fbref
+2016-08-20-viktoria-plzen-zlin,2016-2017,CZE1,Z,4,2016-08-20,18:30,viktoria-plzen,zlin,Viktoria Plzeň,Zlín,0,2,,,,,,fbref
+2016-08-21-slavia-praha-pribram,2016-2017,CZE1,Z,4,2016-08-21,15:00,slavia-praha,pribram,Slavia Praha,Příbram,3,0,,,,,,fbref
+2016-08-21-slovan-liberec-zbrojovka-brno,2016-2017,CZE1,Z,4,2016-08-21,17:00,slovan-liberec,zbrojovka-brno,Slovan Liberec,Zbrojovka Brno,0,0,0,0,,,,fbref
+2016-08-21-sparta-praha-jablonec,2016-2017,CZE1,Z,4,2016-08-21,19:30,sparta-praha,jablonec,Sparta Praha,Jablonec,3,0,,,,,,fbref
+2016-08-26-jihlava-teplice,2016-2017,CZE1,Z,5,2016-08-26,18:00,jihlava,teplice,Jihlava,Teplice,0,2,,,,,,fbref
+2016-08-26-mlada-boleslav-hradec-kralove,2016-2017,CZE1,Z,5,2016-08-26,18:00,mlada-boleslav,hradec-kralove,Mladá Boleslav,Hradec Králové,2,0,,,,,,fbref
+2016-08-26-bohemians-1905-jablonec,2016-2017,CZE1,Z,5,2016-08-26,20:15,bohemians-1905,jablonec,Bohemians Praha 1905,Jablonec,2,0,,,,,,fbref
+2016-08-27-zbrojovka-brno-slovacko,2016-2017,CZE1,Z,5,2016-08-27,18:00,zbrojovka-brno,slovacko,Zbrojovka Brno,Slovácko,1,0,,,,,,fbref
+2016-08-28-dukla-praha-sparta-praha,2016-2017,CZE1,Z,5,2016-08-28,17:00,dukla-praha,sparta-praha,Dukla Praha,Sparta Praha,0,2,,,,,,fbref
+2016-08-28-pribram-slovan-liberec,2016-2017,CZE1,Z,5,2016-08-28,17:00,pribram,slovan-liberec,Příbram,Slovan Liberec,0,1,,,,,,fbref
+2016-08-28-viktoria-plzen-slavia-praha,2016-2017,CZE1,Z,5,2016-08-28,19:30,viktoria-plzen,slavia-praha,Viktoria Plzeň,Slavia Praha,3,1,,,,,,fbref
+2016-08-29-zlin-karvina,2016-2017,CZE1,Z,5,2016-08-29,18:00,zlin,karvina,Zlín,Karviná,3,0,,,,,,fbref
+2016-09-09-slovacko-zlin,2016-2017,CZE1,Z,6,2016-09-09,18:00,slovacko,zlin,Slovácko,Zlín,1,3,,,,,,fbref
+2016-09-10-sparta-praha-mlada-boleslav,2016-2017,CZE1,Z,6,2016-09-10,15:00,sparta-praha,mlada-boleslav,Sparta Praha,Mladá Boleslav,2,2,,,,,,fbref
+2016-09-10-hradec-kralove-pribram,2016-2017,CZE1,Z,6,2016-09-10,17:00,hradec-kralove,pribram,Hradec Králové,Příbram,2,0,,,,,,fbref
+2016-09-10-karvina-jihlava,2016-2017,CZE1,Z,6,2016-09-10,17:00,karvina,jihlava,Karviná,Jihlava,3,0,,,,,,fbref
+2016-09-10-slovan-liberec-viktoria-plzen,2016-2017,CZE1,Z,6,2016-09-10,20:15,slovan-liberec,viktoria-plzen,Slovan Liberec,Viktoria Plzeň,1,2,,,,,,fbref
+2016-09-11-bohemians-1905-zbrojovka-brno,2016-2017,CZE1,Z,6,2016-09-11,15:00,bohemians-1905,zbrojovka-brno,Bohemians Praha 1905,Zbrojovka Brno,3,0,,,,,,fbref
+2016-09-11-jablonec-dukla-praha,2016-2017,CZE1,Z,6,2016-09-11,17:00,jablonec,dukla-praha,Jablonec,Dukla Praha,1,1,,,,,,fbref
+2016-09-11-teplice-slavia-praha,2016-2017,CZE1,Z,6,2016-09-11,18:15,teplice,slavia-praha,Teplice,Slavia Praha,2,2,,,,,,fbref
+2016-09-17-dukla-praha-bohemians-1905,2016-2017,CZE1,Z,7,2016-09-17,15:00,dukla-praha,bohemians-1905,Dukla Praha,Bohemians Praha 1905,4,1,,,,,,fbref
+2016-09-17-mlada-boleslav-slovacko,2016-2017,CZE1,Z,7,2016-09-17,16:00,mlada-boleslav,slovacko,Mladá Boleslav,Slovácko,3,0,,,,,,fbref
+2016-09-17-pribram-teplice,2016-2017,CZE1,Z,7,2016-09-17,16:00,pribram,teplice,Příbram,Teplice,3,2,,,,,,fbref
+2016-09-17-zbrojovka-brno-hradec-kralove,2016-2017,CZE1,Z,7,2016-09-17,16:00,zbrojovka-brno,hradec-kralove,Zbrojovka Brno,Hradec Králové,1,1,,,,,,fbref
+2016-09-17-jihlava-jablonec,2016-2017,CZE1,Z,7,2016-09-17,19:15,jihlava,jablonec,Jihlava,Jablonec,1,1,,,,,,fbref
+2016-09-18-viktoria-plzen-karvina,2016-2017,CZE1,Z,7,2016-09-18,18:00,viktoria-plzen,karvina,Viktoria Plzeň,Karviná,2,0,,,,,,fbref
+2016-09-19-zlin-sparta-praha,2016-2017,CZE1,Z,7,2016-09-19,17:00,zlin,sparta-praha,Zlín,Sparta Praha,1,1,,,,,,fbref
+2016-09-19-slavia-praha-slovan-liberec,2016-2017,CZE1,Z,7,2016-09-19,18:30,slavia-praha,slovan-liberec,Slavia Praha,Slovan Liberec,1,0,,,,,,fbref
+2016-09-23-jablonec-mlada-boleslav,2016-2017,CZE1,Z,8,2016-09-23,20:15,jablonec,mlada-boleslav,Jablonec,Mladá Boleslav,1,2,,,,,,fbref
+2016-09-24-dukla-praha-zbrojovka-brno,2016-2017,CZE1,Z,8,2016-09-24,15:00,dukla-praha,zbrojovka-brno,Dukla Praha,Zbrojovka Brno,4,2,,,,,,fbref
+2016-09-24-hradec-kralove-zlin,2016-2017,CZE1,Z,8,2016-09-24,16:30,hradec-kralove,zlin,Hradec Králové,Zlín,0,2,,,,,,fbref
+2016-09-24-slovacko-jihlava,2016-2017,CZE1,Z,8,2016-09-24,17:00,slovacko,jihlava,Slovácko,Jihlava,1,1,,,,,,fbref
+2016-09-24-bohemians-1905-pribram,2016-2017,CZE1,Z,8,2016-09-24,18:00,bohemians-1905,pribram,Bohemians Praha 1905,Příbram,1,0,,,,,,fbref
+2016-09-24-teplice-viktoria-plzen,2016-2017,CZE1,Z,8,2016-09-24,20:15,teplice,viktoria-plzen,Teplice,Viktoria Plzeň,0,1,,,,,,fbref
+2016-09-25-sparta-praha-slavia-praha,2016-2017,CZE1,Z,8,2016-09-25,15:30,sparta-praha,slavia-praha,Sparta Praha,Slavia Praha,0,2,,,,,,fbref
+2016-09-30-jihlava-bohemians-1905,2016-2017,CZE1,Z,9,2016-09-30,18:00,jihlava,bohemians-1905,Jihlava,Bohemians Praha 1905,0,2,,,,,,fbref
+2016-10-01-mlada-boleslav-dukla-praha,2016-2017,CZE1,Z,9,2016-10-01,15:30,mlada-boleslav,dukla-praha,Mladá Boleslav,Dukla Praha,1,0,,,,,,fbref
+2016-10-01-pribram-slovacko,2016-2017,CZE1,Z,9,2016-10-01,17:00,pribram,slovacko,Příbram,Slovácko,0,1,,,,,,fbref
+2016-10-01-zlin-jablonec,2016-2017,CZE1,Z,9,2016-10-01,17:00,zlin,jablonec,Zlín,Jablonec,2,2,,,,,,fbref
+2016-10-01-slavia-praha-karvina,2016-2017,CZE1,Z,9,2016-10-01,20:05,slavia-praha,karvina,Slavia Praha,Karviná,1,0,,,,,,fbref
+2016-10-02-zbrojovka-brno-sparta-praha,2016-2017,CZE1,Z,9,2016-10-02,14:30,zbrojovka-brno,sparta-praha,Zbrojovka Brno,Sparta Praha,3,3,,,,,,fbref
+2016-10-02-slovan-liberec-teplice,2016-2017,CZE1,Z,9,2016-10-02,17:00,slovan-liberec,teplice,Slovan Liberec,Teplice,2,0,,,,,,fbref
+2016-10-02-viktoria-plzen-hradec-kralove,2016-2017,CZE1,Z,9,2016-10-02,20:00,viktoria-plzen,hradec-kralove,Viktoria Plzeň,Hradec Králové,4,1,,,,,,fbref
+2016-10-14-bohemians-1905-mlada-boleslav,2016-2017,CZE1,Z,10,2016-10-14,20:15,bohemians-1905,mlada-boleslav,Bohemians Praha 1905,Mladá Boleslav,1,3,,,,,,fbref
+2016-10-15-hradec-kralove-slavia-praha,2016-2017,CZE1,Z,10,2016-10-15,15:00,hradec-kralove,slavia-praha,Hradec Králové,Slavia Praha,0,3,,,,,,fbref
+2016-10-15-karvina-pribram,2016-2017,CZE1,Z,10,2016-10-15,15:00,karvina,pribram,Karviná,Příbram,2,0,,,,,,fbref
+2016-10-15-dukla-praha-slovan-liberec,2016-2017,CZE1,Z,10,2016-10-15,17:00,dukla-praha,slovan-liberec,Dukla Praha,Slovan Liberec,0,0,0,0,,,,fbref
+2016-10-15-jablonec-zbrojovka-brno,2016-2017,CZE1,Z,10,2016-10-15,17:00,jablonec,zbrojovka-brno,Jablonec,Zbrojovka Brno,1,2,,,,,,fbref
+2016-10-15-teplice-zlin,2016-2017,CZE1,Z,10,2016-10-15,17:00,teplice,zlin,Teplice,Zlín,2,0,,,,,,fbref
+2016-10-15-slovacko-viktoria-plzen,2016-2017,CZE1,Z,10,2016-10-15,20:15,slovacko,viktoria-plzen,Slovácko,Viktoria Plzeň,1,1,,,,,,fbref
+2016-10-16-sparta-praha-jihlava,2016-2017,CZE1,Z,10,2016-10-16,15:00,sparta-praha,jihlava,Sparta Praha,Jihlava,3,0,,,,,,fbref
+2016-10-19-zbrojovka-brno-slavia-praha,2016-2017,CZE1,Z,1,2016-10-19,18:00,zbrojovka-brno,slavia-praha,Zbrojovka Brno,Slavia Praha,1,4,,,,,,fbref
+2016-10-21-jihlava-dukla-praha,2016-2017,CZE1,Z,11,2016-10-21,18:00,jihlava,dukla-praha,Jihlava,Dukla Praha,1,1,,,,,,fbref
+2016-10-21-zlin-bohemians-1905,2016-2017,CZE1,Z,11,2016-10-21,20:15,zlin,bohemians-1905,Zlín,Bohemians Praha 1905,1,1,,,,,,fbref
+2016-10-22-pribram-jablonec,2016-2017,CZE1,Z,11,2016-10-22,15:00,pribram,jablonec,Příbram,Jablonec,2,4,,,,,,fbref
+2016-10-22-karvina-teplice,2016-2017,CZE1,Z,11,2016-10-22,17:00,karvina,teplice,Karviná,Teplice,1,4,,,,,,fbref
+2016-10-22-mlada-boleslav-zbrojovka-brno,2016-2017,CZE1,Z,11,2016-10-22,17:00,mlada-boleslav,zbrojovka-brno,Mladá Boleslav,Zbrojovka Brno,3,3,,,,,,fbref
+2016-10-22-slavia-praha-slovacko,2016-2017,CZE1,Z,11,2016-10-22,20:05,slavia-praha,slovacko,Slavia Praha,Slovácko,1,0,,,,,,fbref
+2016-10-23-slovan-liberec-hradec-kralove,2016-2017,CZE1,Z,11,2016-10-23,14:00,slovan-liberec,hradec-kralove,Slovan Liberec,Hradec Králové,2,0,,,,,,fbref
+2016-10-23-viktoria-plzen-sparta-praha,2016-2017,CZE1,Z,11,2016-10-23,18:00,viktoria-plzen,sparta-praha,Viktoria Plzeň,Sparta Praha,1,0,,,,,,fbref
+2016-10-26-karvina-slovan-liberec,2016-2017,CZE1,Z,8,2016-10-26,17:00,karvina,slovan-liberec,Karviná,Slovan Liberec,0,0,0,0,,,,fbref
+2016-10-29-sparta-praha-pribram,2016-2017,CZE1,Z,12,2016-10-29,15:00,sparta-praha,pribram,Sparta Praha,Příbram,4,0,,,,,,fbref
+2016-10-29-slovacko-teplice,2016-2017,CZE1,Z,12,2016-10-29,17:00,slovacko,teplice,Slovácko,Teplice,1,1,,,,,,fbref
+2016-10-29-zbrojovka-brno-jihlava,2016-2017,CZE1,Z,12,2016-10-29,17:00,zbrojovka-brno,jihlava,Zbrojovka Brno,Jihlava,1,1,,,,,,fbref
+2016-10-29-mlada-boleslav-zlin,2016-2017,CZE1,Z,12,2016-10-29,20:15,mlada-boleslav,zlin,Mladá Boleslav,Zlín,1,2,,,,,,fbref
+2016-10-30-hradec-kralove-karvina,2016-2017,CZE1,Z,12,2016-10-30,14:30,hradec-kralove,karvina,Hradec Králové,Karviná,3,4,,,,,,fbref
+2016-10-30-jablonec-slavia-praha,2016-2017,CZE1,Z,12,2016-10-30,15:00,jablonec,slavia-praha,Jablonec,Slavia Praha,0,0,0,0,,,,fbref
+2016-10-30-bohemians-1905-slovan-liberec,2016-2017,CZE1,Z,12,2016-10-30,15:30,bohemians-1905,slovan-liberec,Bohemians Praha 1905,Slovan Liberec,2,1,,,,,,fbref
+2016-10-30-dukla-praha-viktoria-plzen,2016-2017,CZE1,Z,12,2016-10-30,18:30,dukla-praha,viktoria-plzen,Dukla Praha,Viktoria Plzeň,0,1,,,,,,fbref
+2016-11-04-jihlava-mlada-boleslav,2016-2017,CZE1,Z,13,2016-11-04,18:00,jihlava,mlada-boleslav,Jihlava,Mladá Boleslav,2,1,,,,,,fbref
+2016-11-05-zlin-zbrojovka-brno,2016-2017,CZE1,Z,13,2016-11-05,15:00,zlin,zbrojovka-brno,Zlín,Zbrojovka Brno,2,1,,,,,,fbref
+2016-11-05-pribram-dukla-praha,2016-2017,CZE1,Z,13,2016-11-05,17:00,pribram,dukla-praha,Příbram,Dukla Praha,3,1,,,,,,fbref
+2016-11-05-teplice-hradec-kralove,2016-2017,CZE1,Z,13,2016-11-05,17:00,teplice,hradec-kralove,Teplice,Hradec Králové,0,1,,,,,,fbref
+2016-11-05-slavia-praha-bohemians-1905,2016-2017,CZE1,Z,13,2016-11-05,20:05,slavia-praha,bohemians-1905,Slavia Praha,Bohemians Praha 1905,1,1,,,,,,fbref
+2016-11-06-slovan-liberec-sparta-praha,2016-2017,CZE1,Z,13,2016-11-06,15:00,slovan-liberec,sparta-praha,Slovan Liberec,Sparta Praha,0,0,0,0,,,,fbref
+2016-11-06-karvina-slovacko,2016-2017,CZE1,Z,13,2016-11-06,17:00,karvina,slovacko,Karviná,Slovácko,0,1,,,,,,fbref
+2016-11-06-viktoria-plzen-jablonec,2016-2017,CZE1,Z,13,2016-11-06,19:15,viktoria-plzen,jablonec,Viktoria Plzeň,Jablonec,3,1,,,,,,fbref
+2016-11-18-jihlava-zlin,2016-2017,CZE1,Z,14,2016-11-18,18:00,jihlava,zlin,Jihlava,Zlín,1,3,,,,,,fbref
+2016-11-18-dukla-praha-slavia-praha,2016-2017,CZE1,Z,14,2016-11-18,20:15,dukla-praha,slavia-praha,Dukla Praha,Slavia Praha,1,2,,,,,,fbref
+2016-11-19-bohemians-1905-teplice,2016-2017,CZE1,Z,14,2016-11-19,15:00,bohemians-1905,teplice,Bohemians Praha 1905,Teplice,0,1,,,,,,fbref
+2016-11-19-mlada-boleslav-viktoria-plzen,2016-2017,CZE1,Z,14,2016-11-19,15:00,mlada-boleslav,viktoria-plzen,Mladá Boleslav,Viktoria Plzeň,0,0,0,0,,,,fbref
+2016-11-19-slovacko-hradec-kralove,2016-2017,CZE1,Z,14,2016-11-19,15:00,slovacko,hradec-kralove,Slovácko,Hradec Králové,1,3,,,,,,fbref
+2016-11-19-zbrojovka-brno-pribram,2016-2017,CZE1,Z,14,2016-11-19,15:00,zbrojovka-brno,pribram,Zbrojovka Brno,Příbram,2,2,,,,,,fbref
+2016-11-19-jablonec-slovan-liberec,2016-2017,CZE1,Z,14,2016-11-19,18:15,jablonec,slovan-liberec,Jablonec,Slovan Liberec,3,0,,,,,,fbref
+2016-11-20-sparta-praha-karvina,2016-2017,CZE1,Z,14,2016-11-20,15:00,sparta-praha,karvina,Sparta Praha,Karviná,3,0,,,,,,fbref
+2016-11-26-karvina-bohemians-1905,2016-2017,CZE1,Z,15,2016-11-26,15:00,karvina,bohemians-1905,Karviná,Bohemians Praha 1905,3,0,,,,,,fbref
+2016-11-26-pribram-jihlava,2016-2017,CZE1,Z,15,2016-11-26,15:00,pribram,jihlava,Příbram,Jihlava,0,0,0,0,,,,fbref
+2016-11-26-slavia-praha-mlada-boleslav,2016-2017,CZE1,Z,15,2016-11-26,15:00,slavia-praha,mlada-boleslav,Slavia Praha,Mladá Boleslav,2,1,,,,,,fbref
+2016-11-26-zlin-dukla-praha,2016-2017,CZE1,Z,15,2016-11-26,15:00,zlin,dukla-praha,Zlín,Dukla Praha,0,1,,,,,,fbref
+2016-11-26-teplice-jablonec,2016-2017,CZE1,Z,15,2016-11-26,18:15,teplice,jablonec,Teplice,Jablonec,1,0,,,,,,fbref
+2016-11-27-hradec-kralove-sparta-praha,2016-2017,CZE1,Z,15,2016-11-27,13:00,hradec-kralove,sparta-praha,Hradec Králové,Sparta Praha,1,2,,,,,,fbref
+2016-11-27-slovan-liberec-slovacko,2016-2017,CZE1,Z,15,2016-11-27,14:00,slovan-liberec,slovacko,Slovan Liberec,Slovácko,2,2,,,,,,fbref
+2016-11-27-viktoria-plzen-zbrojovka-brno,2016-2017,CZE1,Z,15,2016-11-27,18:30,viktoria-plzen,zbrojovka-brno,Viktoria Plzeň,Zbrojovka Brno,2,0,,,,,,fbref
+2016-12-02-zlin-slavia-praha,2016-2017,CZE1,Z,16,2016-12-02,20:15,zlin,slavia-praha,Zlín,Slavia Praha,0,4,,,,,,fbref
+2016-12-03-jihlava-slovan-liberec,2016-2017,CZE1,Z,16,2016-12-03,15:00,jihlava,slovan-liberec,Jihlava,Slovan Liberec,1,0,,,,,,fbref
+2016-12-03-sparta-praha-teplice,2016-2017,CZE1,Z,16,2016-12-03,15:00,sparta-praha,teplice,Sparta Praha,Teplice,2,1,,,,,,fbref
+2016-12-03-zbrojovka-brno-karvina,2016-2017,CZE1,Z,16,2016-12-03,15:00,zbrojovka-brno,karvina,Zbrojovka Brno,Karviná,1,1,,,,,,fbref
+2016-12-04-dukla-praha-slovacko,2016-2017,CZE1,Z,16,2016-12-04,13:30,dukla-praha,slovacko,Dukla Praha,Slovácko,2,3,,,,,,fbref
+2016-12-04-mlada-boleslav-pribram,2016-2017,CZE1,Z,16,2016-12-04,15:00,mlada-boleslav,pribram,Mladá Boleslav,Příbram,2,2,,,,,,fbref
+2017-02-18-slovacko-jablonec,2016-2017,CZE1,Z,17,2017-02-18,15:30,slovacko,jablonec,Slovácko,Jablonec,0,0,0,0,,,,fbref
+2017-02-18-teplice-zbrojovka-brno,2016-2017,CZE1,Z,17,2017-02-18,15:30,teplice,zbrojovka-brno,Teplice,Zbrojovka Brno,1,1,,,,,,fbref
+2017-02-18-slavia-praha-jihlava,2016-2017,CZE1,Z,17,2017-02-18,16:30,slavia-praha,jihlava,Slavia Praha,Jihlava,2,0,,,,,,fbref
+2017-02-18-viktoria-plzen-pribram,2016-2017,CZE1,Z,17,2017-02-18,18:45,viktoria-plzen,pribram,Viktoria Plzeň,Příbram,1,0,,,,,,fbref
+2017-02-19-hradec-kralove-dukla-praha,2016-2017,CZE1,Z,17,2017-02-19,14:00,hradec-kralove,dukla-praha,Hradec Králové,Dukla Praha,0,2,,,,,,fbref
+2017-02-19-karvina-mlada-boleslav,2016-2017,CZE1,Z,17,2017-02-19,14:00,karvina,mlada-boleslav,Karviná,Mladá Boleslav,1,1,,,,,,fbref
+2017-02-19-sparta-praha-bohemians-1905,2016-2017,CZE1,Z,17,2017-02-19,17:30,sparta-praha,bohemians-1905,Sparta Praha,Bohemians Praha 1905,1,0,,,,,,fbref
+2017-02-20-slovan-liberec-zlin,2016-2017,CZE1,Z,17,2017-02-20,17:00,slovan-liberec,zlin,Slovan Liberec,Zlín,0,0,0,0,,,,fbref
+2017-02-24-jihlava-hradec-kralove,2016-2017,CZE1,Z,18,2017-02-24,18:00,jihlava,hradec-kralove,Jihlava,Hradec Králové,3,1,,,,,,fbref
+2017-02-25-dukla-praha-karvina,2016-2017,CZE1,Z,18,2017-02-25,13:30,dukla-praha,karvina,Dukla Praha,Karviná,0,0,0,0,,,,fbref
+2017-02-25-zbrojovka-brno-slovan-liberec,2016-2017,CZE1,Z,18,2017-02-25,16:00,zbrojovka-brno,slovan-liberec,Zbrojovka Brno,Slovan Liberec,1,0,,,,,,fbref
+2017-02-25-bohemians-1905-slovacko,2016-2017,CZE1,Z,18,2017-02-25,16:30,bohemians-1905,slovacko,Bohemians Praha 1905,Slovácko,0,0,0,0,,,,fbref
+2017-02-25-zlin-viktoria-plzen,2016-2017,CZE1,Z,18,2017-02-25,17:00,zlin,viktoria-plzen,Zlín,Viktoria Plzeň,0,0,0,0,,,,fbref
+2017-02-25-pribram-slavia-praha,2016-2017,CZE1,Z,18,2017-02-25,19:15,pribram,slavia-praha,Příbram,Slavia Praha,1,8,,,,,,fbref
+2017-02-26-jablonec-sparta-praha,2016-2017,CZE1,Z,18,2017-02-26,17:30,jablonec,sparta-praha,Jablonec,Sparta Praha,3,1,,,,,,fbref
+2017-02-27-mlada-boleslav-teplice,2016-2017,CZE1,Z,18,2017-02-27,17:00,mlada-boleslav,teplice,Mladá Boleslav,Teplice,1,1,,,,,,fbref
+2017-03-04-jablonec-bohemians-1905,2016-2017,CZE1,Z,19,2017-03-04,15:00,jablonec,bohemians-1905,Jablonec,Bohemians Praha 1905,0,0,0,0,,,,fbref
+2017-03-04-slovacko-zbrojovka-brno,2016-2017,CZE1,Z,19,2017-03-04,15:00,slovacko,zbrojovka-brno,Slovácko,Zbrojovka Brno,0,0,0,0,,,,fbref
+2017-03-04-teplice-jihlava,2016-2017,CZE1,Z,19,2017-03-04,15:00,teplice,jihlava,Teplice,Jihlava,1,0,,,,,,fbref
+2017-03-04-hradec-kralove-mlada-boleslav,2016-2017,CZE1,Z,19,2017-03-04,16:00,hradec-kralove,mlada-boleslav,Hradec Králové,Mladá Boleslav,0,0,0,0,,,,fbref
+2017-03-04-sparta-praha-dukla-praha,2016-2017,CZE1,Z,19,2017-03-04,18:00,sparta-praha,dukla-praha,Sparta Praha,Dukla Praha,1,0,,,,,,fbref
+2017-03-05-slovan-liberec-pribram,2016-2017,CZE1,Z,19,2017-03-05,15:00,slovan-liberec,pribram,Slovan Liberec,Příbram,2,1,,,,,,fbref
+2017-03-05-slavia-praha-viktoria-plzen,2016-2017,CZE1,Z,19,2017-03-05,16:00,slavia-praha,viktoria-plzen,Slavia Praha,Viktoria Plzeň,1,0,,,,,,fbref
+2017-03-05-karvina-zlin,2016-2017,CZE1,Z,19,2017-03-05,18:00,karvina,zlin,Karviná,Zlín,1,0,,,,,,fbref
+2017-03-11-dukla-praha-jablonec,2016-2017,CZE1,Z,20,2017-03-11,15:00,dukla-praha,jablonec,Dukla Praha,Jablonec,1,0,,,,,,fbref
+2017-03-11-jihlava-karvina,2016-2017,CZE1,Z,20,2017-03-11,15:00,jihlava,karvina,Jihlava,Karviná,2,4,,,,,,fbref
+2017-03-11-pribram-hradec-kralove,2016-2017,CZE1,Z,20,2017-03-11,15:00,pribram,hradec-kralove,Příbram,Hradec Králové,1,0,,,,,,fbref
+2017-03-11-zlin-slovacko,2016-2017,CZE1,Z,20,2017-03-11,15:00,zlin,slovacko,Zlín,Slovácko,1,1,,,,,,fbref
+2017-03-11-zbrojovka-brno-bohemians-1905,2016-2017,CZE1,Z,20,2017-03-11,15:30,zbrojovka-brno,bohemians-1905,Zbrojovka Brno,Bohemians Praha 1905,0,0,0,0,,,,fbref
+2017-03-11-viktoria-plzen-slovan-liberec,2016-2017,CZE1,Z,20,2017-03-11,17:45,viktoria-plzen,slovan-liberec,Viktoria Plzeň,Slovan Liberec,1,0,,,,,,fbref
+2017-03-12-mlada-boleslav-sparta-praha,2016-2017,CZE1,Z,20,2017-03-12,15:30,mlada-boleslav,sparta-praha,Mladá Boleslav,Sparta Praha,1,0,,,,,,fbref
+2017-03-12-slavia-praha-teplice,2016-2017,CZE1,Z,20,2017-03-12,17:30,slavia-praha,teplice,Slavia Praha,Teplice,2,1,,,,,,fbref
+2017-03-14-jablonec-hradec-kralove,2016-2017,CZE1,Z,16,2017-03-14,17:00,jablonec,hradec-kralove,Jablonec,Hradec Králové,2,1,,,,,,fbref
+2017-03-15-bohemians-1905-viktoria-plzen,2016-2017,CZE1,Z,16,2017-03-15,17:00,bohemians-1905,viktoria-plzen,Bohemians Praha 1905,Viktoria Plzeň,0,1,,,,,,fbref
+2017-03-17-sparta-praha-zlin,2016-2017,CZE1,Z,21,2017-03-17,20:15,sparta-praha,zlin,Sparta Praha,Zlín,0,0,0,0,,,,fbref
+2017-03-18-teplice-pribram,2016-2017,CZE1,Z,21,2017-03-18,15:00,teplice,pribram,Teplice,Příbram,3,0,,,,,,fbref
+2017-03-18-slovan-liberec-slavia-praha,2016-2017,CZE1,Z,21,2017-03-18,16:30,slovan-liberec,slavia-praha,Slovan Liberec,Slavia Praha,1,1,,,,,,fbref
+2017-03-18-slovacko-mlada-boleslav,2016-2017,CZE1,Z,21,2017-03-18,20:15,slovacko,mlada-boleslav,Slovácko,Mladá Boleslav,2,1,,,,,,fbref
+2017-03-19-hradec-kralove-zbrojovka-brno,2016-2017,CZE1,Z,21,2017-03-19,15:00,hradec-kralove,zbrojovka-brno,Hradec Králové,Zbrojovka Brno,0,0,0,0,,,,fbref
+2017-03-19-jablonec-jihlava,2016-2017,CZE1,Z,21,2017-03-19,15:00,jablonec,jihlava,Jablonec,Jihlava,5,0,,,,,,fbref
+2017-03-19-karvina-viktoria-plzen,2016-2017,CZE1,Z,21,2017-03-19,16:30,karvina,viktoria-plzen,Karviná,Viktoria Plzeň,2,3,,,,,,fbref
+2017-03-19-bohemians-1905-dukla-praha,2016-2017,CZE1,Z,21,2017-03-19,17:00,bohemians-1905,dukla-praha,Bohemians Praha 1905,Dukla Praha,1,2,,,,,,fbref
+2017-03-31-mlada-boleslav-jablonec,2016-2017,CZE1,Z,22,2017-03-31,20:15,mlada-boleslav,jablonec,Mladá Boleslav,Jablonec,0,0,0,0,,,,fbref
+2017-04-01-slovan-liberec-karvina,2016-2017,CZE1,Z,22,2017-04-01,15:00,slovan-liberec,karvina,Slovan Liberec,Karviná,2,0,,,,,,fbref
+2017-04-01-jihlava-slovacko,2016-2017,CZE1,Z,22,2017-04-01,17:00,jihlava,slovacko,Jihlava,Slovácko,0,0,0,0,,,,fbref
+2017-04-01-pribram-bohemians-1905,2016-2017,CZE1,Z,22,2017-04-01,17:00,pribram,bohemians-1905,Příbram,Bohemians Praha 1905,1,0,,,,,,fbref
+2017-04-01-zbrojovka-brno-dukla-praha,2016-2017,CZE1,Z,22,2017-04-01,17:00,zbrojovka-brno,dukla-praha,Zbrojovka Brno,Dukla Praha,0,0,0,0,,,,fbref
+2017-04-01-zlin-hradec-kralove,2016-2017,CZE1,Z,22,2017-04-01,17:00,zlin,hradec-kralove,Zlín,Hradec Králové,1,3,,,,,,fbref
+2017-04-01-viktoria-plzen-teplice,2016-2017,CZE1,Z,22,2017-04-01,20:15,viktoria-plzen,teplice,Viktoria Plzeň,Teplice,2,2,,,,,,fbref
+2017-04-02-slavia-praha-sparta-praha,2016-2017,CZE1,Z,22,2017-04-02,17:30,slavia-praha,sparta-praha,Slavia Praha,Sparta Praha,1,1,,,,,,fbref
+2017-04-07-dukla-praha-mlada-boleslav,2016-2017,CZE1,Z,23,2017-04-07,18:00,dukla-praha,mlada-boleslav,Dukla Praha,Mladá Boleslav,1,2,,,,,,fbref
+2017-04-07-hradec-kralove-viktoria-plzen,2016-2017,CZE1,Z,23,2017-04-07,20:15,hradec-kralove,viktoria-plzen,Hradec Králové,Viktoria Plzeň,0,1,,,,,,fbref
+2017-04-08-bohemians-1905-jihlava,2016-2017,CZE1,Z,23,2017-04-08,17:00,bohemians-1905,jihlava,Bohemians Praha 1905,Jihlava,1,0,,,,,,fbref
+2017-04-08-slovacko-pribram,2016-2017,CZE1,Z,23,2017-04-08,17:00,slovacko,pribram,Slovácko,Příbram,1,0,,,,,,fbref
+2017-04-08-teplice-slovan-liberec,2016-2017,CZE1,Z,23,2017-04-08,18:15,teplice,slovan-liberec,Teplice,Slovan Liberec,3,1,,,,,,fbref
+2017-04-08-karvina-slavia-praha,2016-2017,CZE1,Z,23,2017-04-08,20:15,karvina,slavia-praha,Karviná,Slavia Praha,1,2,,,,,,fbref
+2017-04-09-jablonec-zlin,2016-2017,CZE1,Z,23,2017-04-09,15:00,jablonec,zlin,Jablonec,Zlín,2,0,,,,,,fbref
+2017-04-09-sparta-praha-zbrojovka-brno,2016-2017,CZE1,Z,23,2017-04-09,17:30,sparta-praha,zbrojovka-brno,Sparta Praha,Zbrojovka Brno,3,2,,,,,,fbref
+2017-04-15-zbrojovka-brno-jablonec,2016-2017,CZE1,Z,24,2017-04-15,15:00,zbrojovka-brno,jablonec,Zbrojovka Brno,Jablonec,2,0,,,,,,fbref
+2017-04-15-pribram-karvina,2016-2017,CZE1,Z,24,2017-04-15,17:00,pribram,karvina,Příbram,Karviná,4,2,,,,,,fbref
+2017-04-15-zlin-teplice,2016-2017,CZE1,Z,24,2017-04-15,17:00,zlin,teplice,Zlín,Teplice,0,2,,,,,,fbref
+2017-04-15-mlada-boleslav-bohemians-1905,2016-2017,CZE1,Z,24,2017-04-15,17:30,mlada-boleslav,bohemians-1905,Mladá Boleslav,Bohemians Praha 1905,1,1,,,,,,fbref
+2017-04-15-jihlava-sparta-praha,2016-2017,CZE1,Z,24,2017-04-15,20:15,jihlava,sparta-praha,Jihlava,Sparta Praha,1,0,,,,,,fbref
+2017-04-16-slovan-liberec-dukla-praha,2016-2017,CZE1,Z,24,2017-04-16,15:00,slovan-liberec,dukla-praha,Slovan Liberec,Dukla Praha,3,1,,,,,,fbref
+2017-04-16-viktoria-plzen-slovacko,2016-2017,CZE1,Z,24,2017-04-16,18:15,viktoria-plzen,slovacko,Viktoria Plzeň,Slovácko,2,0,,,,,,fbref
+2017-04-17-slavia-praha-hradec-kralove,2016-2017,CZE1,Z,24,2017-04-17,17:30,slavia-praha,hradec-kralove,Slavia Praha,Hradec Králové,4,0,,,,,,fbref
+2017-04-21-dukla-praha-jihlava,2016-2017,CZE1,Z,25,2017-04-21,18:00,dukla-praha,jihlava,Dukla Praha,Jihlava,4,1,,,,,,fbref
+2017-04-21-slovacko-slavia-praha,2016-2017,CZE1,Z,25,2017-04-21,20:15,slovacko,slavia-praha,Slovácko,Slavia Praha,0,2,,,,,,fbref
+2017-04-22-hradec-kralove-slovan-liberec,2016-2017,CZE1,Z,25,2017-04-22,17:00,hradec-kralove,slovan-liberec,Hradec Králové,Slovan Liberec,0,1,,,,,,fbref
+2017-04-22-teplice-karvina,2016-2017,CZE1,Z,25,2017-04-22,17:00,teplice,karvina,Teplice,Karviná,1,0,,,,,,fbref
+2017-04-22-zbrojovka-brno-mlada-boleslav,2016-2017,CZE1,Z,25,2017-04-22,17:00,zbrojovka-brno,mlada-boleslav,Zbrojovka Brno,Mladá Boleslav,2,3,,,,,,fbref
+2017-04-22-bohemians-1905-zlin,2016-2017,CZE1,Z,25,2017-04-22,17:30,bohemians-1905,zlin,Bohemians Praha 1905,Zlín,0,2,,,,,,fbref
+2017-04-23-jablonec-pribram,2016-2017,CZE1,Z,25,2017-04-23,13:15,jablonec,pribram,Jablonec,Příbram,2,4,,,,,,fbref
+2017-04-23-sparta-praha-viktoria-plzen,2016-2017,CZE1,Z,25,2017-04-23,17:30,sparta-praha,viktoria-plzen,Sparta Praha,Viktoria Plzeň,2,0,,,,,,fbref
+2017-04-28-jihlava-zbrojovka-brno,2016-2017,CZE1,Z,26,2017-04-28,18:00,jihlava,zbrojovka-brno,Jihlava,Zbrojovka Brno,3,0,,,,,,fbref
+2017-04-28-pribram-sparta-praha,2016-2017,CZE1,Z,26,2017-04-28,20:15,pribram,sparta-praha,Příbram,Sparta Praha,1,2,,,,,,fbref
+2017-04-29-zlin-mlada-boleslav,2016-2017,CZE1,Z,26,2017-04-29,17:00,zlin,mlada-boleslav,Zlín,Mladá Boleslav,1,2,,,,,,fbref
+2017-04-29-viktoria-plzen-dukla-praha,2016-2017,CZE1,Z,26,2017-04-29,20:15,viktoria-plzen,dukla-praha,Viktoria Plzeň,Dukla Praha,2,0,,,,,,fbref
+2017-04-30-karvina-hradec-kralove,2016-2017,CZE1,Z,26,2017-04-30,17:00,karvina,hradec-kralove,Karviná,Hradec Králové,4,2,,,,,,fbref
+2017-04-30-teplice-slovacko,2016-2017,CZE1,Z,26,2017-04-30,17:00,teplice,slovacko,Teplice,Slovácko,2,2,,,,,,fbref
+2017-04-30-slavia-praha-jablonec,2016-2017,CZE1,Z,26,2017-04-30,17:30,slavia-praha,jablonec,Slavia Praha,Jablonec,1,1,,,,,,fbref
+2017-05-01-slovan-liberec-bohemians-1905,2016-2017,CZE1,Z,26,2017-05-01,17:30,slovan-liberec,bohemians-1905,Slovan Liberec,Bohemians Praha 1905,4,1,,,,,,fbref
+2017-05-05-dukla-praha-pribram,2016-2017,CZE1,Z,27,2017-05-05,18:00,dukla-praha,pribram,Dukla Praha,Příbram,3,1,,,,,,fbref
+2017-05-06-jablonec-viktoria-plzen,2016-2017,CZE1,Z,27,2017-05-06,14:00,jablonec,viktoria-plzen,Jablonec,Viktoria Plzeň,2,2,,,,,,fbref
+2017-05-06-bohemians-1905-slavia-praha,2016-2017,CZE1,Z,27,2017-05-06,19:00,bohemians-1905,slavia-praha,Bohemians Praha 1905,Slavia Praha,1,3,,,,,,fbref
+2017-05-06-slovacko-karvina,2016-2017,CZE1,Z,27,2017-05-06,19:00,slovacko,karvina,Slovácko,Karviná,1,1,,,,,,fbref
+2017-05-07-hradec-kralove-teplice,2016-2017,CZE1,Z,27,2017-05-07,17:00,hradec-kralove,teplice,Hradec Králové,Teplice,0,2,,,,,,fbref
+2017-05-07-sparta-praha-slovan-liberec,2016-2017,CZE1,Z,27,2017-05-07,17:00,sparta-praha,slovan-liberec,Sparta Praha,Slovan Liberec,1,0,,,,,,fbref
+2017-05-07-zbrojovka-brno-zlin,2016-2017,CZE1,Z,27,2017-05-07,17:00,zbrojovka-brno,zlin,Zbrojovka Brno,Zlín,2,0,,,,,,fbref
+2017-05-07-mlada-boleslav-jihlava,2016-2017,CZE1,Z,27,2017-05-07,19:00,mlada-boleslav,jihlava,Mladá Boleslav,Jihlava,3,1,,,,,,fbref
+2017-05-12-viktoria-plzen-mlada-boleslav,2016-2017,CZE1,Z,28,2017-05-12,18:15,viktoria-plzen,mlada-boleslav,Viktoria Plzeň,Mladá Boleslav,3,3,,,,,,fbref
+2017-05-12-karvina-sparta-praha,2016-2017,CZE1,Z,28,2017-05-12,20:15,karvina,sparta-praha,Karviná,Sparta Praha,1,1,,,,,,fbref
+2017-05-13-pribram-zbrojovka-brno,2016-2017,CZE1,Z,28,2017-05-13,15:00,pribram,zbrojovka-brno,Příbram,Zbrojovka Brno,2,3,,,,,,fbref
+2017-05-13-slovan-liberec-jablonec,2016-2017,CZE1,Z,28,2017-05-13,16:30,slovan-liberec,jablonec,Slovan Liberec,Jablonec,1,1,,,,,,fbref
+2017-05-13-hradec-kralove-slovacko,2016-2017,CZE1,Z,28,2017-05-13,17:00,hradec-kralove,slovacko,Hradec Králové,Slovácko,2,1,,,,,,fbref
+2017-05-13-zlin-jihlava,2016-2017,CZE1,Z,28,2017-05-13,17:00,zlin,jihlava,Zlín,Jihlava,0,3,,,,,,fbref
+2017-05-13-slavia-praha-dukla-praha,2016-2017,CZE1,Z,28,2017-05-13,18:45,slavia-praha,dukla-praha,Slavia Praha,Dukla Praha,2,2,,,,,,fbref
+2017-05-14-teplice-bohemians-1905,2016-2017,CZE1,Z,28,2017-05-14,18:30,teplice,bohemians-1905,Teplice,Bohemians Praha 1905,1,0,,,,,,fbref
+2017-05-20-bohemians-1905-karvina,2016-2017,CZE1,Z,29,2017-05-20,17:00,bohemians-1905,karvina,Bohemians Praha 1905,Karviná,2,0,,,,,,fbref
+2017-05-20-dukla-praha-zlin,2016-2017,CZE1,Z,29,2017-05-20,17:00,dukla-praha,zlin,Dukla Praha,Zlín,1,0,,,,,,fbref
+2017-05-20-jablonec-teplice,2016-2017,CZE1,Z,29,2017-05-20,17:00,jablonec,teplice,Jablonec,Teplice,0,0,0,0,,,,fbref
+2017-05-20-jihlava-pribram,2016-2017,CZE1,Z,29,2017-05-20,17:00,jihlava,pribram,Jihlava,Příbram,1,1,,,,,,fbref
+2017-05-20-mlada-boleslav-slavia-praha,2016-2017,CZE1,Z,29,2017-05-20,17:00,mlada-boleslav,slavia-praha,Mladá Boleslav,Slavia Praha,1,2,,,,,,fbref
+2017-05-20-slovacko-slovan-liberec,2016-2017,CZE1,Z,29,2017-05-20,17:00,slovacko,slovan-liberec,Slovácko,Slovan Liberec,0,1,,,,,,fbref
+2017-05-20-sparta-praha-hradec-kralove,2016-2017,CZE1,Z,29,2017-05-20,17:00,sparta-praha,hradec-kralove,Sparta Praha,Hradec Králové,3,2,,,,,,fbref
+2017-05-20-zbrojovka-brno-viktoria-plzen,2016-2017,CZE1,Z,29,2017-05-20,17:00,zbrojovka-brno,viktoria-plzen,Zbrojovka Brno,Viktoria Plzeň,0,1,,,,,,fbref
+2017-05-27-hradec-kralove-bohemians-1905,2016-2017,CZE1,Z,30,2017-05-27,17:00,hradec-kralove,bohemians-1905,Hradec Králové,Bohemians Praha 1905,1,0,,,,,,fbref
+2017-05-27-karvina-jablonec,2016-2017,CZE1,Z,30,2017-05-27,17:00,karvina,jablonec,Karviná,Jablonec,0,2,,,,,,fbref
+2017-05-27-pribram-zlin,2016-2017,CZE1,Z,30,2017-05-27,17:00,pribram,zlin,Příbram,Zlín,0,2,,,,,,fbref
+2017-05-27-slavia-praha-zbrojovka-brno,2016-2017,CZE1,Z,30,2017-05-27,17:00,slavia-praha,zbrojovka-brno,Slavia Praha,Zbrojovka Brno,4,0,,,,,,fbref
+2017-05-27-slovacko-sparta-praha,2016-2017,CZE1,Z,30,2017-05-27,17:00,slovacko,sparta-praha,Slovácko,Sparta Praha,1,1,,,,,,fbref
+2017-05-27-slovan-liberec-mlada-boleslav,2016-2017,CZE1,Z,30,2017-05-27,17:00,slovan-liberec,mlada-boleslav,Slovan Liberec,Mladá Boleslav,4,0,,,,,,fbref
+2017-05-27-teplice-dukla-praha,2016-2017,CZE1,Z,30,2017-05-27,17:00,teplice,dukla-praha,Teplice,Dukla Praha,0,1,,,,,,fbref
+2017-05-27-viktoria-plzen-jihlava,2016-2017,CZE1,Z,30,2017-05-27,17:00,viktoria-plzen,jihlava,Viktoria Plzeň,Jihlava,2,0,,,,,,fbref
+2017-07-28-zbrojovka-brno-banik-ostrava,2017-2018,CZE1,Z,1,2017-07-28,18:00,zbrojovka-brno,banik-ostrava,Zbrojovka Brno,Baník Ostrava,1,3,,,,,,fbref
+2017-07-29-karvina-jihlava,2017-2018,CZE1,Z,1,2017-07-29,17:00,karvina,jihlava,Karviná,Jihlava,2,0,,,,,,fbref
+2017-07-29-slovacko-jablonec,2017-2018,CZE1,Z,1,2017-07-29,17:00,slovacko,jablonec,Slovácko,Jablonec,1,1,,,,,,fbref
+2017-07-29-viktoria-plzen-dukla-praha,2017-2018,CZE1,Z,1,2017-07-29,17:00,viktoria-plzen,dukla-praha,Viktoria Plzeň,Dukla Praha,4,0,,,,,,fbref
+2017-07-29-slavia-praha-teplice,2017-2018,CZE1,Z,1,2017-07-29,20:00,slavia-praha,teplice,Slavia Praha,Teplice,1,0,,,,,,fbref
+2017-07-30-mlada-boleslav-sigma-olomouc,2017-2018,CZE1,Z,1,2017-07-30,17:00,mlada-boleslav,sigma-olomouc,Mladá Boleslav,Sigma Olomouc,1,2,,,,,,fbref
+2017-07-30-slovan-liberec-zlin,2017-2018,CZE1,Z,1,2017-07-30,17:00,slovan-liberec,zlin,Slovan Liberec,Zlín,1,0,,,,,,fbref
+2017-07-30-sparta-praha-bohemians-1905,2017-2018,CZE1,Z,1,2017-07-30,19:00,sparta-praha,bohemians-1905,Sparta Praha,Bohemians Praha 1905,1,1,,,,,,fbref
+2017-08-05-bohemians-1905-karvina,2017-2018,CZE1,Z,2,2017-08-05,17:00,bohemians-1905,karvina,Bohemians Praha 1905,Karviná,2,1,,,,,,fbref
+2017-08-05-sigma-olomouc-slovan-liberec,2017-2018,CZE1,Z,2,2017-08-05,17:00,sigma-olomouc,slovan-liberec,Sigma Olomouc,Slovan Liberec,2,1,,,,,,fbref
+2017-08-05-teplice-dukla-praha,2017-2018,CZE1,Z,2,2017-08-05,17:00,teplice,dukla-praha,Teplice,Dukla Praha,3,1,,,,,,fbref
+2017-08-05-zlin-zbrojovka-brno,2017-2018,CZE1,Z,2,2017-08-05,17:00,zlin,zbrojovka-brno,Zlín,Zbrojovka Brno,2,1,,,,,,fbref
+2017-08-06-jablonec-viktoria-plzen,2017-2018,CZE1,Z,2,2017-08-06,16:00,jablonec,viktoria-plzen,Jablonec,Viktoria Plzeň,0,1,,,,,,fbref
+2017-08-06-jihlava-slovacko,2017-2018,CZE1,Z,2,2017-08-06,16:00,jihlava,slovacko,Jihlava,Slovácko,0,0,0,0,,,,fbref
+2017-08-06-banik-ostrava-slavia-praha,2017-2018,CZE1,Z,2,2017-08-06,18:00,banik-ostrava,slavia-praha,Baník Ostrava,Slavia Praha,0,0,0,0,,,,fbref
+2017-08-07-mlada-boleslav-sparta-praha,2017-2018,CZE1,Z,2,2017-08-07,17:00,mlada-boleslav,sparta-praha,Mladá Boleslav,Sparta Praha,0,1,,,,,,fbref
+2017-08-11-slavia-praha-jihlava,2017-2018,CZE1,Z,3,2017-08-11,18:00,slavia-praha,jihlava,Slavia Praha,Jihlava,2,0,,,,,,fbref
+2017-08-12-slovacko-banik-ostrava,2017-2018,CZE1,Z,3,2017-08-12,16:00,slovacko,banik-ostrava,Slovácko,Baník Ostrava,5,2,,,,,,fbref
+2017-08-12-viktoria-plzen-sigma-olomouc,2017-2018,CZE1,Z,3,2017-08-12,16:00,viktoria-plzen,sigma-olomouc,Viktoria Plzeň,Sigma Olomouc,1,0,,,,,,fbref
+2017-08-12-zbrojovka-brno-bohemians-1905,2017-2018,CZE1,Z,3,2017-08-12,16:00,zbrojovka-brno,bohemians-1905,Zbrojovka Brno,Bohemians Praha 1905,0,0,0,0,,,,fbref
+2017-08-13-teplice-jablonec,2017-2018,CZE1,Z,3,2017-08-13,16:00,teplice,jablonec,Teplice,Jablonec,1,1,,,,,,fbref
+2017-08-13-dukla-praha-zlin,2017-2018,CZE1,Z,3,2017-08-13,17:00,dukla-praha,zlin,Dukla Praha,Zlín,1,0,,,,,,fbref
+2017-08-13-karvina-mlada-boleslav,2017-2018,CZE1,Z,3,2017-08-13,17:00,karvina,mlada-boleslav,Karviná,Mladá Boleslav,1,1,,,,,,fbref
+2017-08-13-slovan-liberec-sparta-praha,2017-2018,CZE1,Z,3,2017-08-13,18:00,slovan-liberec,sparta-praha,Slovan Liberec,Sparta Praha,1,1,,,,,,fbref
+2017-08-18-sparta-praha-slovacko,2017-2018,CZE1,Z,4,2017-08-18,20:15,sparta-praha,slovacko,Sparta Praha,Slovácko,1,0,,,,,,fbref
+2017-08-19-banik-ostrava-teplice,2017-2018,CZE1,Z,4,2017-08-19,17:00,banik-ostrava,teplice,Baník Ostrava,Teplice,3,3,,,,,,fbref
+2017-08-19-zlin-karvina,2017-2018,CZE1,Z,4,2017-08-19,17:00,zlin,karvina,Zlín,Karviná,1,0,,,,,,fbref
+2017-08-19-bohemians-1905-slavia-praha,2017-2018,CZE1,Z,4,2017-08-19,18:00,bohemians-1905,slavia-praha,Bohemians Praha 1905,Slavia Praha,0,0,0,0,,,,fbref
+2017-08-19-mlada-boleslav-slovan-liberec,2017-2018,CZE1,Z,4,2017-08-19,20:00,mlada-boleslav,slovan-liberec,Mladá Boleslav,Slovan Liberec,0,3,,,,,,fbref
+2017-08-20-jablonec-dukla-praha,2017-2018,CZE1,Z,4,2017-08-20,17:00,jablonec,dukla-praha,Jablonec,Dukla Praha,2,2,,,,,,fbref
+2017-08-20-jihlava-viktoria-plzen,2017-2018,CZE1,Z,4,2017-08-20,17:00,jihlava,viktoria-plzen,Jihlava,Viktoria Plzeň,1,2,,,,,,fbref
+2017-08-20-sigma-olomouc-zbrojovka-brno,2017-2018,CZE1,Z,4,2017-08-20,17:00,sigma-olomouc,zbrojovka-brno,Sigma Olomouc,Zbrojovka Brno,3,0,,,,,,fbref
+2017-08-25-dukla-praha-bohemians-1905,2017-2018,CZE1,Z,5,2017-08-25,18:00,dukla-praha,bohemians-1905,Dukla Praha,Bohemians Praha 1905,2,0,,,,,,fbref
+2017-08-26-karvina-slovan-liberec,2017-2018,CZE1,Z,5,2017-08-26,16:00,karvina,slovan-liberec,Karviná,Slovan Liberec,0,1,,,,,,fbref
+2017-08-26-zbrojovka-brno-sparta-praha,2017-2018,CZE1,Z,5,2017-08-26,17:00,zbrojovka-brno,sparta-praha,Zbrojovka Brno,Sparta Praha,2,0,,,,,,fbref
+2017-08-26-slovacko-sigma-olomouc,2017-2018,CZE1,Z,5,2017-08-26,19:00,slovacko,sigma-olomouc,Slovácko,Sigma Olomouc,0,0,0,0,,,,fbref
+2017-08-27-jablonec-zlin,2017-2018,CZE1,Z,5,2017-08-27,16:00,jablonec,zlin,Jablonec,Zlín,2,0,,,,,,fbref
+2017-08-27-slavia-praha-mlada-boleslav,2017-2018,CZE1,Z,5,2017-08-27,16:30,slavia-praha,mlada-boleslav,Slavia Praha,Mladá Boleslav,4,0,,,,,,fbref
+2017-08-27-teplice-jihlava,2017-2018,CZE1,Z,5,2017-08-27,17:00,teplice,jihlava,Teplice,Jihlava,3,1,,,,,,fbref
+2017-08-27-viktoria-plzen-banik-ostrava,2017-2018,CZE1,Z,5,2017-08-27,18:30,viktoria-plzen,banik-ostrava,Viktoria Plzeň,Baník Ostrava,3,0,,,,,,fbref
+2017-09-09-slovan-liberec-viktoria-plzen,2017-2018,CZE1,Z,6,2017-09-09,16:00,slovan-liberec,viktoria-plzen,Slovan Liberec,Viktoria Plzeň,0,3,,,,,,fbref
+2017-09-09-banik-ostrava-jablonec,2017-2018,CZE1,Z,6,2017-09-09,17:00,banik-ostrava,jablonec,Baník Ostrava,Jablonec,2,2,,,,,,fbref
+2017-09-09-bohemians-1905-slovacko,2017-2018,CZE1,Z,6,2017-09-09,17:00,bohemians-1905,slovacko,Bohemians Praha 1905,Slovácko,1,0,,,,,,fbref
+2017-09-09-zlin-teplice,2017-2018,CZE1,Z,6,2017-09-09,17:00,zlin,teplice,Zlín,Teplice,2,0,,,,,,fbref
+2017-09-09-sigma-olomouc-slavia-praha,2017-2018,CZE1,Z,6,2017-09-09,18:00,sigma-olomouc,slavia-praha,Sigma Olomouc,Slavia Praha,1,1,,,,,,fbref
+2017-09-10-mlada-boleslav-zbrojovka-brno,2017-2018,CZE1,Z,6,2017-09-10,15:00,mlada-boleslav,zbrojovka-brno,Mladá Boleslav,Zbrojovka Brno,3,0,,,,,,fbref
+2017-09-10-jihlava-dukla-praha,2017-2018,CZE1,Z,6,2017-09-10,18:00,jihlava,dukla-praha,Jihlava,Dukla Praha,3,2,,,,,,fbref
+2017-09-10-sparta-praha-karvina,2017-2018,CZE1,Z,6,2017-09-10,18:00,sparta-praha,karvina,Sparta Praha,Karviná,2,0,,,,,,fbref
+2017-09-15-dukla-praha-banik-ostrava,2017-2018,CZE1,Z,7,2017-09-15,18:00,dukla-praha,banik-ostrava,Dukla Praha,Baník Ostrava,2,0,,,,,,fbref
+2017-09-15-teplice-bohemians-1905,2017-2018,CZE1,Z,7,2017-09-15,18:00,teplice,bohemians-1905,Teplice,Bohemians Praha 1905,0,0,0,0,,,,fbref
+2017-09-16-karvina-sigma-olomouc,2017-2018,CZE1,Z,7,2017-09-16,17:00,karvina,sigma-olomouc,Karviná,Sigma Olomouc,3,5,,,,,,fbref
+2017-09-16-zbrojovka-brno-slovan-liberec,2017-2018,CZE1,Z,7,2017-09-16,17:00,zbrojovka-brno,slovan-liberec,Zbrojovka Brno,Slovan Liberec,1,2,,,,,,fbref
+2017-09-16-slovacko-mlada-boleslav,2017-2018,CZE1,Z,7,2017-09-16,19:00,slovacko,mlada-boleslav,Slovácko,Mladá Boleslav,0,1,,,,,,fbref
+2017-09-17-jablonec-jihlava,2017-2018,CZE1,Z,7,2017-09-17,15:00,jablonec,jihlava,Jablonec,Jihlava,5,0,,,,,,fbref
+2017-09-17-slavia-praha-sparta-praha,2017-2018,CZE1,Z,7,2017-09-17,18:00,slavia-praha,sparta-praha,Slavia Praha,Sparta Praha,2,0,,,,,,fbref
+2017-09-18-viktoria-plzen-zlin,2017-2018,CZE1,Z,7,2017-09-18,18:00,viktoria-plzen,zlin,Viktoria Plzeň,Zlín,2,1,,,,,,fbref
+2017-09-23-bohemians-1905-jablonec,2017-2018,CZE1,Z,8,2017-09-23,17:00,bohemians-1905,jablonec,Bohemians Praha 1905,Jablonec,0,1,,,,,,fbref
+2017-09-23-sigma-olomouc-dukla-praha,2017-2018,CZE1,Z,8,2017-09-23,17:00,sigma-olomouc,dukla-praha,Sigma Olomouc,Dukla Praha,3,0,,,,,,fbref
+2017-09-23-zlin-slavia-praha,2017-2018,CZE1,Z,8,2017-09-23,17:00,zlin,slavia-praha,Zlín,Slavia Praha,1,1,,,,,,fbref
+2017-09-23-mlada-boleslav-viktoria-plzen,2017-2018,CZE1,Z,8,2017-09-23,18:00,mlada-boleslav,viktoria-plzen,Mladá Boleslav,Viktoria Plzeň,0,2,,,,,,fbref
+2017-09-24-jihlava-banik-ostrava,2017-2018,CZE1,Z,8,2017-09-24,17:00,jihlava,banik-ostrava,Jihlava,Baník Ostrava,2,1,,,,,,fbref
+2017-09-24-karvina-zbrojovka-brno,2017-2018,CZE1,Z,8,2017-09-24,17:00,karvina,zbrojovka-brno,Karviná,Zbrojovka Brno,2,1,,,,,,fbref
+2017-09-24-sparta-praha-teplice,2017-2018,CZE1,Z,8,2017-09-24,18:00,sparta-praha,teplice,Sparta Praha,Teplice,3,0,,,,,,fbref
+2017-09-25-slovan-liberec-slovacko,2017-2018,CZE1,Z,8,2017-09-25,19:00,slovan-liberec,slovacko,Slovan Liberec,Slovácko,1,1,,,,,,fbref
+2017-09-29-teplice-slovan-liberec,2017-2018,CZE1,Z,9,2017-09-29,20:15,teplice,slovan-liberec,Teplice,Slovan Liberec,2,1,,,,,,fbref
+2017-09-30-slovacko-karvina,2017-2018,CZE1,Z,9,2017-09-30,17:00,slovacko,karvina,Slovácko,Karviná,0,0,0,0,,,,fbref
+2017-09-30-dukla-praha-sparta-praha,2017-2018,CZE1,Z,9,2017-09-30,20:00,dukla-praha,sparta-praha,Dukla Praha,Sparta Praha,0,0,0,0,,,,fbref
+2017-10-01-viktoria-plzen-bohemians-1905,2017-2018,CZE1,Z,9,2017-10-01,15:00,viktoria-plzen,bohemians-1905,Viktoria Plzeň,Bohemians Praha 1905,2,1,,,,,,fbref
+2017-10-01-banik-ostrava-zlin,2017-2018,CZE1,Z,9,2017-10-01,17:00,banik-ostrava,zlin,Baník Ostrava,Zlín,2,2,,,,,,fbref
+2017-10-01-jablonec-mlada-boleslav,2017-2018,CZE1,Z,9,2017-10-01,17:00,jablonec,mlada-boleslav,Jablonec,Mladá Boleslav,3,1,,,,,,fbref
+2017-10-01-jihlava-sigma-olomouc,2017-2018,CZE1,Z,9,2017-10-01,17:00,jihlava,sigma-olomouc,Jihlava,Sigma Olomouc,0,1,,,,,,fbref
+2017-10-01-slavia-praha-zbrojovka-brno,2017-2018,CZE1,Z,9,2017-10-01,18:00,slavia-praha,zbrojovka-brno,Slavia Praha,Zbrojovka Brno,2,0,,,,,,fbref
+2017-10-13-bohemians-1905-banik-ostrava,2017-2018,CZE1,Z,10,2017-10-13,20:15,bohemians-1905,banik-ostrava,Bohemians Praha 1905,Baník Ostrava,2,1,,,,,,fbref
+2017-10-14-mlada-boleslav-teplice,2017-2018,CZE1,Z,10,2017-10-14,17:00,mlada-boleslav,teplice,Mladá Boleslav,Teplice,2,2,,,,,,fbref
+2017-10-14-sigma-olomouc-jablonec,2017-2018,CZE1,Z,10,2017-10-14,17:00,sigma-olomouc,jablonec,Sigma Olomouc,Jablonec,0,0,0,0,,,,fbref
+2017-10-14-slovan-liberec-dukla-praha,2017-2018,CZE1,Z,10,2017-10-14,17:00,slovan-liberec,dukla-praha,Slovan Liberec,Dukla Praha,3,0,,,,,,fbref
+2017-10-14-zbrojovka-brno-slovacko,2017-2018,CZE1,Z,10,2017-10-14,17:00,zbrojovka-brno,slovacko,Zbrojovka Brno,Slovácko,2,1,,,,,,fbref
+2017-10-14-zlin-jihlava,2017-2018,CZE1,Z,10,2017-10-14,17:00,zlin,jihlava,Zlín,Jihlava,2,1,,,,,,fbref
+2017-10-14-karvina-slavia-praha,2017-2018,CZE1,Z,10,2017-10-14,20:00,karvina,slavia-praha,Karviná,Slavia Praha,0,2,,,,,,fbref
+2017-10-15-sparta-praha-viktoria-plzen,2017-2018,CZE1,Z,10,2017-10-15,18:00,sparta-praha,viktoria-plzen,Sparta Praha,Viktoria Plzeň,0,1,,,,,,fbref
+2017-10-19-dukla-praha-slovacko,2017-2018,CZE1,Z,11,2017-10-19,18:00,dukla-praha,slovacko,Dukla Praha,Slovácko,1,1,,,,,,fbref
+2017-10-20-jihlava-bohemians-1905,2017-2018,CZE1,Z,11,2017-10-20,18:00,jihlava,bohemians-1905,Jihlava,Bohemians Praha 1905,2,4,,,,,,fbref
+2017-10-20-banik-ostrava-sigma-olomouc,2017-2018,CZE1,Z,11,2017-10-20,20:15,banik-ostrava,sigma-olomouc,Baník Ostrava,Sigma Olomouc,1,1,,,,,,fbref
+2017-10-21-teplice-karvina,2017-2018,CZE1,Z,11,2017-10-21,17:00,teplice,karvina,Teplice,Karviná,1,0,,,,,,fbref
+2017-10-21-jablonec-sparta-praha,2017-2018,CZE1,Z,11,2017-10-21,18:15,jablonec,sparta-praha,Jablonec,Sparta Praha,0,3,,,,,,fbref
+2017-10-22-viktoria-plzen-zbrojovka-brno,2017-2018,CZE1,Z,11,2017-10-22,17:00,viktoria-plzen,zbrojovka-brno,Viktoria Plzeň,Zbrojovka Brno,3,0,,,,,,fbref
+2017-10-22-slavia-praha-slovan-liberec,2017-2018,CZE1,Z,11,2017-10-22,18:00,slavia-praha,slovan-liberec,Slavia Praha,Slovan Liberec,1,2,,,,,,fbref
+2017-10-22-zlin-mlada-boleslav,2017-2018,CZE1,Z,11,2017-10-22,18:00,zlin,mlada-boleslav,Zlín,Mladá Boleslav,1,5,,,,,,fbref
+2017-10-27-karvina-viktoria-plzen,2017-2018,CZE1,Z,12,2017-10-27,20:15,karvina,viktoria-plzen,Karviná,Viktoria Plzeň,1,3,,,,,,fbref
+2017-10-28-bohemians-1905-zlin,2017-2018,CZE1,Z,12,2017-10-28,17:00,bohemians-1905,zlin,Bohemians Praha 1905,Zlín,1,1,,,,,,fbref
+2017-10-28-sigma-olomouc-teplice,2017-2018,CZE1,Z,12,2017-10-28,17:00,sigma-olomouc,teplice,Sigma Olomouc,Teplice,1,0,,,,,,fbref
+2017-10-28-slovan-liberec-jablonec,2017-2018,CZE1,Z,12,2017-10-28,17:00,slovan-liberec,jablonec,Slovan Liberec,Jablonec,4,1,,,,,,fbref
+2017-10-28-zbrojovka-brno-dukla-praha,2017-2018,CZE1,Z,12,2017-10-28,17:00,zbrojovka-brno,dukla-praha,Zbrojovka Brno,Dukla Praha,0,0,0,0,,,,fbref
+2017-10-29-mlada-boleslav-jihlava,2017-2018,CZE1,Z,12,2017-10-29,15:00,mlada-boleslav,jihlava,Mladá Boleslav,Jihlava,2,1,,,,,,fbref
+2017-10-29-slovacko-slavia-praha,2017-2018,CZE1,Z,12,2017-10-29,15:45,slovacko,slavia-praha,Slovácko,Slavia Praha,0,3,,,,,,fbref
+2017-10-29-sparta-praha-banik-ostrava,2017-2018,CZE1,Z,12,2017-10-29,18:00,sparta-praha,banik-ostrava,Sparta Praha,Baník Ostrava,3,2,,,,,,fbref
+2017-11-04-banik-ostrava-mlada-boleslav,2017-2018,CZE1,Z,13,2017-11-04,15:00,banik-ostrava,mlada-boleslav,Baník Ostrava,Mladá Boleslav,0,1,,,,,,fbref
+2017-11-04-dukla-praha-karvina,2017-2018,CZE1,Z,13,2017-11-04,15:00,dukla-praha,karvina,Dukla Praha,Karviná,3,2,,,,,,fbref
+2017-11-04-jihlava-slovan-liberec,2017-2018,CZE1,Z,13,2017-11-04,15:00,jihlava,slovan-liberec,Jihlava,Slovan Liberec,3,1,,,,,,fbref
+2017-11-04-teplice-slovacko,2017-2018,CZE1,Z,13,2017-11-04,15:00,teplice,slovacko,Teplice,Slovácko,3,0,,,,,,fbref
+2017-11-04-bohemians-1905-sigma-olomouc,2017-2018,CZE1,Z,13,2017-11-04,18:00,bohemians-1905,sigma-olomouc,Bohemians Praha 1905,Sigma Olomouc,1,1,,,,,,fbref
+2017-11-05-jablonec-zbrojovka-brno,2017-2018,CZE1,Z,13,2017-11-05,14:00,jablonec,zbrojovka-brno,Jablonec,Zbrojovka Brno,1,0,,,,,,fbref
+2017-11-05-zlin-sparta-praha,2017-2018,CZE1,Z,13,2017-11-05,16:00,zlin,sparta-praha,Zlín,Sparta Praha,2,2,,,,,,fbref
+2017-11-05-viktoria-plzen-slavia-praha,2017-2018,CZE1,Z,13,2017-11-05,18:00,viktoria-plzen,slavia-praha,Viktoria Plzeň,Slavia Praha,1,0,,,,,,fbref
+2017-11-17-sparta-praha-jihlava,2017-2018,CZE1,Z,14,2017-11-17,15:00,sparta-praha,jihlava,Sparta Praha,Jihlava,1,0,,,,,,fbref
+2017-11-18-sigma-olomouc-zlin,2017-2018,CZE1,Z,14,2017-11-18,16:00,sigma-olomouc,zlin,Sigma Olomouc,Zlín,2,0,,,,,,fbref
+2017-11-18-slovan-liberec-banik-ostrava,2017-2018,CZE1,Z,14,2017-11-18,16:00,slovan-liberec,banik-ostrava,Slovan Liberec,Baník Ostrava,2,1,,,,,,fbref
+2017-11-18-zbrojovka-brno-teplice,2017-2018,CZE1,Z,14,2017-11-18,16:00,zbrojovka-brno,teplice,Zbrojovka Brno,Teplice,1,0,,,,,,fbref
+2017-11-18-slavia-praha-dukla-praha,2017-2018,CZE1,Z,14,2017-11-18,18:00,slavia-praha,dukla-praha,Slavia Praha,Dukla Praha,5,0,,,,,,fbref
+2017-11-18-slovacko-viktoria-plzen,2017-2018,CZE1,Z,14,2017-11-18,20:00,slovacko,viktoria-plzen,Slovácko,Viktoria Plzeň,1,4,,,,,,fbref
+2017-11-19-karvina-jablonec,2017-2018,CZE1,Z,14,2017-11-19,15:00,karvina,jablonec,Karviná,Jablonec,2,1,,,,,,fbref
+2017-11-19-mlada-boleslav-bohemians-1905,2017-2018,CZE1,Z,14,2017-11-19,15:00,mlada-boleslav,bohemians-1905,Mladá Boleslav,Bohemians Praha 1905,1,2,,,,,,fbref
+2017-11-24-dukla-praha-mlada-boleslav,2017-2018,CZE1,Z,15,2017-11-24,17:30,dukla-praha,mlada-boleslav,Dukla Praha,Mladá Boleslav,4,1,,,,,,fbref
+2017-11-24-jihlava-zbrojovka-brno,2017-2018,CZE1,Z,15,2017-11-24,18:00,jihlava,zbrojovka-brno,Jihlava,Zbrojovka Brno,0,2,,,,,,fbref
+2017-11-24-bohemians-1905-slovan-liberec,2017-2018,CZE1,Z,15,2017-11-24,20:15,bohemians-1905,slovan-liberec,Bohemians Praha 1905,Slovan Liberec,0,0,0,0,,,,fbref
+2017-11-25-banik-ostrava-karvina,2017-2018,CZE1,Z,15,2017-11-25,18:30,banik-ostrava,karvina,Baník Ostrava,Karviná,2,1,,,,,,fbref
+2017-11-26-teplice-viktoria-plzen,2017-2018,CZE1,Z,15,2017-11-26,15:00,teplice,viktoria-plzen,Teplice,Viktoria Plzeň,0,0,0,0,,,,fbref
+2017-11-26-sigma-olomouc-sparta-praha,2017-2018,CZE1,Z,15,2017-11-26,18:00,sigma-olomouc,sparta-praha,Sigma Olomouc,Sparta Praha,1,0,,,,,,fbref
+2017-11-27-jablonec-slavia-praha,2017-2018,CZE1,Z,15,2017-11-27,17:30,jablonec,slavia-praha,Jablonec,Slavia Praha,1,1,,,,,,fbref
+2017-11-27-zlin-slovacko,2017-2018,CZE1,Z,15,2017-11-27,17:30,zlin,slovacko,Zlín,Slovácko,2,1,,,,,,fbref
+2017-12-01-slavia-praha-banik-ostrava,2017-2018,CZE1,Z,16,2017-12-01,19:30,slavia-praha,banik-ostrava,Slavia Praha,Baník Ostrava,2,1,,,,,,fbref
+2017-12-02-dukla-praha-teplice,2017-2018,CZE1,Z,16,2017-12-02,15:00,dukla-praha,teplice,Dukla Praha,Teplice,0,2,,,,,,fbref
+2017-12-02-karvina-bohemians-1905,2017-2018,CZE1,Z,16,2017-12-02,15:00,karvina,bohemians-1905,Karviná,Bohemians Praha 1905,1,0,,,,,,fbref
+2017-12-02-slovacko-jihlava,2017-2018,CZE1,Z,16,2017-12-02,15:00,slovacko,jihlava,Slovácko,Jihlava,2,1,,,,,,fbref
+2017-12-02-slovan-liberec-sigma-olomouc,2017-2018,CZE1,Z,16,2017-12-02,15:00,slovan-liberec,sigma-olomouc,Slovan Liberec,Sigma Olomouc,1,0,,,,,,fbref
+2017-12-02-zbrojovka-brno-zlin,2017-2018,CZE1,Z,16,2017-12-02,15:00,zbrojovka-brno,zlin,Zbrojovka Brno,Zlín,1,1,,,,,,fbref
+2017-12-02-viktoria-plzen-jablonec,2017-2018,CZE1,Z,16,2017-12-02,19:00,viktoria-plzen,jablonec,Viktoria Plzeň,Jablonec,2,0,,,,,,fbref
+2017-12-03-sparta-praha-mlada-boleslav,2017-2018,CZE1,Z,16,2017-12-03,18:00,sparta-praha,mlada-boleslav,Sparta Praha,Mladá Boleslav,3,0,,,,,,fbref
+2018-02-17-banik-ostrava-slovacko,2017-2018,CZE1,Z,17,2018-02-17,15:00,banik-ostrava,slovacko,Baník Ostrava,Slovácko,1,2,,,,,,fbref
+2018-02-17-jablonec-teplice,2017-2018,CZE1,Z,17,2018-02-17,15:00,jablonec,teplice,Jablonec,Teplice,2,1,,,,,,fbref
+2018-02-17-mlada-boleslav-karvina,2017-2018,CZE1,Z,17,2018-02-17,15:00,mlada-boleslav,karvina,Mladá Boleslav,Karviná,0,1,,,,,,fbref
+2018-02-17-zlin-dukla-praha,2017-2018,CZE1,Z,17,2018-02-17,15:00,zlin,dukla-praha,Zlín,Dukla Praha,1,1,,,,,,fbref
+2018-02-17-jihlava-slavia-praha,2017-2018,CZE1,Z,17,2018-02-17,16:30,jihlava,slavia-praha,Jihlava,Slavia Praha,1,0,,,,,,fbref
+2018-02-17-bohemians-1905-zbrojovka-brno,2017-2018,CZE1,Z,17,2018-02-17,18:30,bohemians-1905,zbrojovka-brno,Bohemians Praha 1905,Zbrojovka Brno,1,0,,,,,,fbref
+2018-02-18-sigma-olomouc-viktoria-plzen,2017-2018,CZE1,Z,17,2018-02-18,16:00,sigma-olomouc,viktoria-plzen,Sigma Olomouc,Viktoria Plzeň,0,0,0,0,,,,fbref
+2018-02-18-sparta-praha-slovan-liberec,2017-2018,CZE1,Z,17,2018-02-18,18:00,sparta-praha,slovan-liberec,Sparta Praha,Slovan Liberec,2,0,,,,,,fbref
+2018-02-23-dukla-praha-jablonec,2017-2018,CZE1,Z,18,2018-02-23,18:00,dukla-praha,jablonec,Dukla Praha,Jablonec,0,1,,,,,,fbref
+2018-02-24-slovan-liberec-mlada-boleslav,2017-2018,CZE1,Z,18,2018-02-24,15:00,slovan-liberec,mlada-boleslav,Slovan Liberec,Mladá Boleslav,1,0,,,,,,fbref
+2018-02-24-zbrojovka-brno-sigma-olomouc,2017-2018,CZE1,Z,18,2018-02-24,15:00,zbrojovka-brno,sigma-olomouc,Zbrojovka Brno,Sigma Olomouc,1,0,,,,,,fbref
+2018-02-24-slovacko-sparta-praha,2017-2018,CZE1,Z,18,2018-02-24,16:30,slovacko,sparta-praha,Slovácko,Sparta Praha,1,1,,,,,,fbref
+2018-02-24-teplice-banik-ostrava,2017-2018,CZE1,Z,18,2018-02-24,18:30,teplice,banik-ostrava,Teplice,Baník Ostrava,0,0,0,0,,,,fbref
+2018-02-25-karvina-zlin,2017-2018,CZE1,Z,18,2018-02-25,15:00,karvina,zlin,Karviná,Zlín,4,0,,,,,,fbref
+2018-02-25-slavia-praha-bohemians-1905,2017-2018,CZE1,Z,18,2018-02-25,18:00,slavia-praha,bohemians-1905,Slavia Praha,Bohemians Praha 1905,1,0,,,,,,fbref
+2018-02-26-viktoria-plzen-jihlava,2017-2018,CZE1,Z,18,2018-02-26,17:00,viktoria-plzen,jihlava,Viktoria Plzeň,Jihlava,0,1,,,,,,fbref
+2018-03-02-bohemians-1905-dukla-praha,2017-2018,CZE1,Z,19,2018-03-02,20:15,bohemians-1905,dukla-praha,Bohemians Praha 1905,Dukla Praha,2,0,,,,,,fbref
+2018-03-03-jihlava-teplice,2017-2018,CZE1,Z,19,2018-03-03,15:00,jihlava,teplice,Jihlava,Teplice,3,1,,,,,,fbref
+2018-03-03-sigma-olomouc-slovacko,2017-2018,CZE1,Z,19,2018-03-03,15:00,sigma-olomouc,slovacko,Sigma Olomouc,Slovácko,1,0,,,,,,fbref
+2018-03-03-slovan-liberec-karvina,2017-2018,CZE1,Z,19,2018-03-03,15:00,slovan-liberec,karvina,Slovan Liberec,Karviná,2,2,,,,,,fbref
+2018-03-03-zlin-jablonec,2017-2018,CZE1,Z,19,2018-03-03,15:00,zlin,jablonec,Zlín,Jablonec,0,4,,,,,,fbref
+2018-03-03-mlada-boleslav-slavia-praha,2017-2018,CZE1,Z,19,2018-03-03,18:00,mlada-boleslav,slavia-praha,Mladá Boleslav,Slavia Praha,0,3,,,,,,fbref
+2018-03-04-sparta-praha-zbrojovka-brno,2017-2018,CZE1,Z,19,2018-03-04,18:00,sparta-praha,zbrojovka-brno,Sparta Praha,Zbrojovka Brno,1,1,,,,,,fbref
+2018-03-09-dukla-praha-jihlava,2017-2018,CZE1,Z,20,2018-03-09,18:00,dukla-praha,jihlava,Dukla Praha,Jihlava,1,3,,,,,,fbref
+2018-03-10-karvina-sparta-praha,2017-2018,CZE1,Z,20,2018-03-10,15:00,karvina,sparta-praha,Karviná,Sparta Praha,1,1,,,,,,fbref
+2018-03-10-slovacko-bohemians-1905,2017-2018,CZE1,Z,20,2018-03-10,15:00,slovacko,bohemians-1905,Slovácko,Bohemians Praha 1905,1,0,,,,,,fbref
+2018-03-10-zbrojovka-brno-mlada-boleslav,2017-2018,CZE1,Z,20,2018-03-10,15:00,zbrojovka-brno,mlada-boleslav,Zbrojovka Brno,Mladá Boleslav,0,3,,,,,,fbref
+2018-03-10-teplice-zlin,2017-2018,CZE1,Z,20,2018-03-10,19:00,teplice,zlin,Teplice,Zlín,2,1,,,,,,fbref
+2018-03-11-jablonec-banik-ostrava,2017-2018,CZE1,Z,20,2018-03-11,15:00,jablonec,banik-ostrava,Jablonec,Baník Ostrava,2,0,,,,,,fbref
+2018-03-11-slavia-praha-sigma-olomouc,2017-2018,CZE1,Z,20,2018-03-11,15:00,slavia-praha,sigma-olomouc,Slavia Praha,Sigma Olomouc,3,1,,,,,,fbref
+2018-03-11-viktoria-plzen-slovan-liberec,2017-2018,CZE1,Z,20,2018-03-11,17:15,viktoria-plzen,slovan-liberec,Viktoria Plzeň,Slovan Liberec,2,2,,,,,,fbref
+2018-03-16-slovan-liberec-zbrojovka-brno,2017-2018,CZE1,Z,21,2018-03-16,20:15,slovan-liberec,zbrojovka-brno,Slovan Liberec,Zbrojovka Brno,2,0,,,,,,fbref
+2018-03-17-banik-ostrava-dukla-praha,2017-2018,CZE1,Z,21,2018-03-17,15:00,banik-ostrava,dukla-praha,Baník Ostrava,Dukla Praha,1,2,,,,,,fbref
+2018-03-17-jihlava-jablonec,2017-2018,CZE1,Z,21,2018-03-17,15:00,jihlava,jablonec,Jihlava,Jablonec,0,4,,,,,,fbref
+2018-03-17-mlada-boleslav-slovacko,2017-2018,CZE1,Z,21,2018-03-17,15:00,mlada-boleslav,slovacko,Mladá Boleslav,Slovácko,1,1,,,,,,fbref
+2018-03-17-sparta-praha-slavia-praha,2017-2018,CZE1,Z,21,2018-03-17,17:30,sparta-praha,slavia-praha,Sparta Praha,Slavia Praha,3,3,,,,,,fbref
+2018-03-17-sigma-olomouc-karvina,2017-2018,CZE1,Z,21,2018-03-17,20:00,sigma-olomouc,karvina,Sigma Olomouc,Karviná,1,1,,,,,,fbref
+2018-03-18-bohemians-1905-teplice,2017-2018,CZE1,Z,21,2018-03-18,15:00,bohemians-1905,teplice,Bohemians Praha 1905,Teplice,2,0,,,,,,fbref
+2018-03-18-zlin-viktoria-plzen,2017-2018,CZE1,Z,21,2018-03-18,17:00,zlin,viktoria-plzen,Zlín,Viktoria Plzeň,0,1,,,,,,fbref
+2018-03-30-dukla-praha-sigma-olomouc,2017-2018,CZE1,Z,22,2018-03-30,18:00,dukla-praha,sigma-olomouc,Dukla Praha,Sigma Olomouc,2,3,,,,,,fbref
+2018-03-30-banik-ostrava-jihlava,2017-2018,CZE1,Z,22,2018-03-30,20:15,banik-ostrava,jihlava,Baník Ostrava,Jihlava,3,1,,,,,,fbref
+2018-03-31-jablonec-bohemians-1905,2017-2018,CZE1,Z,22,2018-03-31,15:00,jablonec,bohemians-1905,Jablonec,Bohemians Praha 1905,2,1,,,,,,fbref
+2018-03-31-slovacko-slovan-liberec,2017-2018,CZE1,Z,22,2018-03-31,15:00,slovacko,slovan-liberec,Slovácko,Slovan Liberec,0,1,,,,,,fbref
+2018-03-31-zbrojovka-brno-karvina,2017-2018,CZE1,Z,22,2018-03-31,15:00,zbrojovka-brno,karvina,Zbrojovka Brno,Karviná,0,0,0,0,,,,fbref
+2018-03-31-teplice-sparta-praha,2017-2018,CZE1,Z,22,2018-03-31,18:00,teplice,sparta-praha,Teplice,Sparta Praha,1,1,,,,,,fbref
+2018-03-31-viktoria-plzen-mlada-boleslav,2017-2018,CZE1,Z,22,2018-03-31,20:15,viktoria-plzen,mlada-boleslav,Viktoria Plzeň,Mladá Boleslav,1,2,,,,,,fbref
+2018-04-01-slavia-praha-zlin,2017-2018,CZE1,Z,22,2018-04-01,18:00,slavia-praha,zlin,Slavia Praha,Zlín,1,2,,,,,,fbref
+2018-04-04-banik-ostrava-viktoria-plzen,2017-2018,CZE1,Z,19,2018-04-04,18:00,banik-ostrava,viktoria-plzen,Baník Ostrava,Viktoria Plzeň,0,0,0,0,,,,fbref
+2018-04-07-zbrojovka-brno-slavia-praha,2017-2018,CZE1,Z,23,2018-04-07,13:00,zbrojovka-brno,slavia-praha,Zbrojovka Brno,Slavia Praha,0,1,,,,,,fbref
+2018-04-07-sparta-praha-dukla-praha,2017-2018,CZE1,Z,23,2018-04-07,15:00,sparta-praha,dukla-praha,Sparta Praha,Dukla Praha,3,0,,,,,,fbref
+2018-04-07-mlada-boleslav-jablonec,2017-2018,CZE1,Z,23,2018-04-07,17:00,mlada-boleslav,jablonec,Mladá Boleslav,Jablonec,1,1,,,,,,fbref
+2018-04-07-sigma-olomouc-jihlava,2017-2018,CZE1,Z,23,2018-04-07,17:00,sigma-olomouc,jihlava,Sigma Olomouc,Jihlava,1,1,,,,,,fbref
+2018-04-07-zlin-banik-ostrava,2017-2018,CZE1,Z,23,2018-04-07,17:00,zlin,banik-ostrava,Zlín,Baník Ostrava,0,2,,,,,,fbref
+2018-04-07-slovan-liberec-teplice,2017-2018,CZE1,Z,23,2018-04-07,18:00,slovan-liberec,teplice,Slovan Liberec,Teplice,1,2,,,,,,fbref
+2018-04-08-karvina-slovacko,2017-2018,CZE1,Z,23,2018-04-08,16:00,karvina,slovacko,Karviná,Slovácko,0,0,0,0,,,,fbref
+2018-04-08-bohemians-1905-viktoria-plzen,2017-2018,CZE1,Z,23,2018-04-08,18:00,bohemians-1905,viktoria-plzen,Bohemians Praha 1905,Viktoria Plzeň,5,2,,,,,,fbref
+2018-04-13-jihlava-zlin,2017-2018,CZE1,Z,24,2018-04-13,18:00,jihlava,zlin,Jihlava,Zlín,1,1,,,,,,fbref
+2018-04-13-slavia-praha-karvina,2017-2018,CZE1,Z,24,2018-04-13,18:00,slavia-praha,karvina,Slavia Praha,Karviná,3,2,,,,,,fbref
+2018-04-13-teplice-mlada-boleslav,2017-2018,CZE1,Z,24,2018-04-13,18:00,teplice,mlada-boleslav,Teplice,Mladá Boleslav,1,1,,,,,,fbref
+2018-04-14-jablonec-sigma-olomouc,2017-2018,CZE1,Z,24,2018-04-14,16:00,jablonec,sigma-olomouc,Jablonec,Sigma Olomouc,0,0,0,0,,,,fbref
+2018-04-14-banik-ostrava-bohemians-1905,2017-2018,CZE1,Z,24,2018-04-14,16:30,banik-ostrava,bohemians-1905,Baník Ostrava,Bohemians Praha 1905,2,0,,,,,,fbref
+2018-04-14-slovacko-zbrojovka-brno,2017-2018,CZE1,Z,24,2018-04-14,17:00,slovacko,zbrojovka-brno,Slovácko,Zbrojovka Brno,1,0,,,,,,fbref
+2018-04-14-dukla-praha-slovan-liberec,2017-2018,CZE1,Z,24,2018-04-14,18:00,dukla-praha,slovan-liberec,Dukla Praha,Slovan Liberec,2,0,,,,,,fbref
+2018-04-15-viktoria-plzen-sparta-praha,2017-2018,CZE1,Z,24,2018-04-15,18:00,viktoria-plzen,sparta-praha,Viktoria Plzeň,Sparta Praha,2,2,,,,,,fbref
+2018-04-20-sparta-praha-jablonec,2017-2018,CZE1,Z,25,2018-04-20,20:15,sparta-praha,jablonec,Sparta Praha,Jablonec,2,0,,,,,,fbref
+2018-04-21-sigma-olomouc-banik-ostrava,2017-2018,CZE1,Z,25,2018-04-21,15:00,sigma-olomouc,banik-ostrava,Sigma Olomouc,Baník Ostrava,1,0,,,,,,fbref
+2018-04-21-bohemians-1905-jihlava,2017-2018,CZE1,Z,25,2018-04-21,17:00,bohemians-1905,jihlava,Bohemians Praha 1905,Jihlava,1,1,,,,,,fbref
+2018-04-21-slovacko-dukla-praha,2017-2018,CZE1,Z,25,2018-04-21,17:00,slovacko,dukla-praha,Slovácko,Dukla Praha,2,0,,,,,,fbref
+2018-04-21-mlada-boleslav-zlin,2017-2018,CZE1,Z,25,2018-04-21,18:00,mlada-boleslav,zlin,Mladá Boleslav,Zlín,0,1,,,,,,fbref
+2018-04-21-zbrojovka-brno-viktoria-plzen,2017-2018,CZE1,Z,25,2018-04-21,20:15,zbrojovka-brno,viktoria-plzen,Zbrojovka Brno,Viktoria Plzeň,1,3,,,,,,fbref
+2018-04-22-karvina-teplice,2017-2018,CZE1,Z,25,2018-04-22,16:00,karvina,teplice,Karviná,Teplice,1,1,,,,,,fbref
+2018-04-22-slovan-liberec-slavia-praha,2017-2018,CZE1,Z,25,2018-04-22,18:00,slovan-liberec,slavia-praha,Slovan Liberec,Slavia Praha,0,0,0,0,,,,fbref
+2018-04-27-dukla-praha-zbrojovka-brno,2017-2018,CZE1,Z,26,2018-04-27,18:00,dukla-praha,zbrojovka-brno,Dukla Praha,Zbrojovka Brno,2,1,,,,,,fbref
+2018-04-27-jihlava-mlada-boleslav,2017-2018,CZE1,Z,26,2018-04-27,18:00,jihlava,mlada-boleslav,Jihlava,Mladá Boleslav,0,0,0,0,,,,fbref
+2018-04-28-banik-ostrava-sparta-praha,2017-2018,CZE1,Z,26,2018-04-28,15:00,banik-ostrava,sparta-praha,Baník Ostrava,Sparta Praha,3,2,,,,,,fbref
+2018-04-28-viktoria-plzen-karvina,2017-2018,CZE1,Z,26,2018-04-28,20:15,viktoria-plzen,karvina,Viktoria Plzeň,Karviná,2,0,,,,,,fbref
+2018-04-29-slavia-praha-slovacko,2017-2018,CZE1,Z,26,2018-04-29,15:00,slavia-praha,slovacko,Slavia Praha,Slovácko,0,0,0,0,,,,fbref
+2018-04-29-teplice-sigma-olomouc,2017-2018,CZE1,Z,26,2018-04-29,17:00,teplice,sigma-olomouc,Teplice,Sigma Olomouc,1,2,,,,,,fbref
+2018-04-29-zlin-bohemians-1905,2017-2018,CZE1,Z,26,2018-04-29,17:00,zlin,bohemians-1905,Zlín,Bohemians Praha 1905,1,1,,,,,,fbref
+2018-04-29-jablonec-slovan-liberec,2017-2018,CZE1,Z,26,2018-04-29,18:30,jablonec,slovan-liberec,Jablonec,Slovan Liberec,2,0,,,,,,fbref
+2018-05-04-sparta-praha-zlin,2017-2018,CZE1,Z,27,2018-05-04,19:15,sparta-praha,zlin,Sparta Praha,Zlín,2,1,,,,,,fbref
+2018-05-05-karvina-dukla-praha,2017-2018,CZE1,Z,27,2018-05-05,16:00,karvina,dukla-praha,Karviná,Dukla Praha,1,3,,,,,,fbref
+2018-05-05-mlada-boleslav-banik-ostrava,2017-2018,CZE1,Z,27,2018-05-05,16:00,mlada-boleslav,banik-ostrava,Mladá Boleslav,Baník Ostrava,0,0,0,0,,,,fbref
+2018-05-05-slovan-liberec-jihlava,2017-2018,CZE1,Z,27,2018-05-05,16:00,slovan-liberec,jihlava,Slovan Liberec,Jihlava,1,3,,,,,,fbref
+2018-05-05-zbrojovka-brno-jablonec,2017-2018,CZE1,Z,27,2018-05-05,16:00,zbrojovka-brno,jablonec,Zbrojovka Brno,Jablonec,0,3,,,,,,fbref
+2018-05-05-sigma-olomouc-bohemians-1905,2017-2018,CZE1,Z,27,2018-05-05,16:15,sigma-olomouc,bohemians-1905,Sigma Olomouc,Bohemians Praha 1905,1,1,,,,,,fbref
+2018-05-05-slovacko-teplice,2017-2018,CZE1,Z,27,2018-05-05,17:00,slovacko,teplice,Slovácko,Teplice,0,0,0,0,,,,fbref
+2018-05-05-slavia-praha-viktoria-plzen,2017-2018,CZE1,Z,27,2018-05-05,18:30,slavia-praha,viktoria-plzen,Slavia Praha,Viktoria Plzeň,2,0,,,,,,fbref
+2018-05-11-jihlava-sparta-praha,2017-2018,CZE1,Z,28,2018-05-11,17:30,jihlava,sparta-praha,Jihlava,Sparta Praha,0,1,,,,,,fbref
+2018-05-12-banik-ostrava-slovan-liberec,2017-2018,CZE1,Z,28,2018-05-12,16:15,banik-ostrava,slovan-liberec,Baník Ostrava,Slovan Liberec,1,1,,,,,,fbref
+2018-05-12-zlin-sigma-olomouc,2017-2018,CZE1,Z,28,2018-05-12,18:00,zlin,sigma-olomouc,Zlín,Sigma Olomouc,1,4,,,,,,fbref
+2018-05-12-viktoria-plzen-slovacko,2017-2018,CZE1,Z,28,2018-05-12,18:30,viktoria-plzen,slovacko,Viktoria Plzeň,Slovácko,1,1,,,,,,fbref
+2018-05-13-bohemians-1905-mlada-boleslav,2017-2018,CZE1,Z,28,2018-05-13,17:00,bohemians-1905,mlada-boleslav,Bohemians Praha 1905,Mladá Boleslav,1,3,,,,,,fbref
+2018-05-13-teplice-zbrojovka-brno,2017-2018,CZE1,Z,28,2018-05-13,17:00,teplice,zbrojovka-brno,Teplice,Zbrojovka Brno,1,4,,,,,,fbref
+2018-05-13-jablonec-karvina,2017-2018,CZE1,Z,28,2018-05-13,18:00,jablonec,karvina,Jablonec,Karviná,2,1,,,,,,fbref
+2018-05-14-dukla-praha-slavia-praha,2017-2018,CZE1,Z,28,2018-05-14,18:00,dukla-praha,slavia-praha,Dukla Praha,Slavia Praha,0,2,,,,,,fbref
+2018-05-19-karvina-banik-ostrava,2017-2018,CZE1,Z,29,2018-05-19,16:00,karvina,banik-ostrava,Karviná,Baník Ostrava,0,0,0,0,,,,fbref
+2018-05-19-mlada-boleslav-dukla-praha,2017-2018,CZE1,Z,29,2018-05-19,16:00,mlada-boleslav,dukla-praha,Mladá Boleslav,Dukla Praha,1,0,,,,,,fbref
+2018-05-19-slavia-praha-jablonec,2017-2018,CZE1,Z,29,2018-05-19,16:00,slavia-praha,jablonec,Slavia Praha,Jablonec,1,3,,,,,,fbref
+2018-05-19-slovacko-zlin,2017-2018,CZE1,Z,29,2018-05-19,16:00,slovacko,zlin,Slovácko,Zlín,1,1,,,,,,fbref
+2018-05-19-slovan-liberec-bohemians-1905,2017-2018,CZE1,Z,29,2018-05-19,16:00,slovan-liberec,bohemians-1905,Slovan Liberec,Bohemians Praha 1905,1,0,,,,,,fbref
+2018-05-19-sparta-praha-sigma-olomouc,2017-2018,CZE1,Z,29,2018-05-19,16:00,sparta-praha,sigma-olomouc,Sparta Praha,Sigma Olomouc,1,0,,,,,,fbref
+2018-05-19-viktoria-plzen-teplice,2017-2018,CZE1,Z,29,2018-05-19,16:00,viktoria-plzen,teplice,Viktoria Plzeň,Teplice,2,1,,,,,,fbref
+2018-05-19-zbrojovka-brno-jihlava,2017-2018,CZE1,Z,29,2018-05-19,16:00,zbrojovka-brno,jihlava,Zbrojovka Brno,Jihlava,0,0,0,0,,,,fbref
+2018-05-26-banik-ostrava-zbrojovka-brno,2017-2018,CZE1,Z,30,2018-05-26,16:00,banik-ostrava,zbrojovka-brno,Baník Ostrava,Zbrojovka Brno,2,0,,,,,,fbref
+2018-05-26-bohemians-1905-sparta-praha,2017-2018,CZE1,Z,30,2018-05-26,16:00,bohemians-1905,sparta-praha,Bohemians Praha 1905,Sparta Praha,0,0,0,0,,,,fbref
+2018-05-26-dukla-praha-viktoria-plzen,2017-2018,CZE1,Z,30,2018-05-26,16:00,dukla-praha,viktoria-plzen,Dukla Praha,Viktoria Plzeň,1,5,,,,,,fbref
+2018-05-26-jablonec-slovacko,2017-2018,CZE1,Z,30,2018-05-26,16:00,jablonec,slovacko,Jablonec,Slovácko,2,0,,,,,,fbref
+2018-05-26-jihlava-karvina,2017-2018,CZE1,Z,30,2018-05-26,16:00,jihlava,karvina,Jihlava,Karviná,0,2,,,,,,fbref
+2018-05-26-sigma-olomouc-mlada-boleslav,2017-2018,CZE1,Z,30,2018-05-26,16:00,sigma-olomouc,mlada-boleslav,Sigma Olomouc,Mladá Boleslav,3,0,,,,,,fbref
+2018-05-26-teplice-slavia-praha,2017-2018,CZE1,Z,30,2018-05-26,16:00,teplice,slavia-praha,Teplice,Slavia Praha,0,3,,,,,,fbref
+2018-05-26-zlin-slovan-liberec,2017-2018,CZE1,Z,30,2018-05-26,16:00,zlin,slovan-liberec,Zlín,Slovan Liberec,3,1,,,,,,fbref
 2018-07-20-dukla-praha-viktoria-plzen,2018-2019,CZE1,Z,1,2018-07-20,18:30,dukla-praha,viktoria-plzen,Dukla Praha,Viktoria Plzeň,1,3,1,0,,,,openfootball
 2018-07-21-pribram-teplice,2018-2019,CZE1,Z,1,2018-07-21,17:00,pribram,teplice,Příbram,Teplice,1,1,1,0,,,,openfootball
 2018-07-21-slovan-liberec-karvina,2018-2019,CZE1,Z,1,2018-07-21,17:00,slovan-liberec,karvina,Slovan Liberec,Karviná,1,0,0,0,,,,openfootball
