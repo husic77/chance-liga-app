@@ -18,11 +18,13 @@ from datetime import timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import load_json, save_json, now_utc, iso, parse_ts, is_postponed, round_key  # noqa: E402
 from model import predict  # noqa: E402
+from teams import add_team_ids, dedupe  # noqa: E402
+from import_history import load_history  # noqa: E402
 
 log = logging.getLogger("tips")
 
 
-def generate(data, tips, now=None, days_ahead=8):
+def generate(data, tips, now=None, days_ahead=8, history=None):
     now = now or now_utc()
     season = data["season"]
     if not tips or tips.get("season") != season:
@@ -34,11 +36,15 @@ def generate(data, tips, now=None, days_ahead=8):
             archive.append(old)
         tips = {"season": season, "rounds": {}, "archive": archive}
     rounds = tips.setdefault("rounds", {})
-    allm = [dict(m, prev=True) for m in data.get("previous", [])] + data["matches"]
+    current = [dict(m) for m in data["matches"]]
+    previous = [dict(m, prev=True) for m in data.get("previous", [])]
+    add_team_ids(current + previous)
+    # aktuální sezóna > minulá z API > importovaná historie (stejný zápas jen jednou)
+    allm = dedupe(current, previous, history or [])
     names = data.get("names", {})
 
     groups = defaultdict(list)
-    for m in data["matches"]:
+    for m in current:
         if not is_postponed(m) and parse_ts(m["kickoff"]):
             groups[round_key(m)].append(m)
 
@@ -76,7 +82,10 @@ def main():
         log.warning("data.json neexistuje – tipy negeneruji.")
         return 0
     cfg = load_json("config.json", {})
-    tips, changed = generate(data, load_json("tips.json"), days_ahead=cfg.get("tip_days_ahead", 8))
+    history = load_history()
+    if history:
+        log.info("Historie: %d zápasů z history.json.", len(history))
+    tips, changed = generate(data, load_json("tips.json"), days_ahead=cfg.get("tip_days_ahead", 8), history=history)
     if changed:
         tips["updated"] = iso(now_utc())
         save_json("tips.json", tips)

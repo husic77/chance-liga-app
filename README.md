@@ -15,6 +15,9 @@ Mobilní webová aplikace pro českou Chance Ligu 2026/27: tabulka (včetně nad
 | `config.json` | liga, sezóna, české názvy týmů, zahraniční týmy (zatím vypnuté) |
 | `scripts/fetch.py` | stažení a kontrola dat |
 | `scripts/tips.py`, `scripts/model.py` | tipy aplikace (Poissonův model) |
+| `history/` | ruční import historických zápasů (`raw/` = stažené soubory, `teams.json` = jednotná ID týmů) – viz `history/README.md` |
+| `history.json` | importovaná historie pro aplikaci (vytváří Action) |
+| `scripts/import_history.py`, `scripts/teams.py` | import historie, párování názvů týmů |
 | `tests/` | testy a ukázková data (`tests/make_sample.py` je vytvoří znovu) |
 | `.github/workflows/update.yml` | plán automatického běhu |
 | `manifest.json`, `sw.js`, `icon*` | uložení na plochu telefonu |
