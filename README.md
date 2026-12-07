@@ -3,7 +3,7 @@
 Mobilní webová aplikace pro českou Chance Ligu 2026/27: tabulka (včetně nadstavby), výsledky a termíny, oblíbené týmy (výchozí Slavia) a tipovací hra proti aplikaci.
 
 ## Jak to funguje
-- **GitHub Action** (každé 2 hodiny) stáhne data z TheSportsDB, zkontroluje je a uloží `data.json`. Veřejný klíč TheSportsDB po zhruba 10 dotazech odmítá další, proto jeden běh stáhne nejvýš 9 věcí: nejdřív aktuální kola, pak chybějící kola a nakonec minulou sezónu. Napoprvé se celá data doplní zhruba za 8 běhů (asi 16 hodin, ručním spouštěním rychleji – mezi běhy nech aspoň 5 minut). Pak vygeneruje tipy aplikace do `tips.json` a výsledek běhu zapíše do `status.json`.
+- **GitHub Action** (2× denně, ráno a pozdě večer) stáhne data z TheSportsDB, zkontroluje je a uloží `data.json`. Veřejný klíč TheSportsDB po zhruba 10 dotazech odmítá další, proto jeden běh stáhne nejvýš 9 věcí: nejdřív aktuální kola, pak chybějící kola a nakonec minulou sezónu. Napoprvé se celá data doplní zhruba za 8 běhů (ručním spouštěním rychleji – mezi běhy nech aspoň 5 minut). Pak vygeneruje tipy aplikace do `tips.json` a výsledek běhu zapíše do `status.json`.
 - **Stránka** (`index.html`) čte jen tyto tři soubory. Žádný API klíč ve stránce není.
 - **Moje tipy** se ukládají v prohlížeči telefonu. V Nastavení je jde stáhnout jako soubor JSON a zase nahrát.
 
@@ -15,6 +15,9 @@ Mobilní webová aplikace pro českou Chance Ligu 2026/27: tabulka (včetně nad
 | `config.json` | liga, sezóna, české názvy týmů, zahraniční týmy (zatím vypnuté) |
 | `scripts/fetch.py` | stažení a kontrola dat |
 | `scripts/tips.py`, `scripts/model.py` | tipy aplikace (Poissonův model) |
+| `history/` | ruční import historických zápasů (`raw/` = stažené soubory, `teams.json` = jednotná ID týmů) – viz `history/README.md` |
+| `history.json` | importovaná historie pro aplikaci (vytváří Action) |
+| `scripts/import_history.py`, `scripts/teams.py` | import historie, párování názvů týmů |
 | `tests/` | testy a ukázková data (`tests/make_sample.py` je vytvoří znovu) |
 | `.github/workflows/update.yml` | plán automatického běhu |
 | `manifest.json`, `sw.js`, `icon*` | uložení na plochu telefonu |
@@ -56,7 +59,7 @@ Mobilní webová aplikace pro českou Chance Ligu 2026/27: tabulka (včetně nad
 - **Android (Chrome):** otevři adresu → menu ⋮ → **Přidat na plochu** / **Nainstalovat aplikaci**.
 - **iPhone (Safari):** tlačítko Sdílet → **Přidat na plochu**.
 
-Hotovo. Data se dál aktualizují sama každé 2 hodiny (GitHub může běh o pár minut posunout). GitHub ti pošle e-mail, když běh selže.
+Hotovo. Data se dál aktualizují sama 2× denně – kolem 6:40 a 23:35 (v letním čase o hodinu později; GitHub může běh o pár minut posunout). GitHub ti pošle e-mail, když běh selže.
 
 ### Volitelné: vlastní API klíč
 Používá se veřejný bezplatný klíč `123`. Pokud si někdy koupíš vlastní: **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, název `THESPORTSDB_KEY`, hodnota = klíč.

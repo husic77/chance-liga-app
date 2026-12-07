@@ -19,6 +19,7 @@ from datetime import timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import load_json, save_json, now_utc, iso, parse_ts, is_postponed  # noqa: E402
+from teams import add_team_ids  # noqa: E402
 
 log = logging.getLogger("fetch")
 
@@ -327,6 +328,9 @@ def run(api=None, now=None):
 
     matches = assign_phases(matches, base_rounds)
     previous = assign_phases(previous, base_rounds) if previous else []
+    unknown = add_team_ids(matches + previous)
+    if unknown:
+        warnings.append("Neznámé týmy (doplň do history/teams.json): " + ", ".join(sorted(unknown)))
     errors, w2 = validate(matches, season, old_current, base_rounds)
     warnings += w2
     if previous:
