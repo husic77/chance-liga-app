@@ -93,8 +93,8 @@ footer a{color:inherit}
 // ============ Nastavení a pomocné funkce ============
 const DEMO = new URLSearchParams(location.search).has("demo");
 const APP = !!(window.AndroidBridge && window.AndroidBridge.saveFile);   // běží v Android aplikaci
-const SRC = DEMO ? {data:"tests/sample-data.json", tips:"tests/sample-tips.json", status:"tests/sample-status.json"}
-                 : {data:"data.json", tips:"tips.json", status:"status.json"};
+const SRC = DEMO ? {data:"tests/sample-data.json", tips:"tests/sample-tips.json", status:"tests/sample-status.json", history:null}
+                 : {data:"data.json", tips:"tips.json", status:"status.json", history:"history.json"};
 const P = DEMO ? "cl_demo_" : "cl_";           // ukázková data mají vlastní úložiště
 const DEFAULT_FAVS = ["Slavia Prague"];
 const MAX_FAVS = 5;
@@ -111,10 +111,11 @@ const isLocked = m => Date.now() >= ko(m);
 const fmtDate = ms => new Date(ms).toLocaleString("cs-CZ",{weekday:"short",day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"});
 const fmtTime = ms => new Date(ms).toLocaleTimeString("cs-CZ",{hour:"2-digit",minute:"2-digit"});
 const dec = x => x.toFixed(1).replace(".", ",");
+const pl = (n, one, few, many) => `${n} ${n===1?one:(n>=2&&n<=4?few:many)}`;   // 1 výhra, 2 výhry, 5 výher
 const keyOf = m => (m.phase || "Z") + m.round;
 const keyLabel = k => k[0] === "N" ? `Nadstavba – ${k.slice(1)}. kolo` : `${k.slice(1)}. kolo`;
 
-let DATA = null, TIPS = {rounds:{}}, STATUS = null, CUR = [], PREV = [], ALL = [], NAMES = {};
+let DATA = null, TIPS = {rounds:{}}, STATUS = null, HISTORY = null, CUR = [], PREV = [], HIST = [], ALL = [], NAMES = {};
 const STATE = {view:"table", round:null, tipRound:null, team:null, h2h:null, banner:""};
 let favs = LS.get("favs", DEFAULT_FAVS);
 let tips = LS.get("tips", {});   // moje tipy: {idZápasu: {h, a, at}}
@@ -135,6 +136,10 @@ async function load(){
   try{ TIPS = await getJson(SRC.tips); LS.set("apptips", TIPS); }
   catch(e){ TIPS = LS.get("apptips", {rounds:{}}); }
   try{ STATUS = await getJson(SRC.status); }catch(e){ STATUS = null; }
+  if(SRC.history){
+    try{ HISTORY = await getJson(SRC.history); LS.set("history", HISTORY); }
+    catch(e){ HISTORY = LS.get("history", null); }
+  }
 
   if(!DATA){
     document.getElementById("app").innerHTML = `<div class="card empty">Data zatím nejsou k dispozici.<br><br>Na GitHubu spusť v záložce <b>Actions</b> úlohu <b>Aktualizace dat</b> a za pár minut stránku obnov.</div>`;
@@ -144,7 +149,13 @@ async function load(){
   NAMES = DATA.names || {};
   CUR = (DATA.matches || []).filter(m => m.home && m.away);
   PREV = (DATA.previous || []).filter(m => m.home && m.away).map(m => ({...m, prev:true}));
-  ALL = PREV.concat(CUR);
+  HIST = historyMatches();
+  // stejný zápas jen jednou: aktuální sezóna > minulá z API > importovaná historie
+  const seen = new Set(); ALL = [];
+  for(const m of CUR.concat(PREV, HIST)){
+    const k = (m.kickoff||"").slice(0,10) + "|" + m.home + "|" + m.away;
+    if(!seen.has(k)){ seen.add(k); ALL.push(m); }
+  }
   const upd = Date.parse(DATA.updated);
   document.getElementById("season").textContent = (DATA.season || "").replace("-", "/");
   document.getElementById("demo").innerHTML = DEMO ? `<span class="demo">UKÁZKOVÁ DATA</span>` : "";
@@ -157,6 +168,18 @@ async function load(){
     banners.push(`Data jsou z ${fmtDate(upd)} – aktualizace déle než 36 hodin neproběhla.`);
   STATE.banner = banners.join(" ");
   render();
+}
+
+// Importovaná historie (history.json) → zápasy s názvy týmů, jaké používají aktuální data
+function historyMatches(){
+  if(!HISTORY || !HISTORY.rows) return [];
+  const nameById = {};
+  for(const m of CUR.concat(PREV)){ if(m.hid) nameById[m.hid] = m.home; if(m.aid) nameById[m.aid] = m.away; }
+  const f = {}; HISTORY.fields.forEach((k,i) => f[k] = i);
+  const nm = id => nameById[id] || HISTORY.teams[id] || id;
+  return HISTORY.rows.map(r => ({id:"h"+r[f.date]+r[f.home]+r[f.away], kickoff:r[f.date]+"T15:00:00Z", season:r[f.season],
+    phase:r[f.stage], round:r[f.round], home:nm(r[f.home]), away:nm(r[f.away]), hs:r[f.fh], as:r[f.fa],
+    hts:r[f.hh], hta:r[f.ha], status:"FT", prev:true, hist:true}));
 }
 
 // ============ Statistiky ============
@@ -289,7 +312,7 @@ function vTable(){
 function matchRow(m){
   const fin = isFinished(m), fav = favs.includes(m.home) || favs.includes(m.away);
   const sc = isPostponed(m) ? `<span class="muted small">odloženo</span>` : fin ? `${m.hs} : ${m.as}` : `<span class="muted">${fmtTime(ko(m))}</span>`;
-  return `<div class="match ${fav?"fav":""}"><div class="h">${teamName(m.home)}</div><div class="sc">${sc}</div><div>${teamName(m.away)}</div><div class="when">${fmtDate(ko(m))}${m.prev?" · minulá sezóna":""}</div></div>`;
+  return `<div class="match ${fav?"fav":""}"><div class="h">${teamName(m.home)}</div><div class="sc">${sc}</div><div>${teamName(m.away)}</div><div class="when">${m.hist?new Date(ko(m)).toLocaleDateString("cs-CZ")+" · sezóna "+esc((m.season||"").replace("-","/")):fmtDate(ko(m))+(m.prev?" · minulá sezóna":"")}${m.hts!=null?` · poločas ${m.hts}:${m.hta}`:""}</div></div>`;
 }
 function roundPicker(cur, stateKey){
   return `<div class="row" style="margin-bottom:8px"><button class="nav2" data-rstep="-1" data-rkey="${stateKey}">‹</button>
@@ -308,7 +331,8 @@ function teamDetail(t){
   const opps = teamsOf(CUR).filter(x => x !== t);
   const opp = STATE.h2h && opps.includes(STATE.h2h) ? STATE.h2h : (next[0] ? (next[0].home===t?next[0].away:next[0].home) : opps[0]);
   const hh = opp ? h2h(t, opp) : [];
-  const c = {V:0,R:0,P:0}; hh.forEach(m => c[resultFor(t,m)]++);
+  const c = {V:0,R:0,P:0}; let gf = 0, ga = 0;
+  hh.forEach(m => { c[resultFor(t,m)]++; gf += m.home===t?m.hs:m.as; ga += m.home===t?m.as:m.hs; });
   return `<div class="card">
     <div class="row"><h2 style="margin:0">${teamName(t,true)}</h2><span class="sp"></span>${pos>=0?`<span class="b">${pos+1}. místo · ${r.pts} b.</span>`:""}</div>
     <h3>Forma</h3>${formHtml(formStr(t, CUR))}
@@ -322,8 +346,8 @@ function teamDetail(t){
     <h3>Poslední výsledky</h3>${lastN(t, CUR, 5).map(matchRow).join("") || `<div class="muted small">Zatím nic.</div>`}
     ${opp?`<h3>Vzájemné zápasy</h3>
     <select data-h2h="1">${opps.map(o=>`<option value="${esc(o)}" ${o===opp?"selected":""}>${esc(cz(o))}</option>`).join("")}</select>
-    <div class="small" style="margin:6px 0">${hh.length?`Bilance ${esc(cz(t))}: ${c.V} výher, ${c.R} remíz, ${c.P} proher`:"V datech (tato a minulá sezóna) není žádný vzájemný zápas."}</div>
-    ${hh.map(matchRow).join("")}`:""}
+    <div class="small" style="margin:6px 0">${hh.length?`${pl(hh.length,"zápas","zápasy","zápasů")} od roku ${new Date(ko(hh[hh.length-1])).getFullYear()}. Bilance ${esc(cz(t))}: ${pl(c.V,"výhra","výhry","výher")}, ${pl(c.R,"remíza","remízy","remíz")}, ${pl(c.P,"prohra","prohry","proher")}, skóre ${gf}:${ga}`:"V datech není žádný vzájemný zápas."}</div>
+    ${hh.slice(0,10).map(matchRow).join("")}${hh.length>10?`<div class="small muted">… a dalších ${hh.length-10} starších</div>`:""}`:""}
   </div>`;
 }
 function vTeams(){
@@ -381,7 +405,8 @@ function vSettings(){
     <button class="btn ghost" data-export="1">⬇️ Stáhnout zálohu (JSON)</button>
     <button class="btn ghost" data-import="1">⬆️ Nahrát zálohu</button>
     <p><button class="btn ghost" style="color:var(--loss)" data-reset="1">Smazat všechny moje tipy</button></p></div>
-  <div class="card"><h2>Data</h2><p class="small">Zdroj: <a href="https://www.thesportsdb.com" target="_blank" rel="noopener">TheSportsDB</a> (bezplatná verze). Stahují se automaticky 4× denně. Data z ${fmtDate(Date.parse(DATA.updated))}. ${st}</p>
+  <div class="card"><h2>Data</h2><p class="small">Zdroj: <a href="https://www.thesportsdb.com" target="_blank" rel="noopener">TheSportsDB</a> (bezplatná verze). Stahují se automaticky každé 2 hodiny. Data z ${fmtDate(Date.parse(DATA.updated))}. ${st}</p>
+    <p class="small">${HISTORY&&HISTORY.seasons?`Historie (import): ${HIST.length} zápasů, sezóny ${Object.keys(HISTORY.seasons).map(x=>x.replace("-","/")).join(", ")}.`:"Historie zápasů není naimportovaná."}</p>
     <button class="btn ghost" data-reload="1">Obnovit</button> ${APP?`<button class="btn ghost" data-appurl="1">Adresa webu</button>`:""} ${DEMO?`<a class="btn ghost" href="./" style="text-decoration:none;display:inline-block">Ukončit ukázku</a>`:""}</div>`;
 }
 function render(){
