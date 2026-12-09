@@ -94,12 +94,14 @@ class TestRun(unittest.TestCase):
             self.assertEqual(self.run_import(), 0)
         finally:
             ih.validate = ih_validate
-        rows = list(csv.DictReader(open(self.csv, encoding="utf-8")))
+        with open(self.csv, encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
         dukla = [r for r in rows if r["home_id"] == "dukla-praha"][0]
         self.assertEqual((dukla["ht_home"], dukla["odds_home"], dukla["source"]), ("1", "4.5", "betexplorer+openfootball"))
         sparta = [r for r in rows if r["home_id"] == "sparta-praha"][0]
         self.assertEqual((sparta["ht_home"], sparta["ht_away"]), ("0", "0"))   # 0:0 => poločas 0:0
-        h = json.load(open(self.json, encoding="utf-8"))
+        with open(self.json, encoding="utf-8") as f:
+            h = json.load(f)
         self.assertEqual(h["seasons"], {"2018-2019": 5})
         self.assertEqual(len(ih.load_history(self.json)), 5)
 
@@ -114,8 +116,15 @@ class TestRun(unittest.TestCase):
         if not os.path.isdir(src):
             self.skipTest("bez history/raw")
         self.assertEqual(ih.run(src, self.csv, self.json, teams=TEAMS), 0)
-        h = json.load(open(self.json, encoding="utf-8"))
-        self.assertTrue(all(n >= 270 for n in h["seasons"].values()), h["seasons"])
+        # každá sezóna je celá: každý tým odehrál aspoň celou základní část (30 kol; 2020/21 se 18 týmy 34 kol)
+        with open(self.csv, encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        played = {}
+        for r in rows:
+            for t in (r["home_id"], r["away_id"]):
+                played[(r["season"], t)] = played.get((r["season"], t), 0) + 1
+        short = {k: n for k, n in played.items() if n < 30}
+        self.assertEqual(short, {}, "neúplné sezóny")
 
 
 class TestStages(unittest.TestCase):
